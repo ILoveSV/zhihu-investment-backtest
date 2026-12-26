@@ -197,6 +197,20 @@ def verify_followup(temp):
     print(f'PASS Dot follow-up, {len(jobs)} groups, {count} tables, {verified} rows')
 
 
+def verify_attribution(temp):
+    rel = Path('attribution')
+    dest = temp/rel
+    (dest/'history').mkdir(parents=True)
+    for item in ('replay.py', 'history/replay.py', 'history/prices.csv'):
+        shutil.copyfile(ROOT/rel/item, dest/item)
+    run(temp, str(rel/'replay.py'))
+    run(temp, str(rel/'history/replay.py'), quiet=True)
+    names = ('allocation', 'costs', 'holdings', 'market', 'purchases', 'history/results')
+    total = sum(assert_table_equal(ROOT/rel/(n+'.csv'), dest/(n+'.csv')) for n in names)
+    assert total == 218
+    print(f'PASS attribution, {len(names)} tables, {total} rows')
+
+
 if __name__ == '__main__':
     if not __debug__:
         raise RuntimeError('Please run with assertions enabled')
@@ -209,3 +223,4 @@ if __name__ == '__main__':
         verify_additions(root)
         verify_top_ten(root)
         verify_followup(root)
+        verify_attribution(root)
