@@ -1,0 +1,1133 @@
+[
+  {
+    "account": "white",
+    "price": "open",
+    "fee_bp": 0,
+    "return_pct": 3.9011903635099987,
+    "mdd_pct": 22.80268859195256,
+    "trades": 213,
+    "turnover_pct": 13096.207452832448,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "white",
+    "price": "open",
+    "fee_bp": 5.0,
+    "return_pct": -2.678728117184659,
+    "mdd_pct": 24.91989571481643,
+    "trades": 213,
+    "turnover_pct": 13095.35440667157,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "white",
+    "price": "open",
+    "fee_bp": 10.0,
+    "return_pct": -8.843707941430212,
+    "mdd_pct": 27.287979868853107,
+    "trades": 213,
+    "turnover_pct": 13094.505478411747,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany",
+    "price": "open",
+    "fee_bp": 0,
+    "return_pct": 0.1762039506890023,
+    "mdd_pct": 10.626088547620505,
+    "trades": 39,
+    "turnover_pct": 334.5880350298897,
+    "blocked": [
+      [
+        "2026-11-09",
+        "sh513500",
+        "open",
+        -0.001604
+      ],
+      [
+        "2026-11-16",
+        "sh513500",
+        "open",
+        -0.002072
+      ],
+      [
+        "2026-12-01",
+        "sh513500",
+        "open",
+        -0.001789
+      ],
+      [
+        "2026-12-14",
+        "sh513500",
+        "open",
+        -0.001149
+      ],
+      [
+        "2026-12-21",
+        "sh513500",
+        "open",
+        -0.003823
+      ]
+    ],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany",
+    "price": "open",
+    "fee_bp": 5.0,
+    "return_pct": 0.008081130212467258,
+    "mdd_pct": 10.63182880555229,
+    "trades": 39,
+    "turnover_pct": 334.5431771158009,
+    "blocked": [
+      [
+        "2026-11-09",
+        "sh513500",
+        "open",
+        -0.0016
+      ],
+      [
+        "2026-11-16",
+        "sh513500",
+        "open",
+        -0.002068
+      ],
+      [
+        "2026-12-01",
+        "sh513500",
+        "open",
+        -0.00178
+      ],
+      [
+        "2026-12-14",
+        "sh513500",
+        "open",
+        -0.001146
+      ],
+      [
+        "2026-12-21",
+        "sh513500",
+        "open",
+        -0.003816
+      ]
+    ],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany",
+    "price": "open",
+    "fee_bp": 10.0,
+    "return_pct": -0.15976657973654218,
+    "mdd_pct": 10.63756349852164,
+    "trades": 39,
+    "turnover_pct": 334.5024065958925,
+    "blocked": [
+      [
+        "2026-11-09",
+        "sh513500",
+        "open",
+        -0.001596
+      ],
+      [
+        "2026-11-16",
+        "sh513500",
+        "open",
+        -0.002063
+      ],
+      [
+        "2026-12-01",
+        "sh513500",
+        "open",
+        -0.001771
+      ],
+      [
+        "2026-12-14",
+        "sh513500",
+        "open",
+        -0.001144
+      ],
+      [
+        "2026-12-21",
+        "sh513500",
+        "open",
+        -0.003809
+      ]
+    ],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_fixed",
+    "price": "open",
+    "fee_bp": 0,
+    "return_pct": -1.3824894320060177,
+    "mdd_pct": 10.388773507008642,
+    "trades": 1,
+    "turnover_pct": 100.0,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_fixed",
+    "price": "open",
+    "fee_bp": 5.0,
+    "return_pct": -1.4317735452334057,
+    "mdd_pct": 10.388773507008676,
+    "trades": 1,
+    "turnover_pct": 99.95002498750625,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_fixed",
+    "price": "open",
+    "fee_bp": 10.0,
+    "return_pct": -1.4810084235824306,
+    "mdd_pct": 10.388773507008631,
+    "trades": 1,
+    "turnover_pct": 99.90009990009992,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "CSI300_ETF",
+    "price": "open",
+    "fee_bp": 0,
+    "return_pct": -13.953000419639118,
+    "mdd_pct": 21.71077867280401,
+    "trades": 1,
+    "turnover_pct": 100.0,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "CSI300_ETF",
+    "price": "open",
+    "fee_bp": 5.0,
+    "return_pct": -13.996002418429898,
+    "mdd_pct": 21.710778672803997,
+    "trades": 1,
+    "turnover_pct": 99.95002498750625,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "CSI300_ETF",
+    "price": "open",
+    "fee_bp": 10.0,
+    "return_pct": -14.038961458180898,
+    "mdd_pct": 21.710778672803986,
+    "trades": 1,
+    "turnover_pct": 99.90009990009992,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_rule_threshold_1pp",
+    "price": "open",
+    "fee_bp": 5,
+    "return_pct": -1.668247126234601,
+    "mdd_pct": 10.632040786889952,
+    "trades": 13,
+    "turnover_pct": 125.87400461788374,
+    "blocked": [
+      [
+        "2026-12-25",
+        "sh513500",
+        "open",
+        -0.012733
+      ]
+    ],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_rule_threshold_5pp",
+    "price": "open",
+    "fee_bp": 5,
+    "return_pct": -1.5104507642842213,
+    "mdd_pct": 10.282350633148152,
+    "trades": 2,
+    "turnover_pct": 109.77107196116498,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "white_changes_only",
+    "price": "open",
+    "fee_bp": 5,
+    "return_pct": -2.687267186780473,
+    "mdd_pct": 24.92464033021986,
+    "trades": 205,
+    "turnover_pct": 13092.980084061996,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "white",
+    "price": "close",
+    "fee_bp": 0,
+    "return_pct": -26.481272622590836,
+    "mdd_pct": 35.79304287399724,
+    "trades": 213,
+    "turnover_pct": 13115.650768125064,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "white",
+    "price": "close",
+    "fee_bp": 5.0,
+    "return_pct": -31.149451774587,
+    "mdd_pct": 38.55044092966615,
+    "trades": 213,
+    "turnover_pct": 13114.518596471236,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "white",
+    "price": "close",
+    "fee_bp": 10.0,
+    "return_pct": -35.52229196587287,
+    "mdd_pct": 41.19009077133325,
+    "trades": 213,
+    "turnover_pct": 13113.39378861689,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany",
+    "price": "close",
+    "fee_bp": 0,
+    "return_pct": 0.6513368097543104,
+    "mdd_pct": 10.629777954009922,
+    "trades": 43,
+    "turnover_pct": 339.78375143879754,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany",
+    "price": "close",
+    "fee_bp": 5.0,
+    "return_pct": 0.4792338374333571,
+    "mdd_pct": 10.635633836971525,
+    "trades": 43,
+    "turnover_pct": 339.7371535006839,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany",
+    "price": "close",
+    "fee_bp": 10.0,
+    "return_pct": 0.30742318236656185,
+    "mdd_pct": 10.641483173437038,
+    "trades": 43,
+    "turnover_pct": 339.6905735913436,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_fixed",
+    "price": "close",
+    "fee_bp": 0,
+    "return_pct": -1.5195894417480926,
+    "mdd_pct": 10.378933129970857,
+    "trades": 1,
+    "turnover_pct": 100.0,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_fixed",
+    "price": "close",
+    "fee_bp": 5.0,
+    "return_pct": -1.5688050392284603,
+    "mdd_pct": 10.378933129970836,
+    "trades": 1,
+    "turnover_pct": 99.95002498750625,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_fixed",
+    "price": "close",
+    "fee_bp": 10.0,
+    "return_pct": -1.6179714702777903,
+    "mdd_pct": 10.378933129970825,
+    "trades": 1,
+    "turnover_pct": 99.90009990009992,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "CSI300_ETF",
+    "price": "close",
+    "fee_bp": 0,
+    "return_pct": -14.276755852842804,
+    "mdd_pct": 21.710778672803997,
+    "trades": 1,
+    "turnover_pct": 100.0,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "CSI300_ETF",
+    "price": "close",
+    "fee_bp": 5.0,
+    "return_pct": -14.319596054815397,
+    "mdd_pct": 21.710778672803997,
+    "trades": 1,
+    "turnover_pct": 99.95002498750625,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "CSI300_ETF",
+    "price": "close",
+    "fee_bp": 10.0,
+    "return_pct": -14.362393459383405,
+    "mdd_pct": 21.710778672803986,
+    "trades": 1,
+    "turnover_pct": 99.90009990009992,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_rule_threshold_1pp",
+    "price": "close",
+    "fee_bp": 5,
+    "return_pct": -1.8510194223950172,
+    "mdd_pct": 10.65034270567936,
+    "trades": 13,
+    "turnover_pct": 125.86575546078087,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_rule_threshold_5pp",
+    "price": "close",
+    "fee_bp": 5,
+    "return_pct": -1.6658901919839986,
+    "mdd_pct": 10.286967285445325,
+    "trades": 2,
+    "turnover_pct": 109.71505764344336,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "white_changes_only",
+    "price": "close",
+    "fee_bp": 5,
+    "return_pct": -31.156996273617345,
+    "mdd_pct": 38.547951495682995,
+    "trades": 205,
+    "turnover_pct": 13113.13043590826,
+    "blocked": [],
+    "start": "2025-12-26",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "white",
+    "price": "open",
+    "fee_bp": 0,
+    "return_pct": -10.44239945326808,
+    "mdd_pct": 22.802688591952602,
+    "trades": 112,
+    "turnover_pct": 7217.994072292012,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "white",
+    "price": "open",
+    "fee_bp": 5.0,
+    "return_pct": -13.61608950907952,
+    "mdd_pct": 24.91989571481651,
+    "trades": 112,
+    "turnover_pct": 7217.349128643629,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "white",
+    "price": "open",
+    "fee_bp": 10.0,
+    "return_pct": -16.678092566448854,
+    "mdd_pct": 27.287979868853018,
+    "trades": 112,
+    "turnover_pct": 7216.70573995883,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany",
+    "price": "open",
+    "fee_bp": 0,
+    "return_pct": -4.6044992630349,
+    "mdd_pct": 10.626088547620505,
+    "trades": 25,
+    "turnover_pct": 120.85074614650222,
+    "blocked": [
+      [
+        "2026-11-09",
+        "sh513500",
+        "open",
+        -0.001528
+      ],
+      [
+        "2026-11-16",
+        "sh513500",
+        "open",
+        -0.001974
+      ],
+      [
+        "2026-12-01",
+        "sh513500",
+        "open",
+        -0.001704
+      ],
+      [
+        "2026-12-14",
+        "sh513500",
+        "open",
+        -0.001094
+      ],
+      [
+        "2026-12-21",
+        "sh513500",
+        "open",
+        -0.00364
+      ]
+    ],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany",
+    "price": "open",
+    "fee_bp": 5.0,
+    "return_pct": -4.6620889785933155,
+    "mdd_pct": 10.63182880555229,
+    "trades": 25,
+    "turnover_pct": 120.79291311742138,
+    "blocked": [
+      [
+        "2026-11-09",
+        "sh513500",
+        "open",
+        -0.001525
+      ],
+      [
+        "2026-11-16",
+        "sh513500",
+        "open",
+        -0.001971
+      ],
+      [
+        "2026-12-01",
+        "sh513500",
+        "open",
+        -0.001697
+      ],
+      [
+        "2026-12-14",
+        "sh513500",
+        "open",
+        -0.001093
+      ],
+      [
+        "2026-12-21",
+        "sh513500",
+        "open",
+        -0.003638
+      ]
+    ],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany",
+    "price": "open",
+    "fee_bp": 10.0,
+    "return_pct": -4.719612734247269,
+    "mdd_pct": 10.637563498521674,
+    "trades": 25,
+    "turnover_pct": 120.73513615374381,
+    "blocked": [
+      [
+        "2026-11-09",
+        "sh513500",
+        "open",
+        -0.001523
+      ],
+      [
+        "2026-11-16",
+        "sh513500",
+        "open",
+        -0.001969
+      ],
+      [
+        "2026-12-01",
+        "sh513500",
+        "open",
+        -0.00169
+      ],
+      [
+        "2026-12-14",
+        "sh513500",
+        "open",
+        -0.001092
+      ],
+      [
+        "2026-12-21",
+        "sh513500",
+        "open",
+        -0.003635
+      ]
+    ],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_fixed",
+    "price": "open",
+    "fee_bp": 0,
+    "return_pct": -4.237409383859658,
+    "mdd_pct": 10.42633248853485,
+    "trades": 1,
+    "turnover_pct": 100.0,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_fixed",
+    "price": "open",
+    "fee_bp": 5.0,
+    "return_pct": -4.285266750484418,
+    "mdd_pct": 10.42633248853485,
+    "trades": 1,
+    "turnover_pct": 99.95002498750625,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_fixed",
+    "price": "open",
+    "fee_bp": 10.0,
+    "return_pct": -4.333076307552098,
+    "mdd_pct": 10.426332488534861,
+    "trades": 1,
+    "turnover_pct": 99.90009990009992,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "CSI300_ETF",
+    "price": "open",
+    "fee_bp": 0,
+    "return_pct": -17.297297297297288,
+    "mdd_pct": 22.235317226478102,
+    "trades": 1,
+    "turnover_pct": 100.0,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "CSI300_ETF",
+    "price": "open",
+    "fee_bp": 5.0,
+    "return_pct": -17.33862798330563,
+    "mdd_pct": 22.23531722647809,
+    "trades": 1,
+    "turnover_pct": 99.95002498750625,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "CSI300_ETF",
+    "price": "open",
+    "fee_bp": 10.0,
+    "return_pct": -17.379917379917366,
+    "mdd_pct": 22.235317226478113,
+    "trades": 1,
+    "turnover_pct": 99.90009990009992,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "allweather",
+    "price": "open",
+    "fee_bp": 0,
+    "return_pct": -14.767724977120867,
+    "mdd_pct": 22.322681824553392,
+    "trades": 125,
+    "turnover_pct": 5685.628605926504,
+    "blocked": [
+      [
+        "2026-12-25",
+        "sh513100",
+        "open",
+        -0.00044
+      ],
+      [
+        "2026-12-25",
+        "sz159509",
+        "open",
+        0.094921
+      ]
+    ],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "allweather",
+    "price": "open",
+    "fee_bp": 5.0,
+    "return_pct": -17.16004487923439,
+    "mdd_pct": 24.11063377613123,
+    "trades": 125,
+    "turnover_pct": 5684.435471551529,
+    "blocked": [
+      [
+        "2026-12-25",
+        "sh513100",
+        "open",
+        -0.000428
+      ],
+      [
+        "2026-12-25",
+        "sz159509",
+        "open",
+        0.092273
+      ]
+    ],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "allweather",
+    "price": "open",
+    "fee_bp": 10.0,
+    "return_pct": -19.481548139142745,
+    "mdd_pct": 25.85328303887968,
+    "trades": 125,
+    "turnover_pct": 5682.35590880151,
+    "blocked": [
+      [
+        "2026-12-25",
+        "sh513100",
+        "open",
+        -0.000416
+      ],
+      [
+        "2026-12-25",
+        "sz159509",
+        "open",
+        0.089702
+      ]
+    ],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "allweather_fixed",
+    "price": "open",
+    "fee_bp": 0,
+    "return_pct": -15.563966187157785,
+    "mdd_pct": 23.469677957168823,
+    "trades": 1,
+    "turnover_pct": 99.99380843420556,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "allweather_fixed",
+    "price": "open",
+    "fee_bp": 5.0,
+    "return_pct": -15.607126336864974,
+    "mdd_pct": 23.471049695165334,
+    "trades": 1,
+    "turnover_pct": 99.95002498750627,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "allweather_fixed",
+    "price": "open",
+    "fee_bp": 10.0,
+    "return_pct": -15.649280619413986,
+    "mdd_pct": 23.47104969516535,
+    "trades": 1,
+    "turnover_pct": 99.90009990009993,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_rule_threshold_1pp",
+    "price": "open",
+    "fee_bp": 5,
+    "return_pct": -4.581072518316054,
+    "mdd_pct": 10.632040786890052,
+    "trades": 9,
+    "turnover_pct": 118.58624181991829,
+    "blocked": [
+      [
+        "2026-12-25",
+        "sh513500",
+        "open",
+        -0.012356
+      ]
+    ],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_rule_threshold_5pp",
+    "price": "open",
+    "fee_bp": 5,
+    "return_pct": -4.295456496752381,
+    "mdd_pct": 10.42633248853485,
+    "trades": 2,
+    "turnover_pct": 104.78232844877009,
+    "blocked": [
+      [
+        "2026-12-25",
+        "sh513500",
+        "open",
+        -0.025811
+      ]
+    ],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "white_changes_only",
+    "price": "open",
+    "fee_bp": 5,
+    "return_pct": -13.621548457708188,
+    "mdd_pct": 24.92464033021996,
+    "trades": 111,
+    "turnover_pct": 7217.346577737875,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "white",
+    "price": "close",
+    "fee_bp": 0,
+    "return_pct": -26.166189387142147,
+    "mdd_pct": 31.685512348469857,
+    "trades": 112,
+    "turnover_pct": 7223.947214794685,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "white",
+    "price": "close",
+    "fee_bp": 5.0,
+    "return_pct": -28.78549212942234,
+    "mdd_pct": 33.872669426340885,
+    "trades": 112,
+    "turnover_pct": 7223.1942976946275,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "white",
+    "price": "close",
+    "fee_bp": 10.0,
+    "return_pct": -31.312445809475452,
+    "mdd_pct": 35.990331130394246,
+    "trades": 112,
+    "turnover_pct": 7222.447329699564,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany",
+    "price": "close",
+    "fee_bp": 0,
+    "return_pct": -4.285950083218005,
+    "mdd_pct": 10.629777954009922,
+    "trades": 29,
+    "turnover_pct": 124.61792268989049,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany",
+    "price": "close",
+    "fee_bp": 5.0,
+    "return_pct": -4.3455182127805525,
+    "mdd_pct": 10.635633836971504,
+    "trades": 29,
+    "turnover_pct": 124.55613140356931,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany",
+    "price": "close",
+    "fee_bp": 10.0,
+    "return_pct": -4.405014175166655,
+    "mdd_pct": 10.641483173437017,
+    "trades": 29,
+    "turnover_pct": 124.49440035303867,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_fixed",
+    "price": "close",
+    "fee_bp": 0,
+    "return_pct": -3.8370031223844525,
+    "mdd_pct": 10.416505630690697,
+    "trades": 1,
+    "turnover_pct": 100.0,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_fixed",
+    "price": "close",
+    "fee_bp": 5.0,
+    "return_pct": -3.8850605920884074,
+    "mdd_pct": 10.416505630690686,
+    "trades": 1,
+    "turnover_pct": 99.95002498750625,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_fixed",
+    "price": "close",
+    "fee_bp": 10.0,
+    "return_pct": -3.9330700523321105,
+    "mdd_pct": 10.416505630690686,
+    "trades": 1,
+    "turnover_pct": 99.90009990009992,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "CSI300_ETF",
+    "price": "close",
+    "fee_bp": 0,
+    "return_pct": -17.434620174346193,
+    "mdd_pct": 22.235317226478102,
+    "trades": 1,
+    "turnover_pct": 100.0,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "CSI300_ETF",
+    "price": "close",
+    "fee_bp": 5.0,
+    "return_pct": -17.475882233229566,
+    "mdd_pct": 22.235317226478102,
+    "trades": 1,
+    "turnover_pct": 99.95002498750625,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "CSI300_ETF",
+    "price": "close",
+    "fee_bp": 10.0,
+    "return_pct": -17.51710307127491,
+    "mdd_pct": 22.235317226478102,
+    "trades": 1,
+    "turnover_pct": 99.90009990009992,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "allweather",
+    "price": "close",
+    "fee_bp": 0,
+    "return_pct": -10.820056996101911,
+    "mdd_pct": 19.126315393840244,
+    "trades": 125,
+    "turnover_pct": 5782.313362482336,
+    "blocked": [
+      [
+        "2026-12-24",
+        "sh513100",
+        "close",
+        0.00172
+      ]
+    ],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "allweather",
+    "price": "close",
+    "fee_bp": 5.0,
+    "return_pct": -13.365773096392086,
+    "mdd_pct": 21.17259473512266,
+    "trades": 125,
+    "turnover_pct": 5780.829511732521,
+    "blocked": [
+      [
+        "2026-12-24",
+        "sh513100",
+        "close",
+        0.00172
+      ]
+    ],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "allweather",
+    "price": "close",
+    "fee_bp": 10.0,
+    "return_pct": -15.835060173076876,
+    "mdd_pct": 23.163536121529336,
+    "trades": 125,
+    "turnover_pct": 5778.388645064311,
+    "blocked": [
+      [
+        "2026-12-24",
+        "sh513100",
+        "close",
+        0.001724
+      ]
+    ],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "allweather_fixed",
+    "price": "close",
+    "fee_bp": 0,
+    "return_pct": -14.625259227628673,
+    "mdd_pct": 24.035239079308802,
+    "trades": 1,
+    "turnover_pct": 99.99380843420556,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "allweather_fixed",
+    "price": "close",
+    "fee_bp": 5.0,
+    "return_pct": -14.668830401045941,
+    "mdd_pct": 24.0366178041173,
+    "trades": 1,
+    "turnover_pct": 99.95002498750627,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "allweather_fixed",
+    "price": "close",
+    "fee_bp": 10.0,
+    "return_pct": -14.711453362883574,
+    "mdd_pct": 24.03661780411731,
+    "trades": 1,
+    "turnover_pct": 99.90009990009993,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_rule_threshold_1pp",
+    "price": "close",
+    "fee_bp": 5,
+    "return_pct": -4.29364536404353,
+    "mdd_pct": 10.650342705681881,
+    "trades": 9,
+    "turnover_pct": 117.10849231670481,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "sany_rule_threshold_5pp",
+    "price": "close",
+    "fee_bp": 5,
+    "return_pct": -3.9705327169610505,
+    "mdd_pct": 10.299724283315648,
+    "trades": 2,
+    "turnover_pct": 110.08944065804494,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  },
+  {
+    "account": "white_changes_only",
+    "price": "close",
+    "fee_bp": 5,
+    "return_pct": -28.78226384806599,
+    "mdd_pct": 33.86967175585465,
+    "trades": 111,
+    "turnover_pct": 7223.19606924664,
+    "blocked": [],
+    "start": "2026-06-12",
+    "end": "2026-12-25"
+  }
+]
