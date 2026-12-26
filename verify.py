@@ -1,0 +1,135 @@
+"""Verify the frozen snapshot and replay results in temporary directories."""
+import argparse
+import csv
+import hashlib
+import math
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+BASE = ROOT/'baseline'
+EXTRA = {
+    'run_renshen_entry.py':['renshen_entry_results.csv','renshen_rolling_results.csv'],
+    'run_ao_cross.py':['ao_ma_illustration.csv','quantide_llt_results.csv'],
+    'run_beileye_hold.py':['beileye_hold_results.csv'],
+    'run_zhang_momentum.py':['zhang_momentum_results.csv'],
+}
+TABLES = {
+    'run_allweather.py':['allweather_sources.csv','allweather_weights.csv'],
+    'run_bank_valuation.py':['bank_valuation_results.csv'],
+    'run_lige_value.py':['lige_value_results.csv'],
+    'run_high_method.py':['high_method_results.csv'],
+    'run_f_rebalance.py':['f_rebalance_results.csv'],
+    'run_shen_core.py':['shen_core_results.csv'],
+    'run_fulai_rolling.py':['fulai_rolling.csv'],
+    'run_laoguan_thesis.py':['laoguan_thesis_results.csv'],
+    'run_chen_retirement.py':['chen_retirement_proxy.csv'],
+    'run_xue_allocation.py':['xue_allocation_proxy.csv'],
+}
+
+
+def run(directory,*args,quiet=False):
+    env = dict(os.environ,PYTHONHASHSEED='0',PYTHONUTF8='1')
+    subprocess.run([sys.executable,'-B',*args],cwd=directory,env=env,check=True,
+                   stdout=subprocess.DEVNULL if quiet else None)
+
+
+def assert_table_equal(expected, produced):
+    def rows(path):
+        with path.open(encoding='utf-8-sig',newline='') as f:
+            return list(csv.reader(f))
+    a,b = rows(expected),rows(produced)
+    assert a[0] == b[0] and len(a)==len(b)>1, expected
+    for i,(old,new) in enumerate(zip(a[1:],b[1:]),2):
+        assert len(old)==len(new)==len(a[0])
+        for field,x,y in zip(a[0],old,new):
+            if x==y:
+                continue
+            if x.isdigit() and y.isdigit():
+                raise AssertionError((expected,i,field,x,y))
+            assert math.isclose(float(x),float(y),rel_tol=0.,abs_tol=1e-9), (expected,i,field,x,y)
+    return len(a)-1
+
+
+def verify_archive(temp, extended):
+    archive = temp/'baseline.zip'
+    lines = (ROOT/'baseline.sha256').read_text(encoding='utf8').splitlines()
+    with zipfile.ZipFile(archive,'w') as out:
+        for line in lines:
+            digest, name = line.split('  ',1)
+            path = ROOT/name
+            assert BASE in path.resolve().parents and hashlib.sha256(path.read_bytes()).hexdigest()==digest, name
+            out.write(path,path.relative_to(BASE))
+    assert len(lines)==244
+    print('PASS baseline.sha256',len(lines),flush=True)
+    run(temp, str(BASE/'verify_replay_bundle.py'), str(archive))
+    work = temp/'baseline'
+    with zipfile.ZipFile(archive) as z:
+        z.extractall(work)
+    jobs = {**TABLES,**(EXTRA if extended else {})}
+    total = 0
+    for script,names in jobs.items():
+        for name in names:
+            (work/name).unlink()
+        run(work,script,quiet=True)
+        for name in names:
+            total += assert_table_equal(BASE/name,work/name)
+    print(f'PASS {len(jobs)} additional scripts, {total} rows',flush=True)
+
+
+def verify_additions(temp):
+    for name in ['audit','lots','coverage','signals','report','actions']:
+        dest = temp/name
+        dest.mkdir()
+        for item in (ROOT/name).iterdir():
+            if item.is_file() and item.suffix in ['.py','.csv','.psv'] and not item.name.startswith('_'):
+                shutil.copyfile(item,dest/item.name)
+    expected = [
+        'audit/signals.csv','audit/scenarios.csv','audit/events.csv',
+        'audit/halts_results.csv','audit/halts_conflicts.csv','audit/halts_orders.csv',
+        'audit/halts_nav.csv','audit/halts_blocked.csv',
+        'lots/summary.csv','lots/summary_audited.csv',
+        'signals/crossings.csv','signals/paths.csv','signals/rotation.csv',
+        'report/etf_comparison.csv','report/fees.csv','report/monthly.csv',
+    ]
+    for item in expected:
+        (temp/item).unlink()
+    run(temp,'coverage/build.py','--check')
+    run(temp,'audit/check.py')
+    run(temp,'audit/recheck_halts.py')
+    run(temp,'actions/check.py')
+    run(temp,'lots/replay.py',quiet=True)
+    run(temp,'lots/replay.py','--audited-halts',quiet=True)
+    run(temp,'lots/test_replay.py')
+    run(temp,'signals/replay.py')
+    run(temp,'report/chart.py')
+    run(temp,'report/compare.py')
+    for item in expected:
+        assert_table_equal(ROOT/item,temp/item)
+    assert (ROOT/'report/etf_comparison.svg').read_bytes()==(temp/'report/etf_comparison.svg').read_bytes()
+    def read(name):
+        with (temp/name).open(encoding='utf-8-sig',newline='') as src:
+            return list(csv.DictReader(src))
+    assert len(read('audit/halts_conflicts.csv')) == 79
+    keys = lambda day: (day['date'],day['ticker'],day['phase'])
+    docs = {keys(r) for r in read('audit/halts.csv')}
+    sany = read('coverage/sany_halts.csv')
+    assert len(sany)==7 and {keys(r) for r in sany} <= docs
+    print('PASS additional evidence and simulations')
+
+
+if __name__ == '__main__':
+    if not __debug__:
+        raise RuntimeError('Please run with assertions enabled')
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--extended',action='store_true',help='Also check the original pandas-based tables')
+    args = parser.parse_args()
+    with tempfile.TemporaryDirectory() as name:
+        root = Path(name)
+        verify_archive(root,args.extended)
+        verify_additions(root)

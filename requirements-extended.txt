@@ -1,0 +1,3 @@
+# Python 3.12, only needed by verify.py --extended
+numpy==2.5.5
+pandas==2.3.3

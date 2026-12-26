@@ -1,0 +1,5 @@
+# Preserve reference bytes, including source line endings, for hash checks.
+baseline/** -text
+*.csv -text
+*.psv -text
+*.svg -text

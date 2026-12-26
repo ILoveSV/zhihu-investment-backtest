@@ -148,7 +148,7 @@ def market_data(events):
     return quote
 
 
-def simulate(book, phase, quotes, variant, halts=HALTS):
+def simulate(book, phase, quotes, variant, halts=HALTS, fee=FEE):
     units, due = defaultdict(float), defaultdict(float)
     cash = peak = 1.
     loss = turnover = 0.
@@ -185,11 +185,11 @@ def simulate(book, phase, quotes, variant, halts=HALTS):
             sales = {c: -n for c, n in deltas.items() if n < -1e-10 and c not in blocked}
             buys_wanted = {c: n for c, n in deltas.items() if n > 1e-10 and c not in blocked}
             sells = sum(sales.values())
-            cash += sells * (1 - FEE)
+            cash += sells * (1 - fee)
             demand = sum(buys_wanted.values())
-            ratio = min(1., max(0., cash) / (1 + FEE) / demand) if demand else 0.
+            ratio = min(1., max(0., cash) / (1 + fee) / demand) if demand else 0.
             buys = demand * ratio
-            cash -= buys * (1 + FEE)
+            cash -= buys * (1 + fee)
             for c in sorted(set(sales) | set(buys_wanted)):
                 gross = sales[c] if c in sales else buys_wanted[c] * ratio
                 if gross <= 1e-10:
@@ -198,7 +198,7 @@ def simulate(book, phase, quotes, variant, halts=HALTS):
                 size = gross / mark[c]
                 units[c] += size * (-1 if side == 'sell' else 1)
                 assert units[c] >= -1e-10
-                orders[d, c, side] = (mark[c], size, gross, gross * FEE)
+                orders[d, c, side] = (mark[c], size, gross, gross * fee)
         assert cash >= -1e-10
         total = cash + sum(due.values()) + sum(units[c] * quotes[d, c]['close'] for c in tickers)
         nav[d] = (total, cash, buys, sells, sum(due.values()))
