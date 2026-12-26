@@ -1,0 +1,1276 @@
+{
+  "series": "ETF策略研究｜ETF全天候策略百万实盘",
+  "units": "integer fen for all monetary values",
+  "interpretation": "Only transcribed nonzero rows. Omitted holdings are not zeros or trade events. No codes inferred. Session date uses numbering convention; last-edited timestamp cannot establish initial publication. Not a backtest input.",
+  "snapshots": [
+    {
+      "period": 210,
+      "session_date": "2025-12-02",
+      "source_url": "https://zhuanlan.zhihu.com/p/1979232028500202390",
+      "page_local_time": "2025-12-02 17:55",
+      "page_time_kind": "published",
+      "total_assets_fen": 119609354,
+      "reported_invested_fen": 119603320,
+      "reported_balance_fen": 6034,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "通信ETF",
+          "value_fen": 15439580,
+          "security_code": null
+        },
+        {
+          "displayed_label": "红利央企",
+          "value_fen": 14911920,
+          "security_code": null
+        },
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 14793880,
+          "security_code": null
+        },
+        {
+          "displayed_label": "银华日利",
+          "value_fen": 15170250,
+          "security_code": null
+        },
+        {
+          "displayed_label": "科创债券",
+          "value_fen": 14973150,
+          "security_code": null
+        },
+        {
+          "displayed_label": "自由现金",
+          "value_fen": 14740800,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中证2000",
+          "value_fen": 14725240,
+          "security_code": null
+        },
+        {
+          "displayed_label": "纳指生物",
+          "value_fen": 14848500,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 212,
+      "session_date": "2025-12-04",
+      "source_url": "https://zhuanlan.zhihu.com/p/1979934931422564805",
+      "page_local_time": "2025-12-04 16:28",
+      "page_time_kind": "last_edited",
+      "total_assets_fen": 120362127,
+      "reported_invested_fen": 120343250,
+      "reported_balance_fen": 18877,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "纳指生物",
+          "value_fen": 15532500,
+          "security_code": null
+        },
+        {
+          "displayed_label": "通信ETF",
+          "value_fen": 15422810,
+          "security_code": null
+        },
+        {
+          "displayed_label": "红利央企",
+          "value_fen": 14840400,
+          "security_code": null
+        },
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 15178560,
+          "security_code": null
+        },
+        {
+          "displayed_label": "创业板50",
+          "value_fen": 14639220,
+          "security_code": null
+        },
+        {
+          "displayed_label": "银华日利",
+          "value_fen": 15169800,
+          "security_code": null
+        },
+        {
+          "displayed_label": "日经ETF",
+          "value_fen": 14613960,
+          "security_code": null
+        },
+        {
+          "displayed_label": "科创债券",
+          "value_fen": 14946000,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 216,
+      "session_date": "2025-12-08",
+      "source_url": "https://zhuanlan.zhihu.com/p/1981388591960699056",
+      "page_local_time": "2025-12-08 16:44",
+      "page_time_kind": "last_edited",
+      "total_assets_fen": 120913913,
+      "reported_invested_fen": 120894530,
+      "reported_balance_fen": 19383,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "创业板50",
+          "value_fen": 15330600,
+          "security_code": null
+        },
+        {
+          "displayed_label": "高端装备",
+          "value_fen": 15117520,
+          "security_code": null
+        },
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 15308960,
+          "security_code": null
+        },
+        {
+          "displayed_label": "银华日利",
+          "value_fen": 15169950,
+          "security_code": null
+        },
+        {
+          "displayed_label": "科创债券",
+          "value_fen": 14940000,
+          "security_code": null
+        },
+        {
+          "displayed_label": "自由现金",
+          "value_fen": 14928840,
+          "security_code": null
+        },
+        {
+          "displayed_label": "H股金融",
+          "value_fen": 14889160,
+          "security_code": null
+        },
+        {
+          "displayed_label": "纳指生物",
+          "value_fen": 15209500,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 217,
+      "session_date": "2025-12-09",
+      "source_url": "https://zhuanlan.zhihu.com/p/1981750293235512342",
+      "page_local_time": "2025-12-09 16:42",
+      "page_time_kind": "published",
+      "total_assets_fen": 120879408,
+      "reported_invested_fen": 120872830,
+      "reported_balance_fen": 6578,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "创业板50",
+          "value_fen": 15380700,
+          "security_code": null
+        },
+        {
+          "displayed_label": "通信ETF",
+          "value_fen": 15402560,
+          "security_code": null
+        },
+        {
+          "displayed_label": "纳指生物",
+          "value_fen": 15219000,
+          "security_code": null
+        },
+        {
+          "displayed_label": "银华日利",
+          "value_fen": 15170550,
+          "security_code": null
+        },
+        {
+          "displayed_label": "政金债",
+          "value_fen": 14914510,
+          "security_code": null
+        },
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 15282880,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中韩芯片",
+          "value_fen": 14905800,
+          "security_code": null
+        },
+        {
+          "displayed_label": "香港证券",
+          "value_fen": 14596830,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 218,
+      "session_date": "2025-12-10",
+      "source_url": "https://zhuanlan.zhihu.com/p/1982107249913657055",
+      "page_local_time": "2025-12-10 16:20",
+      "page_time_kind": "published",
+      "total_assets_fen": 120972516,
+      "reported_invested_fen": 120958320,
+      "reported_balance_fen": 14196,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 30632050,
+          "security_code": null
+        },
+        {
+          "displayed_label": "通信ETF",
+          "value_fen": 15539720,
+          "security_code": null
+        },
+        {
+          "displayed_label": "政金债",
+          "value_fen": 14923350,
+          "security_code": null
+        },
+        {
+          "displayed_label": "银华日利",
+          "value_fen": 15171300,
+          "security_code": null
+        },
+        {
+          "displayed_label": "创业板50",
+          "value_fen": 15350640,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中韩芯片",
+          "value_fen": 14829750,
+          "security_code": null
+        },
+        {
+          "displayed_label": "香港证券",
+          "value_fen": 14511510,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 220,
+      "session_date": "2025-12-12",
+      "source_url": "https://zhuanlan.zhihu.com/p/1983665955096782330",
+      "page_local_time": "2025-12-14 23:34",
+      "page_time_kind": "last_edited",
+      "total_assets_fen": 119700726,
+      "reported_invested_fen": 119689770,
+      "reported_balance_fen": 10856,
+      "reported_balance_kind": "available",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 100,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 30005340,
+          "security_code": null
+        },
+        {
+          "displayed_label": "高端装备",
+          "value_fen": 14760200,
+          "security_code": null
+        },
+        {
+          "displayed_label": "创业板50",
+          "value_fen": 15300540,
+          "security_code": null
+        },
+        {
+          "displayed_label": "政金债",
+          "value_fen": 14937780,
+          "security_code": null
+        },
+        {
+          "displayed_label": "银华日利",
+          "value_fen": 15171900,
+          "security_code": null
+        },
+        {
+          "displayed_label": "香港证券",
+          "value_fen": 14894860,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中韩芯片",
+          "value_fen": 14619150,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 223,
+      "session_date": "2025-12-15",
+      "source_url": "https://zhuanlan.zhihu.com/p/1983925506643609574",
+      "page_local_time": "2025-12-15 16:45",
+      "page_time_kind": "last_edited",
+      "total_assets_fen": 118718699,
+      "reported_invested_fen": 118717840,
+      "reported_balance_fen": 859,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "高端装备",
+          "value_fen": 14987280,
+          "security_code": null
+        },
+        {
+          "displayed_label": "香港证券",
+          "value_fen": 14930960,
+          "security_code": null
+        },
+        {
+          "displayed_label": "银华日利",
+          "value_fen": 15172650,
+          "security_code": null
+        },
+        {
+          "displayed_label": "科创债券",
+          "value_fen": 13951700,
+          "security_code": null
+        },
+        {
+          "displayed_label": "自由现金",
+          "value_fen": 15214400,
+          "security_code": null
+        },
+        {
+          "displayed_label": "创业板50",
+          "value_fen": 14979900,
+          "security_code": null
+        },
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 29480950,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 224,
+      "session_date": "2025-12-16",
+      "source_url": "https://zhuanlan.zhihu.com/p/1984290550627718246",
+      "page_local_time": "2025-12-16 16:56",
+      "page_time_kind": "last_edited",
+      "total_assets_fen": 117432519,
+      "reported_invested_fen": 117431660,
+      "reported_balance_fen": 859,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "银华日利",
+          "value_fen": 15174600,
+          "security_code": null
+        },
+        {
+          "displayed_label": "科创债券",
+          "value_fen": 13944280,
+          "security_code": null
+        },
+        {
+          "displayed_label": "高端装备",
+          "value_fen": 14922400,
+          "security_code": null
+        },
+        {
+          "displayed_label": "自由现金",
+          "value_fen": 15060200,
+          "security_code": null
+        },
+        {
+          "displayed_label": "香港证券",
+          "value_fen": 14714360,
+          "security_code": null
+        },
+        {
+          "displayed_label": "创业板50",
+          "value_fen": 14659260,
+          "security_code": null
+        },
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 28956560,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 225,
+      "session_date": "2025-12-17",
+      "source_url": "https://zhuanlan.zhihu.com/p/1984644851896182180",
+      "page_local_time": "2025-12-17 16:24",
+      "page_time_kind": "last_edited",
+      "total_assets_fen": 119038957,
+      "reported_invested_fen": 119026560,
+      "reported_balance_fen": 12397,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 29583270,
+          "security_code": null
+        },
+        {
+          "displayed_label": "创业板50",
+          "value_fen": 15200340,
+          "security_code": null
+        },
+        {
+          "displayed_label": "香港证券",
+          "value_fen": 14995940,
+          "security_code": null
+        },
+        {
+          "displayed_label": "自由现金",
+          "value_fen": 15227250,
+          "security_code": null
+        },
+        {
+          "displayed_label": "通信ETF",
+          "value_fen": 14467550,
+          "security_code": null
+        },
+        {
+          "displayed_label": "转债ETF",
+          "value_fen": 14378660,
+          "security_code": null
+        },
+        {
+          "displayed_label": "银华日利",
+          "value_fen": 15173550,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 227,
+      "session_date": "2025-12-19",
+      "source_url": "https://zhuanlan.zhihu.com/p/1985398607604630707",
+      "page_local_time": "2025-12-19 18:19",
+      "page_time_kind": "last_edited",
+      "total_assets_fen": 118686049,
+      "reported_invested_fen": 118678600,
+      "reported_balance_fen": 7449,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "香港证券",
+          "value_fen": 15060920,
+          "security_code": null
+        },
+        {
+          "displayed_label": "游戏ETF",
+          "value_fen": 14792920,
+          "security_code": null
+        },
+        {
+          "displayed_label": "自由现金",
+          "value_fen": 15368600,
+          "security_code": null
+        },
+        {
+          "displayed_label": "通信ETF",
+          "value_fen": 14273550,
+          "security_code": null
+        },
+        {
+          "displayed_label": "转债ETF",
+          "value_fen": 14439650,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中证2000",
+          "value_fen": 37424560,
+          "security_code": null
+        },
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 7318400,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 230,
+      "session_date": "2025-12-22",
+      "source_url": "https://zhuanlan.zhihu.com/p/1986459274516402794",
+      "page_local_time": "2025-12-22 16:34",
+      "page_time_kind": "published",
+      "total_assets_fen": 119667088,
+      "reported_invested_fen": 119666330,
+      "reported_balance_fen": 758,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "通信ETF",
+          "value_fen": 29648840,
+          "security_code": null
+        },
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 14988800,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中证2000",
+          "value_fen": 24752000,
+          "security_code": null
+        },
+        {
+          "displayed_label": "转债ETF",
+          "value_fen": 14512410,
+          "security_code": null
+        },
+        {
+          "displayed_label": "自由现金",
+          "value_fen": 15394300,
+          "security_code": null
+        },
+        {
+          "displayed_label": "创业板50",
+          "value_fen": 5323500,
+          "security_code": null
+        },
+        {
+          "displayed_label": "香港证券",
+          "value_fen": 15046480,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 231,
+      "session_date": "2025-12-23",
+      "source_url": "https://zhuanlan.zhihu.com/p/1986819529326740405",
+      "page_local_time": "2025-12-23 16:25",
+      "page_time_kind": "published",
+      "total_assets_fen": 119318874,
+      "reported_invested_fen": 119313960,
+      "reported_balance_fen": 4914,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "创业板50",
+          "value_fen": 30003300,
+          "security_code": null
+        },
+        {
+          "displayed_label": "锂电池50",
+          "value_fen": 15651000,
+          "security_code": null
+        },
+        {
+          "displayed_label": "香港证券",
+          "value_fen": 15060920,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中韩芯片",
+          "value_fen": 29188320,
+          "security_code": null
+        },
+        {
+          "displayed_label": "转债ETF",
+          "value_fen": 14472820,
+          "security_code": null
+        },
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 14937600,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 232,
+      "session_date": "2025-12-24",
+      "source_url": "https://zhuanlan.zhihu.com/p/1987275365694055088",
+      "page_local_time": "2025-12-24 22:37",
+      "page_time_kind": "last_edited",
+      "total_assets_fen": 119840324,
+      "reported_invested_fen": 119827050,
+      "reported_balance_fen": 13274,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "中韩芯片",
+          "value_fen": 14729400,
+          "security_code": null
+        },
+        {
+          "displayed_label": "转债ETF",
+          "value_fen": 14568050,
+          "security_code": null
+        },
+        {
+          "displayed_label": "通信ETF",
+          "value_fen": 15675000,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中证2000",
+          "value_fen": 15594000,
+          "security_code": null
+        },
+        {
+          "displayed_label": "科创指基",
+          "value_fen": 22611800,
+          "security_code": null
+        },
+        {
+          "displayed_label": "银华日利",
+          "value_fen": 14164780,
+          "security_code": null
+        },
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 7459200,
+          "security_code": null
+        },
+        {
+          "displayed_label": "香港证券",
+          "value_fen": 15024820,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 233,
+      "session_date": "2025-12-25",
+      "source_url": "https://zhuanlan.zhihu.com/p/1987553907644309751",
+      "page_local_time": "2025-12-25 17:03",
+      "page_time_kind": "published",
+      "total_assets_fen": 120556986,
+      "reported_invested_fen": 120550280,
+      "reported_balance_fen": 6706,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "科创指基",
+          "value_fen": 22995900,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中证2000",
+          "value_fen": 15797400,
+          "security_code": null
+        },
+        {
+          "displayed_label": "高端装备",
+          "value_fen": 15680000,
+          "security_code": null
+        },
+        {
+          "displayed_label": "香港证券",
+          "value_fen": 15068140,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中韩芯片",
+          "value_fen": 14770560,
+          "security_code": null
+        },
+        {
+          "displayed_label": "转债ETF",
+          "value_fen": 14646160,
+          "security_code": null
+        },
+        {
+          "displayed_label": "银华日利",
+          "value_fen": 14164920,
+          "security_code": null
+        },
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 7427200,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 234,
+      "session_date": "2025-12-26",
+      "source_url": "https://zhuanlan.zhihu.com/p/1987963279608399017",
+      "page_local_time": "2025-12-26 20:10",
+      "page_time_kind": "published",
+      "total_assets_fen": 120898118,
+      "reported_invested_fen": 120888980,
+      "reported_balance_fen": 9138,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "高端装备",
+          "value_fen": 30123540,
+          "security_code": null
+        },
+        {
+          "displayed_label": "科创指基",
+          "value_fen": 22979200,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中证2000",
+          "value_fen": 15752200,
+          "security_code": null
+        },
+        {
+          "displayed_label": "香港证券",
+          "value_fen": 15125900,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中韩芯片",
+          "value_fen": 14888160,
+          "security_code": null
+        },
+        {
+          "displayed_label": "转债ETF",
+          "value_fen": 14631180,
+          "security_code": null
+        },
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 7388800,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 237,
+      "session_date": "2025-12-29",
+      "source_url": "https://zhuanlan.zhihu.com/p/1988997680400200919",
+      "page_local_time": "2025-12-29 16:40",
+      "page_time_kind": "published",
+      "total_assets_fen": 121550836,
+      "reported_invested_fen": 121538790,
+      "reported_balance_fen": 12046,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 7331200,
+          "security_code": null
+        },
+        {
+          "displayed_label": "转债ETF",
+          "value_fen": 14590520,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中证2000",
+          "value_fen": 15729600,
+          "security_code": null
+        },
+        {
+          "displayed_label": "H股金融",
+          "value_fen": 14910930,
+          "security_code": null
+        },
+        {
+          "displayed_label": "科创指基",
+          "value_fen": 22995900,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中韩芯片",
+          "value_fen": 15235080,
+          "security_code": null
+        },
+        {
+          "displayed_label": "高端装备",
+          "value_fen": 30745560,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 238,
+      "session_date": "2025-12-30",
+      "source_url": "https://zhuanlan.zhihu.com/p/1989356923015944053",
+      "page_local_time": "2025-12-30 16:28",
+      "page_time_kind": "published",
+      "total_assets_fen": 121702296,
+      "reported_invested_fen": 121690250,
+      "reported_balance_fen": 12046,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "高端装备",
+          "value_fen": 30508600,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中证2000",
+          "value_fen": 15752200,
+          "security_code": null
+        },
+        {
+          "displayed_label": "转债ETF",
+          "value_fen": 14623690,
+          "security_code": null
+        },
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 7392000,
+          "security_code": null
+        },
+        {
+          "displayed_label": "科创指基",
+          "value_fen": 23062700,
+          "security_code": null
+        },
+        {
+          "displayed_label": "H股金融",
+          "value_fen": 14986620,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中韩芯片",
+          "value_fen": 15364440,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 272,
+      "session_date": "2026-02-02",
+      "source_url": "https://zhuanlan.zhihu.com/p/2001713251017332407",
+      "page_local_time": "2026-02-02 18:48",
+      "page_time_kind": "last_edited",
+      "total_assets_fen": 136329539,
+      "reported_invested_fen": 136314950,
+      "reported_balance_fen": 14589,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 25568310,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "30年国债",
+          "value_fen": 14946880,
+          "security_code": null
+        },
+        {
+          "displayed_label": "银华日利",
+          "value_fen": 23036340,
+          "security_code": null
+        },
+        {
+          "displayed_label": "消费ETF",
+          "value_fen": 14630910,
+          "security_code": null
+        },
+        {
+          "displayed_label": "创业板50",
+          "value_fen": 14635890,
+          "security_code": null
+        },
+        {
+          "displayed_label": "H股金融",
+          "value_fen": 14630880,
+          "security_code": null
+        },
+        {
+          "displayed_label": "豆粕ETF",
+          "value_fen": 14627340,
+          "security_code": null
+        },
+        {
+          "displayed_label": "半导体",
+          "value_fen": 14238400,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 280,
+      "session_date": "2026-02-10",
+      "source_url": "https://zhuanlan.zhihu.com/p/2004649133038916359",
+      "page_local_time": "2026-02-10 21:14",
+      "page_time_kind": "last_edited",
+      "total_assets_fen": 136528831,
+      "reported_invested_fen": 136516930,
+      "reported_balance_fen": 11901,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "华宝油气",
+          "value_fen": 33429750,
+          "security_code": null
+        },
+        {
+          "displayed_label": "H股金融",
+          "value_fen": 14749880,
+          "security_code": null
+        },
+        {
+          "displayed_label": "日经ETF",
+          "value_fen": 14861700,
+          "security_code": null
+        },
+        {
+          "displayed_label": "游戏ETF",
+          "value_fen": 29676960,
+          "security_code": null
+        },
+        {
+          "displayed_label": "30年国债",
+          "value_fen": 15035670,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中证2000",
+          "value_fen": 14146440,
+          "security_code": null
+        },
+        {
+          "displayed_label": "黄金ETF",
+          "value_fen": 14616530,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 325,
+      "session_date": "2026-03-27",
+      "source_url": "https://zhuanlan.zhihu.com/p/2020893413365560761",
+      "page_local_time": "2026-03-27 17:03",
+      "page_time_kind": "published",
+      "total_assets_fen": 134923586,
+      "reported_invested_fen": 134916100,
+      "reported_balance_fen": 7486,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "华宝油气",
+          "value_fen": 16960920,
+          "security_code": null
+        },
+        {
+          "displayed_label": "创业板50",
+          "value_fen": 15565550,
+          "security_code": null
+        },
+        {
+          "displayed_label": "政金债",
+          "value_fen": 10449810,
+          "security_code": null
+        },
+        {
+          "displayed_label": "易货币",
+          "value_fen": 30003000,
+          "security_code": null
+        },
+        {
+          "displayed_label": "红利50",
+          "value_fen": 15153600,
+          "security_code": null
+        },
+        {
+          "displayed_label": "HK创新药",
+          "value_fen": 31460000,
+          "security_code": null
+        },
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 15323220,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 329,
+      "session_date": "2026-03-31",
+      "source_url": "https://zhuanlan.zhihu.com/p/2022336989148587214",
+      "page_local_time": "2026-03-31 16:39",
+      "page_time_kind": "last_edited",
+      "total_assets_fen": 135032758,
+      "reported_invested_fen": 135018580,
+      "reported_balance_fen": 14178,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "HK创新药",
+          "value_fen": 31590000,
+          "security_code": null
+        },
+        {
+          "displayed_label": "政金债",
+          "value_fen": 10467270,
+          "security_code": null
+        },
+        {
+          "displayed_label": "易货币",
+          "value_fen": 29999100,
+          "security_code": null
+        },
+        {
+          "displayed_label": "红利50",
+          "value_fen": 15174720,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中证2000",
+          "value_fen": 14850160,
+          "security_code": null
+        },
+        {
+          "displayed_label": "创业板50",
+          "value_fen": 15045030,
+          "security_code": null
+        },
+        {
+          "displayed_label": "华宝油气",
+          "value_fen": 17892300,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 352,
+      "session_date": "2026-04-23",
+      "source_url": "https://zhuanlan.zhihu.com/p/2030670259993174384",
+      "page_local_time": "2026-04-23 16:32",
+      "page_time_kind": "published",
+      "total_assets_fen": 138561452,
+      "reported_invested_fen": 138517890,
+      "reported_balance_fen": 43562,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 33192000,
+          "security_code": null
+        },
+        {
+          "displayed_label": "香港证券",
+          "value_fen": 14577130,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中韩芯片",
+          "value_fen": 15542550,
+          "security_code": null
+        },
+        {
+          "displayed_label": "黄金ETF",
+          "value_fen": 15543000,
+          "security_code": null
+        },
+        {
+          "displayed_label": "转债ETF",
+          "value_fen": 10572380,
+          "security_code": null
+        },
+        {
+          "displayed_label": "创业板50",
+          "value_fen": 16217760,
+          "security_code": null
+        },
+        {
+          "displayed_label": "卫星ETF",
+          "value_fen": 16224230,
+          "security_code": null
+        },
+        {
+          "displayed_label": "创业板AI",
+          "value_fen": 16648840,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 359,
+      "session_date": "2026-04-30",
+      "source_url": "https://zhuanlan.zhihu.com/p/2033205667067114918",
+      "page_local_time": "2026-04-30 16:27",
+      "page_time_kind": "published",
+      "total_assets_fen": 140211665,
+      "reported_invested_fen": 140194140,
+      "reported_balance_fen": 17525,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "中韩芯片",
+          "value_fen": 17035270,
+          "security_code": null
+        },
+        {
+          "displayed_label": "纳指科技",
+          "value_fen": 34502400,
+          "security_code": null
+        },
+        {
+          "displayed_label": "能源化工",
+          "value_fen": 16163250,
+          "security_code": null
+        },
+        {
+          "displayed_label": "转债ETF",
+          "value_fen": 10576820,
+          "security_code": null
+        },
+        {
+          "displayed_label": "芯片ETF",
+          "value_fen": 15671880,
+          "security_code": null
+        },
+        {
+          "displayed_label": "创业板AI",
+          "value_fen": 15710520,
+          "security_code": null
+        },
+        {
+          "displayed_label": "创业板50",
+          "value_fen": 15813410,
+          "security_code": null
+        },
+        {
+          "displayed_label": "香港证券",
+          "value_fen": 14720590,
+          "security_code": null
+        }
+      ]
+    },
+    {
+      "period": 400,
+      "session_date": "2026-06-10",
+      "source_url": "https://zhuanlan.zhihu.com/p/2048064103386764639",
+      "page_local_time": "2026-06-10 16:29",
+      "page_time_kind": "published",
+      "total_assets_fen": 144157795,
+      "reported_invested_fen": 144141010,
+      "reported_balance_fen": 16785,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "H股金融",
+          "value_fen": 16923210,
+          "security_code": null
+        },
+        {
+          "displayed_label": "能源化工",
+          "value_fen": 16183360,
+          "security_code": null
+        },
+        {
+          "displayed_label": "银行ETF",
+          "value_fen": 17256460,
+          "security_code": null
+        },
+        {
+          "displayed_label": "科创债券",
+          "value_fen": 9131130,
+          "security_code": null
+        },
+        {
+          "displayed_label": "科创指基",
+          "value_fen": 17693210,
+          "security_code": null
+        },
+        {
+          "displayed_label": "法国ETF",
+          "value_fen": 17671000,
+          "security_code": null
+        },
+        {
+          "displayed_label": "标普科技",
+          "value_fen": 15740340,
+          "security_code": null
+        },
+        {
+          "displayed_label": "通信ETF",
+          "value_fen": 17049800,
+          "security_code": null
+        },
+        {
+          "displayed_label": "日经ETF",
+          "value_fen": 16492500,
+          "security_code": null
+        }
+      ]
+    }
+  ]
+}
