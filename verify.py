@@ -123,6 +123,48 @@ def verify_additions(temp):
     print('PASS additional evidence and simulations')
 
 
+def verify_top_ten(temp):
+    """Regenerate all outputs from frozen prices and evidence, without an online fetch."""
+    outputs = {
+        'alpha': ['scenarios', 'orders'],
+        'beta': ['results', 'orders', 'daily'],
+        'gamma': ['monthly', 'quarter', 'shen', 'signals', 'orders'],
+        'tea': ['levels', 'orders', 'results', 'daily'],
+        'bank': ['signals', 'results', 'orders'],
+    }
+    verified = 0
+    for group, tables in outputs.items():
+        rel = Path('top10') / group
+        dest = temp / rel
+        dest.mkdir(parents=True)
+        for item in (ROOT / rel).iterdir():
+            if item.suffix in ('.csv', '.py') and item.stem not in tables:
+                shutil.copyfile(item, dest / item.name)
+        run(temp, str(rel / 'replay.py'))
+        for extra in ('check.py', 'test_replay.py'):
+            if (dest / extra).exists():
+                run(temp, str(rel / extra))
+        for name in tables:
+            sheet = rel / (name+'.csv')
+            verified += assert_table_equal(ROOT / sheet, temp / sheet)
+
+    def rows(path):
+        with (temp / 'top10' / path).open(encoding='utf-8-sig', newline='') as f:
+            return list(csv.DictReader(f))
+    # Independent monthly purchase engines use the same notional exposure.
+    ref = {(r['start'], r['fill']):r for r in rows('alpha/scenarios.csv')
+           if r['model']=='target' and r['trigger']=='none'}
+    other = {(r['起始日'],r['成交价']):r for r in rows('gamma/monthly.csv') if r['方案']=='固定2000'}
+    assert ref.keys() == other.keys() and len(ref)==4
+    for pair in ref:
+        for x,y in [('return_pct','净收益率_pct'),('mdd_pct','最大回撤_pct')]:
+            assert abs(float(ref[pair][x])-float(other[pair][y])) < 2e-6
+    assert sum(len(rows(file)) for file in ('alpha/scenarios.csv','beta/results.csv',
+               'gamma/monthly.csv','gamma/quarter.csv','gamma/shen.csv',
+               'tea/results.csv','bank/results.csv')) == 288
+    print(f'PASS top 10, 288 scenarios incl controls, {verified} data rows')
+
+
 if __name__ == '__main__':
     if not __debug__:
         raise RuntimeError('Please run with assertions enabled')
@@ -133,3 +175,4 @@ if __name__ == '__main__':
         root = Path(name)
         verify_archive(root,args.extended)
         verify_additions(root)
+        verify_top_ten(root)
