@@ -166,6 +166,37 @@ def verify_top_ten(temp):
     print(f'PASS top 10, 304 scenarios incl controls, {verified} data rows')
 
 
+def verify_followup(temp):
+    """Never use regenerated outputs as inputs. Dot's live Markdown can keep growing."""
+    jobs = {
+        'terms': ('replay', 'checks monthly signals bridge dates shen starts'),
+        'valuation': ('replay', 'percentiles events results orders daily'),
+        'limits': ('check', 'limits limit_events calendars calendar_ranges calendar_events'),
+        'bank': ('replay', 'results orders comparison dates'),
+        'gree': ('replay', 'horizons levels earnings'),
+        'tea': ('replay', 'results orders grid'),
+        'white': ('check', 'scenarios single four_cases four_effects nov23'),
+        'ning': ('replay', 'dates summary attribution omit'),
+        'exposure': ('replay', 'results weights daily'),
+        'rotation': ('check', 'filters gaps intervals signals'),
+    }
+    count = verified = 0
+    for group, (script, output) in jobs.items():
+        rel = Path('followup') / group
+        dest = temp / rel
+        dest.mkdir(parents=True)
+        tables = output.split()
+        for item in (ROOT / rel).iterdir():
+            if item.suffix in ('.csv', '.py') and item.stem not in tables:
+                shutil.copyfile(item, dest / item.name)
+        run(temp, str(rel / (script+'.py')), quiet=True)
+        for name in tables:
+            sheet = rel / (name+'.csv')
+            verified += assert_table_equal(ROOT / sheet, temp / sheet)
+            count += 1
+    print(f'PASS Dot follow-up, {len(jobs)} groups, {count} tables, {verified} rows')
+
+
 if __name__ == '__main__':
     if not __debug__:
         raise RuntimeError('Please run with assertions enabled')
@@ -177,3 +208,4 @@ if __name__ == '__main__':
         verify_archive(root,args.extended)
         verify_additions(root)
         verify_top_ten(root)
+        verify_followup(root)
