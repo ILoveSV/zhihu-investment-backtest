@@ -212,6 +212,28 @@ def order_effect(check):
     save(HERE/'nov23.csv',out,check)
 
 
+
+def cross_platform(snapshot):
+    """Check transcribed exposures only. Keep external publication times separate."""
+    by_date = {r['date']:r for r in snapshot}
+    cross = read(HERE/'cross_platform.csv')
+    assert len({r['日期'] for r in cross}) == len(cross) == 5
+    names = {'科创50':'A', '创业板':'B', '创业板50':'C', '创成长':'D',
+             '中证500':'E', '中证1000':'F', '沪深300':'G', '上证50':'H', '科创创业':'I'}
+    for row in cross:
+        day = row['日期']
+        src = by_date[day]
+        assert row['出处'].startswith('https://caifuhao.eastmoney.com/news/'+day.replace('-', ''))
+        assert row['财富号显示时间'] > '15:00' and src['next_session'] > day
+        assert row['原快照状态'] == src['link_change']
+        parts = [chunk.split() for chunk in row['持仓披露'].split(' / ')]
+        assert sum(int(weight.rstrip('%')) for _,weight in parts) == int(row['仓位合计_pct'])
+        codes = ' '.join(names[label]+weight.rstrip('%') for label,weight in parts)
+        assert codes == row['对应底稿编码'] == src['tag']
+    assert [r['日期'] for r in cross if r['原快照状态']=='missing'] == ['2026-11-12']
+    print('5 cross-platform weights matched, 1 missing Zhihu link corroborated externally')
+
+
 if __name__=='__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check',action='store_true',help='Verify stored results without writing.')
@@ -221,6 +243,7 @@ if __name__=='__main__':
     assert hashlib.sha256(SNAPSHOT.read_bytes()).hexdigest() == (
         'f24752cd6d25443575a0d44fc6cc40e78b3e3afd2b7ee636ec9b0a6f8229bc4d')
     snapshot = read(SNAPSHOT)
+    cross_platform(snapshot)
     fields = [{k:r[k] for k in ('date','time','url','positions','dot_state')} for r in snapshot]
     assert reconcile(fields) == snapshot
     if args.source:
