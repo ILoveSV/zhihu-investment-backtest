@@ -131,6 +131,7 @@ def verify_top_ten(temp):
         'gamma': ['monthly', 'quarter', 'shen', 'signals', 'orders'],
         'tea': ['levels', 'orders', 'results', 'daily'],
         'bank': ['signals', 'results', 'orders'],
+        'sector': ['attribution', 'daily', 'positions', 'results'],
     }
     verified = 0
     for group, tables in outputs.items():
@@ -161,8 +162,8 @@ def verify_top_ten(temp):
             assert abs(float(ref[pair][x])-float(other[pair][y])) < 2e-6
     assert sum(len(rows(file)) for file in ('alpha/scenarios.csv','beta/results.csv',
                'gamma/monthly.csv','gamma/quarter.csv','gamma/shen.csv',
-               'tea/results.csv','bank/results.csv')) == 288
-    print(f'PASS top 10, 288 scenarios incl controls, {verified} data rows')
+               'tea/results.csv','bank/results.csv','sector/results.csv')) == 304
+    print(f'PASS top 10, 304 scenarios incl controls, {verified} data rows')
 
 
 if __name__ == '__main__':

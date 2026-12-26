@@ -22,7 +22,7 @@
 
 ## 第 3 位 · TopView
 
-[2021 年基金文章转载](https://caifuhao.eastmoney.com/news/20210208182610150815850)有分类持仓和下跌加仓表述。另从[旧回答索引](https://project-gutenberg.github.io/Pincong/post/309dc6c1713f8c3822d518b4bcfc2399/)找到 TopView 引用的[知乎基金专栏入口](https://zhuanlan.zhihu.com/p/302955269)，未能核实原版和转载是否一致，不用该组合回填交易。
+[2021 年基金文章转载](https://caifuhao.eastmoney.com/news/20210208182610150815850)有分类持仓和下跌加仓表述。[第三方索引](https://project-gutenberg.github.io/Pincong/post/309dc6c1713f8c3822d518b4bcfc2399/)中混有多位答主的链接。直接打开[2020 年 11 月 21 日编辑的基金入门文](https://zhuanlan.zhihu.com/p/302955269)，署名是[涛哥投资笔记](https://www.zhihu.com/people/wang-tu-70-9)，账号与 [TopView](https://www.zhihu.com/people/topview_skyfall) 不符。该条排除。2021 年转载仍没有对应原文支持。
 
 [雪球 TopView_ 主页](https://xueqiu.com/n/Topview_)自述与知乎 TopView 相关，教育经历与[知乎署名页](https://zhuanlan.zhihu.com/p/483729142)相符，缺少双向账户认证。此次仅读取到[2026 年 6 月 7 日 23:19 的雪球文章](https://xueqiu.com/3606637792/393362485)公开索引正文，未确认在知乎同步发布。文中谈恒生科技或中概互联，建议分批、不加杠杆、仓位不超过 15%，资金期限三至五年。下表仅展示外站思路的半年中途估值，不能检验三至五年观点。
 
@@ -40,7 +40,7 @@
 
 ## 第 1 位 · 王家CFA
 
-[2022 年筹码文章](https://zhuanlan.zhihu.com/p/547310302)讨论筹码分布与止损，未给出定量集中度或仓位方案。[2021 年期货模拟赛文章](https://zhuanlan.zhihu.com/p/379656415)还讨论了其他参赛者的操作，无法归为作者本人连续交易。[2025 年 2 月 28 日转载](https://telegra.ph/王家CFA-的想法-02-28)涉及纳指定投、短债避险及做空，已从[索引](https://t.me/s/zhihu_bazaar?after=8474)定位[知乎原帖入口](https://www.zhihu.com/pin/1878720527562150929)，未核实原帖版本。这里缺入场、转回时点以及仓位和工具，无法把方向判断变成可复算的订单。已在[前轮记录](../../coverage/README.md)列过的熊猫金币主题不重复。
+[2022 年筹码文章](https://zhuanlan.zhihu.com/p/547310302)讨论筹码分布与止损，未给出定量集中度或仓位方案。[2021 年期货模拟赛文章](https://zhuanlan.zhihu.com/p/379656415)还讨论了其他参赛者的操作，无法归为作者本人连续交易。[2025 年 2 月 28 日转载](https://telegra.ph/王家CFA-的想法-02-28)涉及纳指定投、短债避险及做空，已从[索引](https://t.me/s/zhihu_bazaar?after=8474)定位[知乎原帖入口](https://www.zhihu.com/pin/1878720527562150929)。现已打开知乎原帖，核到 2025 年 2 月 28 日 08:21 发布，作者当时不看好纳指定投，提出做空或持有短债两条不同路径。这里缺入场、转回时点以及仓位和工具，无法把方向判断变成可复算的订单。已在[前轮记录](../../coverage/README.md)列过的熊猫金币主题不重复。
 
 ## 复核方法
 

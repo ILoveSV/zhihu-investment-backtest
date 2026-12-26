@@ -45,4 +45,4 @@
 
 ## 第 7 位 · 老倌慢谈
 
-[知乎指数基金圆桌](https://www.zhihu.com/roundtable/zhishujijin)显示其自述以红利养老为方向。[主页](https://www.zhihu.com/people/gupiaotouzi)及[日本商社文章](https://zhuanlan.zhihu.com/p/1902499349755335305)在本轮公开请求中未能取得正文。现有证据仍缺红利筛选的截止日、阈值、权重及换仓记录，亦未核对到覆盖半年的可执行持仓链。原包的[日本商社等权案例](../../baseline/laoguan_thesis_results.csv)只用于主题比较。未用红利 ETF 替代其实际投资。
+[知乎指数基金圆桌](https://www.zhihu.com/roundtable/zhishujijin)显示其自述以红利养老为方向。[日本商社文章](https://zhuanlan.zhihu.com/p/1902499349755335305)已从知乎原文核到作者、2025 年 5 月 4 日 23:13 发布时间及短评。正文讨论巴菲特的增持预期和高股息等特征，未见作者个人买入比例。现有证据仍缺红利筛选的截止日、阈值、权重及换仓记录，亦未核对到覆盖半年的可执行持仓链。原包的[日本商社等权案例](../../baseline/laoguan_thesis_results.csv)只用于主题比较。未用红利 ETF 替代其实际投资。

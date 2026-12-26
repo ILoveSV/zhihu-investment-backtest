@@ -1,4 +1,4 @@
-"""Check four reported levels. Model only the two numerical exposure snapshots."""
+"""Check four reported levels. Test the sensitivity to missing exposure and security choices."""
 import csv
 from pathlib import Path
 from statistics import fmean
@@ -32,8 +32,12 @@ weights = {r['date']: float(r['weight']) for r in observations if r['weight']}
 series = prices('sse_price_index')
 days = list(series)
 assert days == sorted(days) and len(levels) == 4
-assert list(weights) == ['2026-06-23', '2026-12-17']
-first, second = weights
+assert len(weights) == 10 and list(weights) == sorted(weights)
+first, second = min(weights), max(weights)
+assert (first, second) == ('2026-06-23', '2026-12-17')
+assert all(0 < w < 1 for w in weights.values())
+assert all(r['display_time'].split()[-1] > '15:00' for r in observations if r['weight'])
+assert weights['2026-08-24'] == .95 and weights['2026-08-26'] == .70
 
 
 def ma(i, n):
@@ -105,19 +109,30 @@ def main():
     results, orders, path = [], [], []
     for code in ['sh510210','sh510300','sz159915']:
         for phase in ['open','close']:
-            for name,targets in [('two_points',weights),('hold',{first:weights[first]})]:
+            for name,targets in [('sampled', weights),
+                                 ('two_points',{first:weights[first],second:weights[second]}),
+                                 ('hold',{first:weights[first]})]:
                 row, trades, nav = simulate(code,phase,name,targets)
                 results.append(row)
                 orders.extend(trades)
                 path.extend(nav)
-                if name == 'two_points':
+                # Rebuild terminal wealth from signed flows at the actual model prices.
+                net = sum(t[-2] / t[-3] for t in trades) * float(prices(code)[END]['close'])
+                net -= sum(t[-2] + t[-1] for t in trades)
+                assert abs(net*100-row[-2]) < 2e-6
+                assert len(trades) == len(targets)
+                assert all(o[3]<o[4] for o in trades)
+                if name == 'sampled':
+                    full = nav
+                elif name == 'two_points':
+                    assert [r[3:] for r in full if r[3]<='2026-06-29'] == [r[3:] for r in nav if r[3]<='2026-06-29']
                     prior = nav
                 else:
                     assert [r[3:] for r in prior if r[3]<=second] == [r[3:] for r in nav if r[3]<=second]
     write('results.csv','ticker fill model start end sessions return_pct mdd_pct',results)
     write('orders.csv','ticker fill model observation trade weight_before target price signed_amount cost',orders)
     write('daily.csv','ticker fill model date cash shares nav',path)
-    print('Checked',len(results),'two-point and hold scenarios,',len(orders),'orders')
+    print('Checked',len(results),'sampled, two-point and hold scenarios,',len(orders),'orders')
 
 
 if __name__ == '__main__':
