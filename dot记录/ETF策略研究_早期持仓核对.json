@@ -1,7 +1,7 @@
 {
   "series": "ETF策略研究｜ETF全天候策略百万实盘",
   "units": "integer fen for all monetary values",
-  "interpretation": "Only transcribed nonzero rows. Omitted holdings are not zeros or trade events. No codes inferred. Session date uses numbering convention; last-edited timestamp cannot establish initial publication. Not a backtest input.",
+  "interpretation": "Only transcribed nonzero rows. Omitted holdings are not zeros or trade events. No codes inferred. Session date uses numbering convention; last-edited timestamp cannot establish initial publication. Not a backtest input. Official short-name mapping evidence is stored separately from the author's displayed data; share quantities derived from screenshot values and prices are checks, not recorded executions.",
   "snapshots": [
     {
       "period": 210,
@@ -1409,5 +1409,70 @@
         }
       ]
     }
-  ]
+  ],
+  "label_mapping_evidence_2026_12_27": [
+    {
+      "displayed_label": "中韩芯片",
+      "candidate_security_code": "513310",
+      "exchange_source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-01-22/513310_20260122_YKVA.pdf",
+      "note": "2025年四季报场内简称精确相同，1/5该作者正文亦列该代码和扩位简称，但未见持仓编号字段。",
+      "price_quantity_crosschecks": [
+        {
+          "period": 246,
+          "screenshot_price_milli_yuan": 3126,
+          "market_value_implied_units": 53000
+        }
+      ]
+    },
+    {
+      "displayed_label": "科创指基",
+      "candidate_security_code": "588030",
+      "exchange_source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-12-08/511130_20251208_9JWS.pdf",
+      "note": "2025年12月申赎代办券商公告精确匹配短称。",
+      "price_quantity_crosschecks": [
+        {
+          "period": 244,
+          "screenshot_price_milli_yuan": 1430,
+          "market_value_implied_units": 167000
+        },
+        {
+          "period": 246,
+          "screenshot_price_milli_yuan": 1487,
+          "market_value_implied_units": 170900
+        }
+      ]
+    },
+    {
+      "displayed_label": "转债ETF",
+      "candidate_security_code": "511380",
+      "exchange_source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-06-26/511380_20250626_8OL5.pdf",
+      "note": "2025年产品概要精确匹配场内简称；不能仅凭扩位可转债ETF归并其它产品。",
+      "price_quantity_crosschecks": [
+        {
+          "period": 244,
+          "screenshot_price_milli_yuan": 13865,
+          "market_value_implied_units": 10700
+        },
+        {
+          "period": 246,
+          "screenshot_price_milli_yuan": 14101,
+          "market_value_implied_units": 11300
+        }
+      ]
+    }
+  ],
+  "unresolved_label_collision_example": {
+    "displayed_label": "高端装备",
+    "candidates": [
+      {
+        "code": "516320",
+        "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-31/516320_20260331_IYSK.pdf"
+      },
+      {
+        "code": "159638",
+        "source": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225528199.PDF"
+      }
+    ],
+    "reason": "两只基金的正式简称或扩位简称均含高端装备，截图只给截断名。代码不回填。"
+  }
 }
