@@ -1665,6 +1665,74 @@
         325,
         329
       ]
+    },
+    {
+      "displayed_label": "创业板50",
+      "candidate_security_code": "159949",
+      "exchange_source_url": "https://www.huaan.com.cn/upload2010/2025/03/20/135743778_75bade9a-529e-3cfb-a0de-9b99339b96e0.pdf",
+      "note": "华安2025年产品概要确认该代码和标的，不能以指数名排除其他产品。",
+      "periods": [
+        212,
+        216,
+        217,
+        218,
+        220,
+        223,
+        224,
+        225,
+        230,
+        231,
+        272,
+        325,
+        329,
+        352,
+        359
+      ]
+    },
+    {
+      "displayed_label": "华宝油气",
+      "candidate_security_code": "162411",
+      "exchange_source_url": "https://www.fsfund.com/fund/162411/fundDetail.shtml",
+      "note": "华宝人民币场内LOF候选，不能把同基金美元份额或其他油气ETF视作同标的。",
+      "periods": [
+        280,
+        325,
+        329
+      ]
+    },
+    {
+      "displayed_label": "政金债",
+      "candidate_security_code": "511520",
+      "exchange_source_url": "https://etf.sse.com.cn/fundtrends/c/5710499.shtml",
+      "note": "上交所原上市资料扩位简称为政金债券ETF；截图截断、未显示代码。",
+      "periods": [
+        217,
+        218,
+        220,
+        325,
+        329
+      ]
+    },
+    {
+      "displayed_label": "日经ETF",
+      "candidate_security_code": "513520",
+      "exchange_source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2024-04-19/513520_20240419_0YZM.pdf",
+      "note": "华夏2024一季报场内简称完全相同；不能仅用日经225指数排除同指数产品。",
+      "periods": [
+        212,
+        280,
+        400
+      ]
+    },
+    {
+      "displayed_label": "30年国债",
+      "candidate_security_code": "511090",
+      "exchange_source_url": "https://www.sse.com.cn/disclosure/announcement/general/jjzssgg/c/c_20251217_10801955.shtml",
+      "note": "同阶段上交所公告简称精确相同；另一实际产品511130的场内简称为国债30年（https://etf.sse.com.cn/disclosure/ssenotice/c/c_20251229_10803315.shtml），故仍待截图或行情确认。",
+      "periods": [
+        272,
+        280
+      ]
     }
   ],
   "unresolved_label_collision_example": {
