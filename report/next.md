@@ -1,5 +1,12 @@
 # 研究进度与待查项
 
+## 2026-12-27 13:01 的 Dot 快照
+
+本轮至 [be30199](https://github.com/ILoveSV/zhihu-investment-backtest/commit/be301991254863bc03aa33a5d5a0ba77410d0412)。完成[人神共奋股票配置代理](../followup/overseas/README.md)和老倌[一期](../followup/first/README.md)、[二期](../followup/second/README.md)。老倌尚余 8 套，优先查白酒、金融、医药和两套新能源。取消卡、关停时点和缺失的权重应分别处理。
+
+- [白云飞](../dot记录/宜昌白云飞_早期财富号逐笔补录.md)新增年度表。可与作者 1,618 条自报净值按自然年复算并检查回撤，独立于读者跟单结果。
+- [匡醍量化](../dot记录/匡醍量化_公开研究与第三方实盘辨析.md)涉及机构研究和第三方案例。先筛查可公开复核且有明确时点的规则，勿归成机构实盘。
+
 ## 2026-12-27 12:50 的 Dot 快照
 
 已核至 [ce34e3b](https://github.com/ILoveSV/zhihu-investment-backtest/commit/ce34e3b7df2c891c759a8ae8ae9d61e306b35629)。完成[老倌高股息](../followup/highdiv/README.md)、[低估修复](../followup/repair/README.md)和[马风两期配置](../followup/barbell/README.md)。老倌还剩 10 套，优先一期、二期、白酒，核实送转及非完整目标。

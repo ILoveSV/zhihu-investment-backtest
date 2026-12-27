@@ -1,0 +1,5 @@
+ticker,start,end,days,sina,tencent_1,tencent_2
+sh510300,2024-11-27,2026-12-25,506,https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sh510300&scale=240&ma=no&datalen=1280,"https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510300,day,2024-08-01,2026-12-25,625,",
+sz159920,2024-11-27,2026-12-25,506,https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sz159920&scale=240&ma=no&datalen=1280,"https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159920,day,2024-08-01,2026-12-25,625,",
+sh513050,2024-11-27,2026-12-25,506,https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sh513050&scale=240&ma=no&datalen=1280,"https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh513050,day,2024-08-01,2026-12-25,625,",
+sh000001,2024-11-27,2026-12-25,506,https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sh000001&scale=240&ma=no&datalen=1280,"https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000001,day,2024-08-01,2026-12-25,625,",
