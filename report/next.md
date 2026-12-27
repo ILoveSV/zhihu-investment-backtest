@@ -1,5 +1,13 @@
 # 研究进度与待查项
 
+## 2026-12-27 13:20 的 Dot 快照
+
+已核对至 [b6c67c4](https://github.com/ILoveSV/zhihu-investment-backtest/commit/b6c67c452263bd0163c5e8526d839cb3b3d7de49)。独立取回[白云飞 81 页总资产](../followup/white_nav/README.md)，自然年、截图与交易窗口均已对账。补做老倌[白酒](../followup/liquor/README.md)、[医药](../followup/medicine/README.md)和[两个新能源组合](../followup/ev/README.md)，已分析 8 套，剩金融、关停组合、港股和美股。
+
+- [白云飞](../followup/white_nav/ledger.csv)有 738 天带持仓明细、另有 636 天带时分格式。可先查 2024 年 9 月 27 日至 10 月 8 日的 159949 真实股数和交易限制。按明细的市值和股数反推收盘价，避免直接乘以页面两位小数单价。标准券、回购与可用余额分开，日志日期不能替代可见时点。
+- Dot 新增[望京博格](../dot记录/望京博格_三账户周报与2026上半年卖出图.md)周报后场内图共 21 个时点，可把 6 月 26 日、10 月 30 日与 11 月 6 日份额加入[航空航天核对](../followup/wangjing/addition.md)，核第 350、371 期。不要用场内账户涨跌推三账户收益。
+- [ETF策略研究第 244 至 246 天](../dot记录/ETF策略研究_早期缺口逐日索引.md)中第 245 天持仓图重复，1 月 6 日暂不补交易，另查总资产和盈亏的逐日差额。老倌的[金融组合](../dot记录/老倌慢谈_雪球金融与医药调仓.md)可优先按有效调仓卡复算。
+
 ## 2026-12-27 13:01 的 Dot 快照
 
 本轮至 [be30199](https://github.com/ILoveSV/zhihu-investment-backtest/commit/be301991254863bc03aa33a5d5a0ba77410d0412)。完成[人神共奋股票配置代理](../followup/overseas/README.md)和老倌[一期](../followup/first/README.md)、[二期](../followup/second/README.md)。老倌尚余 8 套，优先查白酒、金融、医药和两套新能源。取消卡、关停时点和缺失的权重应分别处理。

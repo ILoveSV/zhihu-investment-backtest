@@ -1,0 +1,5 @@
+ticker,start,end,count,sina
+sz300033,2020-10-12,2026-12-25,1509,https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sz300033&scale=240&ma=no&datalen=1900
+sh600588,2020-10-12,2026-12-25,1509,https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sh600588&scale=240&ma=no&datalen=1900
+sz002594,2020-10-12,2026-12-25,1509,https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sz002594&scale=240&ma=no&datalen=1900
+sh000001,2020-10-12,2026-12-25,1509,https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sh000001&scale=240&ma=no&datalen=1900

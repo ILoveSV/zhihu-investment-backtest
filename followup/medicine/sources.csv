@@ -1,0 +1,5 @@
+ticker,sina,sohu
+sz002821,https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sz002821&scale=240&ma=no&datalen=620,https://q.stock.sohu.com/hisHq?code=cn_002821&start=20250508&end=20261225&stat=1&order=D&period=d&callback=historySearchHandler&rt=json
+sh603259,https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sh603259&scale=240&ma=no&datalen=620,https://q.stock.sohu.com/hisHq?code=cn_603259&start=20250508&end=20261225&stat=1&order=D&period=d&callback=historySearchHandler&rt=json
+sz300347,https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sz300347&scale=240&ma=no&datalen=620,https://q.stock.sohu.com/hisHq?code=cn_300347&start=20250508&end=20261225&stat=1&order=D&period=d&callback=historySearchHandler&rt=json
+sh000001,https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sh000001&scale=240&ma=no&datalen=620,https://q.stock.sohu.com/hisHq?code=zs_000001&start=20250508&end=20261225&stat=1&order=D&period=d&callback=historySearchHandler&rt=json
