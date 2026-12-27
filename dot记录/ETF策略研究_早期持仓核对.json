@@ -1589,6 +1589,82 @@
         227,
         230
       ]
+    },
+    {
+      "displayed_label": "红利央企",
+      "candidate_security_code": "513910",
+      "exchange_source_url": "https://www.sse.com.cn/disclosure/announcement/general/jjzssgg/c/c_20251217_10802021.shtml",
+      "note": "2025同期交易所短称精确吻合，为港股通央企红利，不是A股央企红利。",
+      "seen_snapshot_periods": [
+        210,
+        212
+      ]
+    },
+    {
+      "displayed_label": "科创债券",
+      "candidate_security_code": "551030",
+      "exchange_source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-07-14/551030_20250714_955L.pdf#page=3",
+      "note": "上市文件的准确场内简称；是科技创新公司债基金。不能当科创股票篮子或现金。",
+      "seen_snapshot_periods": [
+        210,
+        212,
+        216,
+        223,
+        224,
+        400
+      ]
+    },
+    {
+      "displayed_label": "中证2000",
+      "candidate_security_code": "563300",
+      "exchange_source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-06-16/516780_20250616_RX8B.pdf#page=1",
+      "note": "交易所代为披露的多基金公告明确该代码短称。跟踪该指数的其他ETF（如159531）也存在；如软件缩短展示名称，仍需截图代码或价格和数量验证。",
+      "seen_snapshot_periods": [
+        210,
+        227,
+        230,
+        232,
+        233,
+        234,
+        237,
+        238,
+        244,
+        246,
+        280,
+        329
+      ]
+    },
+    {
+      "displayed_label": "易货币",
+      "candidate_security_code": "511800",
+      "exchange_source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-11-18/511800_20251118_PY5N.pdf#page=1",
+      "note": "易方达货币E场内基金份额，需与可用现金及银华日利分列。",
+      "seen_snapshot_periods": [
+        325,
+        329
+      ]
+    },
+    {
+      "displayed_label": "纳指生物",
+      "candidate_security_code": "513290",
+      "exchange_source_url": "https://www.99fund.com/main/a/20230413/12789047.shtml",
+      "note": "管理人2023年正式变更为纳指生物；与标普生科159502为不同指数、不同产品。",
+      "seen_snapshot_periods": [
+        210,
+        212,
+        216,
+        217
+      ]
+    },
+    {
+      "displayed_label": "红利50",
+      "candidate_security_code": "515450",
+      "exchange_source_url": "https://www.nffund.com/main/files/2025/12/09/704717368843.pdf#page=1",
+      "note": "南方产品概要的场内简称与代码候选。不能与央红利50、红利央企等替换。",
+      "seen_snapshot_periods": [
+        325,
+        329
+      ]
     }
   ],
   "unresolved_label_collision_example": {
