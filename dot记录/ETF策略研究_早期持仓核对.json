@@ -1509,8 +1509,8 @@
         "source": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225528199.PDF"
       }
     ],
-    "reason": "At least two historical products used this label. The Jan 5 screenshot confirms exact price 1.093, but the Jan 7 price is partly obscured, so no definitive holdings code and no inferred execution sequence.",
-    "status": "159638_strong_candidate_not_promoted",
+    "reason": "At least two products historically used this label. Jan 5 screenshot price 1.093 and Jan 7 implied price 1.125 give 296,200 and 148,100 units respectively; Jan 7 derives from rounding and investment-account conventions. 159638 is the stronger candidate, supported by historical primary-source naming, but the author screenshot does not display the security code and independently sourced closing quote cells still need a stable source. Jan 6 copy is not actual stale proof. Do not fill order timing.",
+    "status": "159638_strong_candidate_supported_by_independent_arithmetic_code_not_visible",
     "dated_label_primary_source": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224768756.PDF#page=48",
     "comparable_name_primary_source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-01-22/516320_20260122_AEBL.pdf#page=3",
     "name_and_index_change": {
@@ -1531,7 +1531,23 @@
         "market_value_fen": 16661250,
         "visually_verified_screenshot_price_milli_yuan": null,
         "source": "https://pic4.zhimg.com/v2-dec47d518dedbb39bf118f25c3eb867d_1440w.jpg",
-        "note": "Final price obscured by watermark; screenshot cost 0.891 is not market price. Prior historical data lookup suggested 1.125 for 159638 (148,100 units by inference) versus 1.048 for 516320 (would imply a non-integer 158,981.393); these two closes are not independently reproducible in current browser because cited data page is now 410. They remain provisional."
+        "note": "The Jan 7 market-price field is obscured, but displayed market value, holding P/L, rounded unit cost and holding return independently constrain the implied price. The unique integer solution 148,100 × 1.125 is conditional on position-level P/L being market value minus remaining position cost and the displayed cost rounded to 0.001. The visible holding return 26.23% and independently computed 26.2319% agree with that interpretation. This is derived, not direct capture of the hidden field, and not execution timing.",
+        "derived_price_and_quantity": {
+          "displayed_unit_cost_milli_yuan": 891,
+          "holding_profit_fen": 3462326,
+          "holding_return_pct_displayed": 26.23,
+          "market_value_less_holding_profit_fen": 13198924,
+          "lower_units": 148052.9893438026,
+          "upper_units": 148219.24761370016,
+          "price_tick_milli_yuan": 1,
+          "price_tick_source": "https://investor.szse.cn/knowledge/fund/trade/t20171113_538865.html",
+          "solutions": [
+            {
+              "units": 148100,
+              "implied_price_milli_yuan": 1125
+            }
+          ]
+        }
       }
     ]
   },
