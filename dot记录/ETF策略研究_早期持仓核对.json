@@ -1509,7 +1509,7 @@
         "source": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225528199.PDF"
       }
     ],
-    "reason": "At least two products historically used this label. Jan 5 screenshot price 1.093 and Jan 7 implied price 1.125 give 296,200 and 148,100 units respectively; Jan 7 derives from rounding and investment-account conventions. 159638 is the stronger candidate, supported by historical primary-source naming, but the author screenshot does not display the security code and independently sourced closing quote cells still need a stable source. Jan 6 copy is not actual stale proof. Do not fill order timing.",
+    "reason": "At least two products historically used this label. Jan 5 screenshot price 1.093 and Jan 7 implied price 1.125 give 296,200 and 148,100 units respectively; Jan 7 derives from rounding and investment-account conventions. 159638 is the stronger candidate, supported by historical primary-source naming, but the author screenshot does not display the security code and independently sourced closing quote cells still need a stable source. The Jan 6 post repeats an earlier holdings image, so it does not verify Jan 6 holdings. Do not fill order timing.",
     "status": "159638_strong_candidate_supported_by_independent_arithmetic_code_not_visible",
     "dated_label_primary_source": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224768756.PDF#page=48",
     "comparable_name_primary_source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-01-22/516320_20260122_AEBL.pdf#page=3",
@@ -1549,7 +1549,23 @@
           ]
         }
       }
-    ]
+    ],
+    "dec_29_independent_evidence": {
+      "report_date": "2025-12-29",
+      "reported_daily_return_pct": 2.06,
+      "author_market_value_change_pct": 2.0648967551622377,
+      "same_day_159638_market_reporting": "https://finance.eastmoney.com/a/202512293604805756.html",
+      "alternatively_named_516320_issuer_reference": "https://dataclouds.cninfo.com.cn/sjother2/fund/2025/20251229/bc65feb30cd044f4bc68c8254a1abd57.pdf#page=1",
+      "issuer_516320_short_name": "装备ETF",
+      "issuer_516320_extended_name_at_date": "高端装备ETF",
+      "conditional_quantity_assumption": 296200,
+      "conditional_implied_prices_milli_yuan": {
+        "2025-12-26": 1017,
+        "2025-12-29": 1038,
+        "2025-12-30": 1030
+      },
+      "note": "December 29 only independently confirms the rounded daily percentage for 159638. The three levels derive from a constant-quantity assumption and are not independently verified quotes. A matching rounded return and historical name increase confidence, but the author's code and trade history remain unverified."
+    }
   },
   "additional_unresolved_labels": [
     {
