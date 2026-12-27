@@ -1,0 +1,4 @@
+code,sina,tencent,distributions
+sh513820,https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sh513820&scale=240&ma=no&datalen=680,"https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh513820,day,2026-06-01,2026-12-25,250,",https://fundf10.eastmoney.com/fhsp_513820.html
+sz159227,https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sz159227&scale=240&ma=no&datalen=680,"https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159227,day,2026-06-01,2026-12-25,250,",https://fundf10.eastmoney.com/fhsp_159227.html
+sh512980,https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/CN_MarketData.getKLineData?symbol=sh512980&scale=240&ma=no&datalen=680,"https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512980,day,2026-06-01,2026-12-25,250,",https://fundf10.eastmoney.com/fhsp_512980.html
