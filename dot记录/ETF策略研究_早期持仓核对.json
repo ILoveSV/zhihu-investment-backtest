@@ -896,6 +896,143 @@
       ]
     },
     {
+      "period": 244,
+      "session_date": "2026-01-05",
+      "source_url": "https://zhuanlan.zhihu.com/p/1991536904907298329",
+      "page_local_time": "2026-01-05 16:51",
+      "page_time_kind": "published",
+      "total_assets_fen": 126146580,
+      "reported_invested_fen": 126136530,
+      "reported_balance_fen": 10050,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "香港证券",
+          "value_fen": 15086120,
+          "security_code": null
+        },
+        {
+          "displayed_label": "标普生科",
+          "value_fen": 7501200,
+          "security_code": null
+        },
+        {
+          "displayed_label": "转债ETF",
+          "value_fen": 14835550,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中证2000",
+          "value_fen": 16023400,
+          "security_code": null
+        },
+        {
+          "displayed_label": "高端装备",
+          "value_fen": 32374660,
+          "security_code": null
+        },
+        {
+          "displayed_label": "科创指基",
+          "value_fen": 23881000,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中韩芯片",
+          "value_fen": 16434600,
+          "security_code": null
+        }
+      ],
+      "daily_profit_fen": 3734310,
+      "asset_image_url": "https://pic1.zhimg.com/v2-2524aa8768a76dfc9bae3db09ebc7038_1440w.jpg",
+      "holdings_image_url": "https://pica.zhimg.com/v2-209e0a71a64db4deb6d52e032cdf1ada_1440w.jpg",
+      "holdings_image_status": "fully_reconciled"
+    },
+    {
+      "period": 245,
+      "session_date": "2026-01-06",
+      "source_url": "https://zhuanlan.zhihu.com/p/1991897404379775659",
+      "page_local_time": "2026-01-06 16:43",
+      "page_time_kind": "last_edited",
+      "total_assets_fen": 129902970,
+      "reported_invested_fen": 129892920,
+      "reported_balance_fen": 10050,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 129892920,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [],
+      "daily_profit_fen": 3756390,
+      "asset_image_url": "https://pic1.zhimg.com/v2-9e6b99c6defb5d4f9368851182bcd500_1440w.jpg",
+      "holdings_image_url": "https://pic2.zhimg.com/v2-ac3f62247d2f09dd02bfabb9c29c1207_1440w.jpg",
+      "holdings_image_status": "reused_prior_holdings_not_accepted",
+      "holdings_reused_from_period": 244,
+      "rejected_rows_total_fen": 126136530,
+      "rejected_rows_gap_to_reported_invested_fen": 3756390
+    },
+    {
+      "period": 246,
+      "session_date": "2026-01-07",
+      "source_url": "https://zhuanlan.zhihu.com/p/1992270513519732068",
+      "page_local_time": "2026-01-07 17:30",
+      "page_time_kind": "published",
+      "total_assets_fen": 131094964,
+      "reported_invested_fen": 131089250,
+      "reported_balance_fen": 5714,
+      "reported_balance_kind": "cash",
+      "unexplained_invested_fen": 0,
+      "asset_balance_difference_fen": 0,
+      "is_executable_signal": false,
+      "holdings": [
+        {
+          "displayed_label": "中韩芯片",
+          "value_fen": 16567800,
+          "security_code": null
+        },
+        {
+          "displayed_label": "科创指基",
+          "value_fen": 25412830,
+          "security_code": null
+        },
+        {
+          "displayed_label": "中证2000",
+          "value_fen": 16272000,
+          "security_code": null
+        },
+        {
+          "displayed_label": "稀土基金",
+          "value_fen": 16696860,
+          "security_code": null
+        },
+        {
+          "displayed_label": "转债ETF",
+          "value_fen": 15934130,
+          "security_code": null
+        },
+        {
+          "displayed_label": "标普生科",
+          "value_fen": 7727940,
+          "security_code": null
+        },
+        {
+          "displayed_label": "香港证券",
+          "value_fen": 15816440,
+          "security_code": null
+        },
+        {
+          "displayed_label": "高端装备",
+          "value_fen": 16661250,
+          "security_code": null
+        }
+      ],
+      "daily_profit_fen": 1193840,
+      "asset_image_url": "https://pic2.zhimg.com/v2-624627f8300f37114dd4e1a603b6b371_1440w.jpg",
+      "holdings_image_url": "https://pic4.zhimg.com/v2-dec47d518dedbb39bf118f25c3eb867d_1440w.jpg",
+      "holdings_image_status": "fully_reconciled"
+    },
+    {
       "period": 272,
       "session_date": "2026-02-02",
       "source_url": "https://zhuanlan.zhihu.com/p/2001713251017332407",
