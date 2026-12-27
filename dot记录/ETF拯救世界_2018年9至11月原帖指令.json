@@ -1,0 +1,342 @@
+{
+  "author": "ETF拯救世界",
+  "meaning": "原帖指引，不是成交或个人已持仓记录。各行多个标的为各产品尽选其一的备选，份是计划资金单位，不是基金可成交份额。历史补入条目未混入。首发时分与成交留空。8篇只是当前已定位区间，不保证没有其他期。",
+  "periods": [
+    {
+      "source_date": "2018-09-03",
+      "first_publication_clock": null,
+      "plan_period": "2018-09-1",
+      "source_url": "https://www.chinaetfs.net/2018/09/03/2018%E5%B9%B49%E6%9C%88etf%E8%AE%A1%E5%88%92%EF%BC%88%E4%B8%80%EF%BC%89%EF%BC%9A%E4%B9%B0%E5%85%A5%E4%B8%89%E4%BB%BD/",
+      "plan150": [
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "161017"
+          ]
+        },
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "100038"
+          ]
+        },
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "513050",
+            "164906"
+          ],
+          "notes": "场外164906按原帖15:00后；不能视为同指数或同日成交"
+        }
+      ],
+      "planS": [
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "100038"
+          ],
+          "notes": "用当次一半预算，余一半备付"
+        }
+      ],
+      "planS_explicit_no_action": false
+    },
+    {
+      "source_date": "2018-09-14",
+      "first_publication_clock": null,
+      "plan_period": "2018-09-2",
+      "source_url": "https://www.chinaetfs.net/2018/09/14/2018%E5%B9%B49%E6%9C%88etf%E8%AE%A1%E5%88%92%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B9%B0%E5%85%A5%E4%B8%80%E4%BB%BD/",
+      "plan150": [
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "510510",
+            "510500",
+            "001052",
+            "162711"
+          ]
+        }
+      ],
+      "planS": [
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "510510",
+            "510500",
+            "001052",
+            "162711"
+          ]
+        }
+      ],
+      "planS_explicit_no_action": false
+    },
+    {
+      "source_date": "2018-09-21",
+      "first_publication_clock": null,
+      "plan_period": "2018-09-3",
+      "source_url": "https://www.chinaetfs.net/2018/09/21/2018%E5%B9%B49%E6%9C%88etf%E8%AE%A1%E5%88%92%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B9%B0%E5%85%A5%E4%B8%A4%E4%BB%BD/",
+      "plan150": [
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "510050",
+            "001051"
+          ]
+        },
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "001469"
+          ]
+        }
+      ],
+      "planS": [
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "510050",
+            "001051"
+          ],
+          "notes": "用此前留存资金；没有则可不买"
+        }
+      ],
+      "planS_explicit_no_action": false
+    },
+    {
+      "source_date": "2018-09-28",
+      "first_publication_clock": null,
+      "plan_period": "2018-10-1",
+      "source_url": "https://www.chinaetfs.net/2018/09/28/2018%E5%B9%B410%E6%9C%88etf%E8%AE%A1%E5%88%92%EF%BC%88%E4%B8%80%EF%BC%89%EF%BC%9A%E4%B9%B0%E5%85%A5%E4%B8%89%E4%BB%BD/",
+      "plan150": [
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "340001"
+          ]
+        },
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "100038"
+          ]
+        },
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "159952",
+            "003765"
+          ]
+        }
+      ],
+      "planS": [
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "159952",
+            "003765"
+          ],
+          "notes": "用半数资金，另一半备用"
+        }
+      ],
+      "planS_explicit_no_action": false
+    },
+    {
+      "source_date": "2018-10-11",
+      "first_publication_clock": null,
+      "plan_period": "2018-10-2",
+      "source_url": "https://www.chinaetfs.net/2018/10/11/2018%E5%B9%B410%E6%9C%88etf%E8%AE%A1%E5%88%92%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B9%B0%E5%85%A5%E4%B8%80%E4%BB%BD/",
+      "plan150": [
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "510510",
+            "510500",
+            "002903"
+          ],
+          "notes": "场外C类为波段"
+        }
+      ],
+      "planS": [],
+      "planS_explicit_no_action": true
+    },
+    {
+      "source_date": "2018-10-15",
+      "first_publication_clock": null,
+      "plan_period": "2018-10-3",
+      "source_url": "https://www.chinaetfs.net/2018/10/15/2018%E5%B9%B410%E6%9C%88etf%E8%AE%A1%E5%88%92%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B9%B0%E5%85%A5%E4%B8%89%E4%BB%BD/",
+      "plan150": [
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "159938",
+            "001180"
+          ]
+        },
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "512580",
+            "001064"
+          ]
+        },
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "512880",
+            "512000",
+            "502010"
+          ]
+        }
+      ],
+      "planS": [
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "159938",
+            "001180"
+          ],
+          "notes": "用当次一半预算"
+        },
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "512580",
+            "001064"
+          ],
+          "notes": "此前有结余的才可买，没有可不买"
+        }
+      ],
+      "planS_explicit_no_action": false
+    },
+    {
+      "source_date": "2018-10-30",
+      "first_publication_clock": null,
+      "plan_period": "2018-11-1",
+      "source_url": "https://www.chinaetfs.net/2018/10/30/2018%E5%B9%B411%E6%9C%88etf%E8%AE%A1%E5%88%92%EF%BC%88%E4%B8%80%EF%BC%89%EF%BC%9A%E4%B9%B0%E5%85%A5%E5%85%AD%E4%BB%BD%EF%BC%9B%E5%8D%96%E5%87%BA%E4%B8%A4%E4%BB%BD/",
+      "plan150": [
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "100038"
+          ]
+        },
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "161017"
+          ]
+        },
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "000968"
+          ]
+        },
+        {
+          "direction": "buy",
+          "units_of_plan": null,
+          "candidate_codes": [
+            "110022"
+          ],
+          "notes": "正文该项未单列份数，标题总称六份"
+        },
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "340001"
+          ]
+        },
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "159915",
+            "110026",
+            "159952",
+            "003765"
+          ]
+        },
+        {
+          "direction": "sell",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "001061"
+          ]
+        },
+        {
+          "direction": "sell",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "270048"
+          ]
+        }
+      ],
+      "planS": [
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "100038"
+          ],
+          "notes": "一半资金"
+        },
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "161017"
+          ],
+          "notes": "另一半资金"
+        }
+      ],
+      "planS_explicit_no_action": false
+    },
+    {
+      "source_date": "2018-11-15",
+      "first_publication_clock": null,
+      "plan_period": "2018-11-2",
+      "source_url": "https://www.chinaetfs.net/2018/11/15/2018%E5%B9%B411%E6%9C%88etf%E8%AE%A1%E5%88%92%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B9%B0%E5%85%A5%E4%B8%A4%E4%BB%BD/",
+      "plan150": [
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "100032"
+          ]
+        },
+        {
+          "direction": "buy",
+          "units_of_plan": 1,
+          "candidate_codes": [
+            "513050",
+            "164906"
+          ]
+        }
+      ],
+      "planS": [],
+      "planS_explicit_no_action": true
+    }
+  ]
+}
