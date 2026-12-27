@@ -1,5 +1,12 @@
 # 研究进度与待查项
 
+## 2026-12-27 13:42 的 Dot 快照
+
+已核对至 [98c7e46](https://github.com/ILoveSV/zhihu-investment-backtest/commit/98c7e4622908f3a8bb978abc2e2dbe04681b20b0)。老倌[金融](../followup/financial/README.md)、[港股](../followup/hk/README.md)、[关停](../followup/closed/README.md)有新结果，剩[美股 ZH2044316](../dot记录/老倌慢谈_雪球港股与美股调仓.md)。优先核有效调仓、取消卡、拆分、分红及美股时区。港股长期回放仍缺美团分派的具体处理。
+
+- [白云飞逐日账本](../followup/white_detail/README.md)已核 5,101 行，2024-10-08 缺口 1,067,186.55 元，另有 81 天明细行数不足。取到 2026 年 1 月 22、26 日、6 月 5 日和 7 月 30 日的账本明细，仅作情景。优先核 4 月 8、9 日的知乎正文与持仓截图，核实 159967 和 588000 的差异。华宝油气 1 月 30 日开盘停牌已单列。Dot 新补[2020 年头十个交易日](../dot记录/宜昌白云飞_早期财富号逐笔补录.md)，后续核早期交易时间与当日原帖。
+- Dot 新增 [ETF 拯救世界](../dot记录/ETF拯救世界_早期发车与且慢场外调仓.md) 2015 油气网格、2018—2020 年报和 2021 中概说明。先把账户资金流、计划与每日可成交证据分开。此前[望京博格](../dot记录/望京博格_三账户周报与2026上半年卖出图.md)的 21 个场内时点和 ETF策略研究 1 月 6 日重复图仍待核对。
+
 ## 2026-12-27 13:20 的 Dot 快照
 
 已核对至 [b6c67c4](https://github.com/ILoveSV/zhihu-investment-backtest/commit/b6c67c452263bd0163c5e8526d839cb3b3d7de49)。独立取回[白云飞 81 页总资产](../followup/white_nav/README.md)，自然年、截图与交易窗口均已对账。补做老倌[白酒](../followup/liquor/README.md)、[医药](../followup/medicine/README.md)和[两个新能源组合](../followup/ev/README.md)，已分析 8 套，剩金融、关停组合、港股和美股。
