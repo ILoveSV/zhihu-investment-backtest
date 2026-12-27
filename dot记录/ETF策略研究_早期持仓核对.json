@@ -1459,6 +1459,42 @@
           "market_value_implied_units": 11300
         }
       ]
+    },
+    {
+      "displayed_label": "香港证券",
+      "candidate_security_code": "513090",
+      "exchange_source_url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-08-17/513070_20260817_SYES.pdf",
+      "note": "易方达上交所公告基金简称香港证券、交易扩位简称香港证券ETF易方达，作为对应候选，不代表账户直接显示代码。",
+      "price_quantity_crosschecks": [
+        {
+          "period": 244,
+          "screenshot_price_milli_yuan": 2107,
+          "market_value_implied_units": 71600
+        },
+        {
+          "period": 246,
+          "screenshot_price_milli_yuan": 2209,
+          "market_value_implied_units": 71600
+        }
+      ]
+    },
+    {
+      "displayed_label": "标普生科",
+      "candidate_security_code": "159502",
+      "exchange_source_url": "https://static.cninfo.com.cn/finalpage/2025-06-11/1223834151.PDF",
+      "note": "嘉实产品资料的场内简称标普生科、扩位简称标普生物科技ETF。",
+      "price_quantity_crosschecks": [
+        {
+          "period": 244,
+          "screenshot_price_milli_yuan": 1330,
+          "market_value_implied_units": 56400
+        },
+        {
+          "period": 246,
+          "screenshot_price_milli_yuan": 1301,
+          "market_value_implied_units": 59400
+        }
+      ]
     }
   ],
   "unresolved_label_collision_example": {
@@ -1474,5 +1510,26 @@
       }
     ],
     "reason": "两只基金的正式简称或扩位简称均含高端装备，截图只给截断名。代码不回填。"
-  }
+  },
+  "additional_unresolved_labels": [
+    {
+      "displayed_label": "中证2000",
+      "reason": "同一指数对应多只基金，通用截断名无法唯一匹配。",
+      "examples": [
+        {
+          "code": "159531",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-03-20/1225017395.PDF"
+        },
+        {
+          "code": "563200",
+          "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-01-22/563200_20260122_66NQ.pdf"
+        }
+      ]
+    },
+    {
+      "displayed_label": "稀土基金",
+      "reason": "未核该显示名与单一正式场内简称的对应；不把某只稀土ETF替为已核代码。"
+    }
+  ],
+  "snapshot_crosscheck_note_2026_12_27": "Jan 5 versus Jan 7: at the screenshot quotes, the implied units of Hong Kong Securities are 71,600 on both dates; S&P biotech increases from 56,400 to 59,400. Jan 6 has a reused image and the execution date or any intermediate intraday orders are unknown."
 }
