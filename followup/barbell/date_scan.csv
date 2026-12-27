@@ -1,0 +1,3 @@
+variant,pairs,min_buy_k,max_buy_k,min_incompatibility_round,feasible_relaxed
+august,475,2.536909,2.94436714,1.20091022,0
+from_gap,475,1.33705496,1.52128007,-0.00125891,1

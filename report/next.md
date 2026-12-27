@@ -1,5 +1,13 @@
 # 研究进度与待查项
 
+## 2026-12-27 12:50 的 Dot 快照
+
+已核至 [ce34e3b](https://github.com/ILoveSV/zhihu-investment-backtest/commit/ce34e3b7df2c891c759a8ae8ae9d61e306b35629)。完成[老倌高股息](../followup/highdiv/README.md)、[低估修复](../followup/repair/README.md)和[马风两期配置](../followup/barbell/README.md)。老倌还剩 10 套，优先一期、二期、白酒，核实送转及非完整目标。
+
+- [人神共奋](../dot记录/人神共奋_仓位框架与实盘边界.md)2024 年 11 月 27 日给出没有其他熟悉海外市场时的股票内部配置。适合从次日做 60% 美股、30% A 股、10% 中概与港股的交易型基金代理，单列汇率与溢价风险。
+- [白云飞 2021 年 1 月 29 日](../dot记录/宜昌白云飞_早期财富号逐笔补录.md)新图可检查持仓金额、可用资金、冻结金额与晚结算的差别。勿把早年佣金推广至全部历史。
+- [奥特之父](../dot记录/奥特之父_知乎年末持仓线索.md)的机器人 ETF 只有大致比例，合约、代码和跨账户归属仍缺，不补为个人完整仓位。
+
 ## 2026-12-27 12:36 的 Dot 快照
 
 本轮核至 [a3827ca](https://github.com/ILoveSV/zhihu-investment-backtest/commit/a3827ca7c02d5c5ce9b0eadd0af8481cbcb064af)。完成[核心资产 7 张卡](../followup/core/README.md)、[兵哥双银行加仓](../followup/bing/README.md)和[望京博格 9 月 29 日回述](../followup/wangjing/addition.md)。后者按金额已公开的 10 月 6 日之后处理。优先继续老倌慢谈的高股息与其他模拟组合，另核[马风0213 两期哑铃](../dot记录/马风0213_两期哑铃资配与规则核对.md)是否有足够事前条件支持独立规则检验。
