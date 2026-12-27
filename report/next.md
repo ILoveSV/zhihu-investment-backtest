@@ -1,6 +1,10 @@
 # 研究进度与待查项
 
-## 2026-12-27 午间
+## 2026-12-27 12:36 的 Dot 快照
+
+本轮核至 [a3827ca](https://github.com/ILoveSV/zhihu-investment-backtest/commit/a3827ca7c02d5c5ce9b0eadd0af8481cbcb064af)。完成[核心资产 7 张卡](../followup/core/README.md)、[兵哥双银行加仓](../followup/bing/README.md)和[望京博格 9 月 29 日回述](../followup/wangjing/addition.md)。后者按金额已公开的 10 月 6 日之后处理。优先继续老倌慢谈的高股息与其他模拟组合，另核[马风0213 两期哑铃](../dot记录/马风0213_两期哑铃资配与规则核对.md)是否有足够事前条件支持独立规则检验。
+
+## 2026-12-27 午间原排查表
 
 本批已检查至 [c494f13](https://github.com/ILoveSV/zhihu-investment-backtest/commit/c494f1319554821b68de0a41f52480a389f88032)。已完成 [TopView_ 全天候与三羊经典、永久](../followup/baskets/README.md)、[三羊两组合配对](../followup/sheep_pair/README.md)、[银行螺丝钉养老金](../followup/pension/README.md)和[望京博格 7 月换仓](../followup/wangjing/README.md)的首轮检验。行情截至 2026 年 12 月 25 日。优先沿用可获信息后的下一交易日，完整保留失效、亏损、无调仓和停更案例。
 
