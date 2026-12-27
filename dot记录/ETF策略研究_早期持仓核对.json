@@ -1509,7 +1509,31 @@
         "source": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225528199.PDF"
       }
     ],
-    "reason": "两只基金的正式简称或扩位简称均含高端装备，截图只给截断名。代码不回填。"
+    "reason": "At least two historical products used this label. The Jan 5 screenshot confirms exact price 1.093, but the Jan 7 price is partly obscured, so no definitive holdings code and no inferred execution sequence.",
+    "status": "159638_strong_candidate_not_promoted",
+    "dated_label_primary_source": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224768756.PDF#page=48",
+    "comparable_name_primary_source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-01-22/516320_20260122_AEBL.pdf#page=3",
+    "name_and_index_change": {
+      "effective_date": "2026-08-28",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225512449.PDF",
+      "note": "159638 later changed fund name and index methodology; don't use current label to identify 2026-01 snapshots, and do not conflate with 159227."
+    },
+    "evidence": [
+      {
+        "period": 244,
+        "market_value_fen": 32374660,
+        "visually_verified_screenshot_price_milli_yuan": 1093,
+        "implied_units": 296200,
+        "source": "https://pica.zhimg.com/v2-209e0a71a64db4deb6d52e032cdf1ada_1440w.jpg"
+      },
+      {
+        "period": 246,
+        "market_value_fen": 16661250,
+        "visually_verified_screenshot_price_milli_yuan": null,
+        "source": "https://pic4.zhimg.com/v2-dec47d518dedbb39bf118f25c3eb867d_1440w.jpg",
+        "note": "Final price obscured by watermark; screenshot cost 0.891 is not market price. Prior historical data lookup suggested 1.125 for 159638 (148,100 units by inference) versus 1.048 for 516320 (would imply a non-integer 158,981.393); these two closes are not independently reproducible in current browser because cited data page is now 410. They remain provisional."
+      }
+    ]
   },
   "additional_unresolved_labels": [
     {
