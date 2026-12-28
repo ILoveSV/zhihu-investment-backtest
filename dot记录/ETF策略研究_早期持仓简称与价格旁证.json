@@ -4123,5 +4123,69 @@
       "including_name_differentiation_rows": 183,
       "including_name_differentiation_snapshots": 20
     }
+  },
+  "satellite_etf_2026_12_28": {
+    "period": 352,
+    "date": "2026-04-23",
+    "source_url": "https://zhuanlan.zhihu.com/p/2030670259993174384",
+    "market_value_fen": 16224230,
+    "method": "Tencent unadjusted historical closes; exact at 100-share multiples. Subsequent open is corroboration only.",
+    "cases": [
+      {
+        "code": "159206",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159206,day,2026-04-23,2026-04-24,10,",
+        "close": "1.867",
+        "next_open": "1.854",
+        "exact_shares": 86900,
+        "residual_fen": 0
+      },
+      {
+        "code": "159218",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159218,day,2026-04-23,2026-04-24,10,",
+        "close": "1.902",
+        "next_open": "1.887",
+        "exact_shares": null,
+        "residual_fen": 170
+      },
+      {
+        "code": "563230",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh563230,day,2026-04-23,2026-04-24,10,",
+        "close": "1.561",
+        "next_open": "1.550",
+        "exact_shares": null,
+        "residual_fen": 5440
+      },
+      {
+        "code": "563790",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh563790,day,2026-04-23,2026-04-24,10,",
+        "close": "1.169",
+        "next_open": "1.160",
+        "exact_shares": null,
+        "residual_fen": 1490
+      },
+      {
+        "code": "563530",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh563530,day,2026-04-23,2026-04-24,10,",
+        "close": "1.560",
+        "next_open": "1.548",
+        "exact_shares": null,
+        "residual_fen": 230
+      },
+      {
+        "code": "512630",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512630,day,2026-04-23,2026-04-24,10,",
+        "close": "1.565",
+        "next_open": "1.556",
+        "exact_shares": null,
+        "residual_fen": 4820
+      }
+    ],
+    "coverage_after": {
+      "unique_price_rows": 183,
+      "unique_price_full_snapshots": 20,
+      "plus_strong_name_rows": 184,
+      "plus_strong_name_full_snapshots": 21,
+      "total_rows": 192
+    }
   }
 }
