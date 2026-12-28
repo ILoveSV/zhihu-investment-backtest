@@ -4847,5 +4847,314 @@
         "comparators": []
       }
     ]
+  },
+  "periods_258_260_2026_12_28": {
+    "method": "候选以未复权收盘和整手推得；仅1/19 HK创新药原图价格字段有水印，保持空。零市值行不推份额。",
+    "period_258": [
+      {
+        "label": "白银基金",
+        "code_candidate": "161226",
+        "value_fen": 15972480,
+        "displayed_price_yuan": 3.384,
+        "day_pnl_fen": 1368800,
+        "close_yuan": 3.384,
+        "inferred_units": 47200,
+        "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz161226,day,2026-01-16,2026-01-21,10,",
+        "comparators": []
+      },
+      {
+        "label": "中证2000",
+        "code_candidate": "159531",
+        "value_fen": 15215510,
+        "displayed_price_yuan": 1.517,
+        "day_pnl_fen": 180540,
+        "close_yuan": 1.517,
+        "inferred_units": 100300,
+        "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159531,day,2026-01-16,2026-01-21,10,",
+        "comparators": [
+          {
+            "code": "563300",
+            "close_yuan": 1.491,
+            "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh563300,day,2026-01-16,2026-01-21,10,",
+            "cent_remainder": 7310
+          }
+        ]
+      },
+      {
+        "label": "电网设备",
+        "code_candidate": "159326",
+        "value_fen": 14887600,
+        "displayed_price_yuan": 1.82,
+        "day_pnl_fen": 163600,
+        "close_yuan": 1.82,
+        "inferred_units": 81800,
+        "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159326,day,2026-01-16,2026-01-21,10,",
+        "comparators": [
+          {
+            "code": "159320",
+            "close_yuan": 1.995,
+            "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159320,day,2026-01-16,2026-01-21,10,",
+            "cent_remainder": 4900
+          },
+          {
+            "code": "561380",
+            "close_yuan": 1.986,
+            "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh561380,day,2026-01-16,2026-01-21,10,",
+            "cent_remainder": 12460
+          }
+        ]
+      },
+      {
+        "label": "转债ETF",
+        "code_candidate": "511380",
+        "value_fen": 15085200,
+        "displayed_price_yuan": 14.505,
+        "day_pnl_fen": 105040,
+        "close_yuan": 14.505,
+        "inferred_units": 10400,
+        "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511380,day,2026-01-16,2026-01-21,10,",
+        "comparators": []
+      },
+      {
+        "label": "中韩芯片",
+        "code_candidate": "513310",
+        "value_fen": 15550200,
+        "displayed_price_yuan": 3.18,
+        "day_pnl_fen": 102690,
+        "close_yuan": 3.18,
+        "inferred_units": 48900,
+        "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh513310,day,2026-01-16,2026-01-21,10,",
+        "comparators": []
+      },
+      {
+        "label": "卫星ETF",
+        "code_candidate": "159206",
+        "value_fen": 14832250,
+        "displayed_price_yuan": 1.975,
+        "day_pnl_fen": 7510,
+        "close_yuan": 1.975,
+        "inferred_units": 75100,
+        "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159206,day,2026-01-16,2026-01-21,10,",
+        "comparators": [
+          {
+            "code": "159218",
+            "close_yuan": 2.066,
+            "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159218,day,2026-01-16,2026-01-21,10,",
+            "cent_remainder": 19030
+          },
+          {
+            "code": "563230",
+            "close_yuan": 1.705,
+            "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh563230,day,2026-01-16,2026-01-21,10,",
+            "cent_remainder": 15800
+          },
+          {
+            "code": "563790",
+            "close_yuan": 1.275,
+            "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh563790,day,2026-01-16,2026-01-21,10,",
+            "cent_remainder": 4000
+          },
+          {
+            "code": "563530",
+            "close_yuan": 1.694,
+            "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh563530,day,2026-01-16,2026-01-21,10,",
+            "cent_remainder": 9750
+          },
+          {
+            "code": "512630",
+            "close_yuan": 1.704,
+            "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512630,day,2026-01-16,2026-01-21,10,",
+            "cent_remainder": 7450
+          }
+        ]
+      },
+      {
+        "label": "标普生科",
+        "code_candidate": "159502",
+        "value_fen": 14522080,
+        "displayed_price_yuan": 1.292,
+        "day_pnl_fen": -179840,
+        "close_yuan": 1.292,
+        "inferred_units": 112400,
+        "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159502,day,2026-01-16,2026-01-21,10,",
+        "comparators": []
+      },
+      {
+        "label": "科创指基",
+        "code_candidate": "588030",
+        "value_fen": 15199600,
+        "displayed_price_yuan": 1.58,
+        "day_pnl_fen": -202020,
+        "close_yuan": 1.58,
+        "inferred_units": 96200,
+        "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh588030,day,2026-01-16,2026-01-21,10,",
+        "comparators": []
+      },
+      {
+        "label": "HK创新药",
+        "code_candidate": "513120",
+        "value_fen": 14349750,
+        "displayed_price_yuan": null,
+        "day_pnl_fen": -379050,
+        "close_yuan": 1.325,
+        "inferred_units": 108300,
+        "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh513120,day,2026-01-16,2026-01-21,10,",
+        "comparators": [
+          {
+            "code": "159570",
+            "close_yuan": 1.672,
+            "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159570,day,2026-01-16,2026-01-21,10,",
+            "cent_remainder": 3990
+          }
+        ]
+      }
+    ],
+    "period_260": [
+      {
+        "label": "白银基金",
+        "code_candidate": "161226",
+        "value_fen": 15092000,
+        "displayed_price_yuan": 3.92,
+        "day_pnl_fen": 1400900,
+        "close_yuan": 3.92,
+        "inferred_units": 38500,
+        "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz161226,day,2026-01-16,2026-01-21,10,",
+        "comparators": []
+      },
+      {
+        "label": "中韩芯片",
+        "code_candidate": "513310",
+        "value_fen": 15603990,
+        "displayed_price_yuan": 3.191,
+        "day_pnl_fen": 503670,
+        "close_yuan": 3.191,
+        "inferred_units": 48900,
+        "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh513310,day,2026-01-16,2026-01-21,10,",
+        "comparators": []
+      },
+      {
+        "label": "中证2000",
+        "code_candidate": "159531",
+        "value_fen": 15205480,
+        "displayed_price_yuan": 1.516,
+        "day_pnl_fen": 190570,
+        "close_yuan": 1.516,
+        "inferred_units": 100300,
+        "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159531,day,2026-01-16,2026-01-21,10,",
+        "comparators": [
+          {
+            "code": "563300",
+            "close_yuan": 1.496,
+            "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh563300,day,2026-01-16,2026-01-21,10,",
+            "cent_remainder": 6120
+          }
+        ]
+      },
+      {
+        "label": "科创指基",
+        "code_candidate": "588030",
+        "value_fen": 15141880,
+        "displayed_price_yuan": 1.574,
+        "day_pnl_fen": 182780,
+        "close_yuan": 1.574,
+        "inferred_units": 96200,
+        "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh588030,day,2026-01-16,2026-01-21,10,",
+        "comparators": []
+      },
+      {
+        "label": "标普生科",
+        "code_candidate": "159502",
+        "value_fen": 14922600,
+        "displayed_price_yuan": 1.292,
+        "day_pnl_fen": 138600,
+        "close_yuan": 1.292,
+        "inferred_units": 115500,
+        "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159502,day,2026-01-16,2026-01-21,10,",
+        "comparators": []
+      },
+      {
+        "label": "转债ETF",
+        "code_candidate": "511380",
+        "value_fen": 15060240,
+        "displayed_price_yuan": 14.481,
+        "day_pnl_fen": 82160,
+        "close_yuan": 14.481,
+        "inferred_units": 10400,
+        "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511380,day,2026-01-16,2026-01-21,10,",
+        "comparators": []
+      },
+      {
+        "label": "芯片ETF",
+        "code_candidate": "159995",
+        "value_fen": 15221800,
+        "displayed_price_yuan": 2.057,
+        "day_pnl_fen": 44400,
+        "close_yuan": 2.057,
+        "inferred_units": 74000,
+        "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159995,day,2026-01-16,2026-01-21,10,",
+        "comparators": [
+          {
+            "code": "512760",
+            "close_yuan": 1.924,
+            "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512760,day,2026-01-16,2026-01-21,10,",
+            "cent_remainder": 2960
+          },
+          {
+            "code": "516640",
+            "close_yuan": 1.268,
+            "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516640,day,2026-01-16,2026-01-21,10,",
+            "cent_remainder": 5800
+          }
+        ]
+      },
+      {
+        "label": "半导体",
+        "code_candidate": "512480",
+        "value_fen": 15364800,
+        "displayed_price_yuan": 1.746,
+        "day_pnl_fen": 35200,
+        "close_yuan": 1.746,
+        "inferred_units": 88000,
+        "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512480,day,2026-01-16,2026-01-21,10,",
+        "comparators": [
+          {
+            "code": "512760",
+            "close_yuan": 1.924,
+            "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512760,day,2026-01-16,2026-01-21,10,",
+            "cent_remainder": 11280
+          },
+          {
+            "code": "159813",
+            "close_yuan": 1.318,
+            "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159813,day,2026-01-16,2026-01-21,10,",
+            "cent_remainder": 10100
+          },
+          {
+            "code": "588200",
+            "close_yuan": 2.789,
+            "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh588200,day,2026-01-16,2026-01-21,10,",
+            "cent_remainder": 25300
+          }
+        ]
+      },
+      {
+        "label": "HK创新药",
+        "code_candidate": "513120",
+        "value_fen": 15095850,
+        "displayed_price_yuan": 1.307,
+        "day_pnl_fen": -67380,
+        "close_yuan": 1.307,
+        "inferred_units": 115500,
+        "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh513120,day,2026-01-16,2026-01-21,10,",
+        "comparators": [
+          {
+            "code": "159570",
+            "close_yuan": 1.648,
+            "quote_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159570,day,2026-01-16,2026-01-21,10,",
+            "cent_remainder": 170
+          }
+        ]
+      }
+    ]
   }
 }
