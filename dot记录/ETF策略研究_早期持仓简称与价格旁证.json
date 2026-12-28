@@ -4439,5 +4439,152 @@
       "including_official_name_snapshots": 24,
       "total_transcribed_rows": 192
     }
+  },
+  "period_272_visible_rows_2026_12_28": {
+    "source_url": "https://zhuanlan.zhihu.com/p/2001713251017332407",
+    "date": "2026-02-02",
+    "method": "Tencent unadjusted closes, 100-share multiples, official naming comparison.",
+    "checks": [
+      {
+        "label": "消费ETF",
+        "value_fen": 14630910,
+        "checks": [
+          {
+            "code": "510150",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510150,day,2026-02-02,2026-02-02,10,",
+            "name": "消费ETF招商",
+            "close": "0.540",
+            "exact_shares": null,
+            "residual_fen": 2310
+          },
+          {
+            "code": "159928",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159928,day,2026-02-02,2026-02-02,10,",
+            "name": "消费ETF汇添富",
+            "close": "0.777",
+            "exact_shares": 188300,
+            "residual_fen": 0
+          },
+          {
+            "code": "512600",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512600,day,2026-02-02,2026-02-02,10,",
+            "name": "消费ETF嘉实",
+            "close": "0.664",
+            "exact_shares": null,
+            "residual_fen": 2990
+          },
+          {
+            "code": "515650",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh515650,day,2026-02-02,2026-02-02,10,",
+            "name": "消费50ETF富国",
+            "close": "1.158",
+            "exact_shares": null,
+            "residual_fen": 5370
+          },
+          {
+            "code": "515170",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh515170,day,2026-02-02,2026-02-02,10,",
+            "name": "食品饮料ETF华夏",
+            "close": "0.548",
+            "exact_shares": null,
+            "residual_fen": 690
+          },
+          {
+            "code": "159736",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159736,day,2026-02-02,2026-02-02,10,",
+            "name": "食品饮料ETF天弘",
+            "close": "0.690",
+            "exact_shares": null,
+            "residual_fen": 2910
+          }
+        ]
+      },
+      {
+        "label": "豆粕ETF",
+        "value_fen": 14627340,
+        "checks": [
+          {
+            "code": "159985",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159985,day,2026-02-02,2026-02-02,10,",
+            "name": "豆粕ETF华夏",
+            "close": "1.974",
+            "exact_shares": 74100,
+            "residual_fen": 0
+          }
+        ]
+      },
+      {
+        "label": "半导体",
+        "value_fen": 14238400,
+        "checks": [
+          {
+            "code": "512480",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512480,day,2026-02-02,2026-02-02,10,",
+            "name": "半导体ETF国联安",
+            "close": "1.618",
+            "exact_shares": 88000,
+            "residual_fen": 0
+          },
+          {
+            "code": "512760",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512760,day,2026-02-02,2026-02-02,10,",
+            "name": "芯片ETF国泰",
+            "close": "1.780",
+            "exact_shares": null,
+            "residual_fen": 1600
+          },
+          {
+            "code": "159995",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159995,day,2026-02-02,2026-02-02,10,",
+            "name": "芯片ETF华夏",
+            "close": "1.911",
+            "exact_shares": null,
+            "residual_fen": 1450
+          },
+          {
+            "code": "159813",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159813,day,2026-02-02,2026-02-02,10,",
+            "name": "半导体ETF鹏华",
+            "close": "1.226",
+            "exact_shares": null,
+            "residual_fen": 4540
+          },
+          {
+            "code": "159801",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159801,day,2026-02-02,2026-02-02,10,",
+            "name": "芯片ETF广发",
+            "close": "0.947",
+            "exact_shares": null,
+            "residual_fen": 4480
+          },
+          {
+            "code": "159599",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159599,day,2026-02-02,2026-02-02,10,",
+            "name": "芯片ETF东财",
+            "close": "2.263",
+            "exact_shares": null,
+            "residual_fen": 4130
+          },
+          {
+            "code": "588200",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh588200,day,2026-02-02,2026-02-02,10,",
+            "name": "科创芯片ETF嘉实",
+            "close": "2.623",
+            "exact_shares": null,
+            "residual_fen": 4490
+          }
+        ]
+      }
+    ],
+    "visible_market_value_fen": 110746640,
+    "reported_securities_value_fen": 136314950,
+    "unobserved_securities_fen": 25568310,
+    "stated_cash_fen": 14589,
+    "coverage_after": {
+      "unique_by_price": 190,
+      "all_with_price_and_name_candidates": 192,
+      "total_visible": 192,
+      "full_balanced_snapshots_with_name_evidence": 24
+    }
   }
 }
