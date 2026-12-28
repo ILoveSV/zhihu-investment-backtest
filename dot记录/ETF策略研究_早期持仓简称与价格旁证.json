@@ -4187,5 +4187,107 @@
       "plus_strong_name_full_snapshots": 21,
       "total_rows": 192
     }
+  },
+  "period_400_end_rows_2026_12_28": {
+    "method": "Tencent day unadjusted closes, lot-multiple reconciliation plus official naming; France has one exchange-name candidate, not a market-wide search.",
+    "checks": [
+      {
+        "period": 400,
+        "date": "2026-06-10",
+        "url": "https://zhuanlan.zhihu.com/p/2048064103386764639",
+        "label": "银行ETF",
+        "value_fen": 17256460,
+        "checks": [
+          {
+            "code": "512800",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512800,day,2026-06-10,2026-06-10,10,",
+            "close": "0.806",
+            "exact_shares": 214100,
+            "residual_fen": 0
+          },
+          {
+            "code": "512820",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512820,day,2026-06-10,2026-06-10,10,",
+            "close": "1.413",
+            "exact_shares": null,
+            "residual_fen": 3730
+          },
+          {
+            "code": "515020",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh515020,day,2026-06-10,2026-06-10,10,",
+            "close": "1.718",
+            "exact_shares": null,
+            "residual_fen": 7740
+          },
+          {
+            "code": "159887",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159887,day,2026-06-10,2026-06-10,10,",
+            "close": "1.314",
+            "exact_shares": null,
+            "residual_fen": 3640
+          },
+          {
+            "code": "516210",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516210,day,2026-06-10,2026-06-10,10,",
+            "close": "1.370",
+            "exact_shares": null,
+            "residual_fen": 5540
+          }
+        ]
+      },
+      {
+        "period": 400,
+        "date": "2026-06-10",
+        "url": "https://zhuanlan.zhihu.com/p/2048064103386764639",
+        "label": "法国ETF",
+        "value_fen": 17671000,
+        "checks": [
+          {
+            "code": "513080",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh513080,day,2026-06-10,2026-06-10,10,",
+            "close": "1.724",
+            "exact_shares": 102500,
+            "residual_fen": 0
+          }
+        ]
+      },
+      {
+        "period": 400,
+        "date": "2026-06-10",
+        "url": "https://zhuanlan.zhihu.com/p/2048064103386764639",
+        "label": "标普科技",
+        "value_fen": 15740340,
+        "checks": [
+          {
+            "code": "161128",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz161128,day,2026-06-10,2026-06-10,10,",
+            "close": "6.814",
+            "exact_shares": 23100,
+            "residual_fen": 0
+          },
+          {
+            "code": "159509",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159509,day,2026-06-10,2026-06-10,10,",
+            "close": "2.617",
+            "exact_shares": null,
+            "residual_fen": 12170
+          },
+          {
+            "code": "513180",
+            "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh513180,day,2026-06-10,2026-06-10,10,",
+            "close": "0.599",
+            "exact_shares": null,
+            "residual_fen": 1380
+          }
+        ]
+      }
+    ],
+    "coverage_after": {
+      "rows": 186,
+      "full_snapshots": 21,
+      "including_money_etf_name_rows": 187,
+      "including_money_etf_name_snapshots": 22,
+      "total_rows": 192
+    }
   }
 }
