@@ -3464,5 +3464,224 @@
         217
       ]
     }
+  },
+  "rare_earth_and_cash_etf_2026_12_28": {
+    "method": "Unadjusted Tencent closes; Eastmoney returned 503. Same-market 100-share multiples, plus official exchange naming for ties, which remain visible.",
+    "checks": [
+      {
+        "period": 246,
+        "date": "2026-01-07",
+        "url": "https://zhuanlan.zhihu.com/p/1992270513519732068",
+        "label": "稀土基金",
+        "amount_fen": 16696860,
+        "checks": [
+          {
+            "code": "516150",
+            "close": "1.983",
+            "exact_shares": 84200,
+            "residual_fen": 0
+          },
+          {
+            "code": "516780",
+            "close": "1.920",
+            "exact_shares": null,
+            "residual_fen": 7140
+          },
+          {
+            "code": "159713",
+            "close": "1.427",
+            "exact_shares": null,
+            "residual_fen": 960
+          }
+        ]
+      },
+      {
+        "period": 325,
+        "date": "2026-03-27",
+        "url": "https://zhuanlan.zhihu.com/p/2020893413365560761",
+        "label": "易货币",
+        "amount_fen": 30003000,
+        "checks": [
+          {
+            "code": "511800",
+            "close": "100.010",
+            "exact_shares": 3000,
+            "residual_fen": 0
+          },
+          {
+            "code": "511880",
+            "close": "100.296",
+            "exact_shares": null,
+            "residual_fen": 85800
+          },
+          {
+            "code": "511990",
+            "close": "99.996",
+            "exact_shares": null,
+            "residual_fen": 4200
+          }
+        ]
+      },
+      {
+        "period": 329,
+        "date": "2026-03-31",
+        "url": "https://zhuanlan.zhihu.com/p/2022336989148587214",
+        "label": "易货币",
+        "amount_fen": 29999100,
+        "checks": [
+          {
+            "code": "511800",
+            "close": "99.997",
+            "exact_shares": 3000,
+            "residual_fen": 0
+          },
+          {
+            "code": "511880",
+            "close": "100.312",
+            "exact_shares": null,
+            "residual_fen": 94500
+          },
+          {
+            "code": "511990",
+            "close": "99.997",
+            "exact_shares": 3000,
+            "residual_fen": 0
+          }
+        ]
+      }
+    ],
+    "prices": [
+      [
+        "516150",
+        "TX",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516150,day,2026-01-07,2026-01-07,15,",
+        [
+          [
+            "2026-01-07",
+            "1.983"
+          ]
+        ]
+      ],
+      [
+        "516150",
+        "EM",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516150&klt=101&fqt=0&beg=20260107&end=20260107&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
+        "<HTTPError 503: 'Service Unavailable'>"
+      ],
+      [
+        "516780",
+        "TX",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516780,day,2026-01-07,2026-01-07,15,",
+        [
+          [
+            "2026-01-07",
+            "1.920"
+          ]
+        ]
+      ],
+      [
+        "516780",
+        "EM",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516780&klt=101&fqt=0&beg=20260107&end=20260107&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
+        "<HTTPError 503: 'Service Unavailable'>"
+      ],
+      [
+        "159713",
+        "TX",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159713,day,2026-01-07,2026-01-07,15,",
+        [
+          [
+            "2026-01-07",
+            "1.427"
+          ]
+        ]
+      ],
+      [
+        "159713",
+        "EM",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.159713&klt=101&fqt=0&beg=20260107&end=20260107&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
+        "<HTTPError 503: 'Service Unavailable'>"
+      ],
+      [
+        "511800",
+        "TX",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511800,day,2026-03-27,2026-03-31,15,",
+        [
+          [
+            "2026-03-27",
+            "100.010"
+          ],
+          [
+            "2026-03-30",
+            "99.996"
+          ],
+          [
+            "2026-03-31",
+            "99.997"
+          ]
+        ]
+      ],
+      [
+        "511800",
+        "EM",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.511800&klt=101&fqt=0&beg=20260327&end=20260331&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
+        "<HTTPError 503: 'Service Unavailable'>"
+      ],
+      [
+        "511880",
+        "TX",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511880,day,2026-03-27,2026-03-31,15,",
+        [
+          [
+            "2026-03-27",
+            "100.296"
+          ],
+          [
+            "2026-03-30",
+            "100.296"
+          ],
+          [
+            "2026-03-31",
+            "100.312"
+          ]
+        ]
+      ],
+      [
+        "511880",
+        "EM",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.511880&klt=101&fqt=0&beg=20260327&end=20260331&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
+        "<HTTPError 503: 'Service Unavailable'>"
+      ],
+      [
+        "511990",
+        "TX",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511990,day,2026-03-27,2026-03-31,15,",
+        [
+          [
+            "2026-03-27",
+            "99.996"
+          ],
+          [
+            "2026-03-30",
+            "99.993"
+          ],
+          [
+            "2026-03-31",
+            "99.997"
+          ]
+        ]
+      ],
+      [
+        "511990",
+        "EM",
+        "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.511990&klt=101&fqt=0&beg=20260327&end=20260331&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
+        "<HTTPError 503: 'Service Unavailable'>"
+      ]
+    ],
+    "strict_price_only_rows": 178,
+    "strict_price_only_fully_reconciled_snapshots": 18,
+    "preferred_by_name_and_multiple_snapshots_rows": 179,
+    "preferred_fully_reconciled_snapshots": 19,
+    "invested_rows_total": 192
   }
 }
