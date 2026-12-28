@@ -3683,5 +3683,445 @@
     "preferred_by_name_and_multiple_snapshots_rows": 179,
     "preferred_fully_reconciled_snapshots": 19,
     "invested_rows_total": 192
+  },
+  "gold_and_energy_check_2026_12_28": {
+    "source": "Tencent unadjusted day historical closes",
+    "tested_market_quotes": [
+      [
+        "518880",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh518880,day,2026-02-10,2026-04-23,100,",
+        [
+          [
+            "2026-02-10",
+            "10.669"
+          ],
+          [
+            "2026-04-23",
+            "9.900"
+          ]
+        ]
+      ],
+      [
+        "518800",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh518800,day,2026-02-10,2026-04-23,100,",
+        [
+          [
+            "2026-02-10",
+            "10.548"
+          ],
+          [
+            "2026-04-23",
+            "10.377"
+          ]
+        ]
+      ],
+      [
+        "518850",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh518850,day,2026-02-10,2026-04-23,100,",
+        [
+          [
+            "2026-02-10",
+            "10.761"
+          ],
+          [
+            "2026-04-23",
+            "9.988"
+          ]
+        ]
+      ],
+      [
+        "518860",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh518860,day,2026-02-10,2026-04-23,100,",
+        [
+          [
+            "2026-02-10",
+            "10.705"
+          ],
+          [
+            "2026-04-23",
+            "9.923"
+          ]
+        ]
+      ],
+      [
+        "518890",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh518890,day,2026-02-10,2026-04-23,100,",
+        [
+          [
+            "2026-02-10",
+            "10.692"
+          ],
+          [
+            "2026-04-23",
+            "9.918"
+          ]
+        ]
+      ],
+      [
+        "518600",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh518600,day,2026-02-10,2026-04-23,100,",
+        [
+          [
+            "2026-02-10",
+            "11.126"
+          ],
+          [
+            "2026-04-23",
+            "10.319"
+          ]
+        ]
+      ],
+      [
+        "518660",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh518660,day,2026-02-10,2026-04-23,100,",
+        [
+          [
+            "2026-02-10",
+            "10.685"
+          ],
+          [
+            "2026-04-23",
+            "9.921"
+          ]
+        ]
+      ],
+      [
+        "518680",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh518680,day,2026-02-10,2026-04-23,100,",
+        [
+          [
+            "2026-02-10",
+            "11.159"
+          ],
+          [
+            "2026-04-23",
+            "10.356"
+          ]
+        ]
+      ],
+      [
+        "159934",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159934,day,2026-02-10,2026-04-23,100,",
+        [
+          [
+            "2026-02-10",
+            "11.155"
+          ],
+          [
+            "2026-04-23",
+            "10.343"
+          ]
+        ]
+      ],
+      [
+        "159937",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159937,day,2026-02-10,2026-04-23,100,",
+        [
+          [
+            "2026-02-10",
+            "10.652"
+          ],
+          [
+            "2026-04-23",
+            "9.878"
+          ]
+        ]
+      ],
+      [
+        "159812",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159812,day,2026-02-10,2026-04-23,100,",
+        [
+          [
+            "2026-02-10",
+            "10.642"
+          ],
+          [
+            "2026-04-23",
+            "9.868"
+          ]
+        ]
+      ],
+      [
+        "159834",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159834,day,2026-02-10,2026-04-23,100,",
+        [
+          [
+            "2026-02-10",
+            "11.138"
+          ],
+          [
+            "2026-04-23",
+            "10.330"
+          ]
+        ]
+      ],
+      [
+        "159981",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159981,day,2026-04-30,2026-06-10,100,",
+        [
+          [
+            "2026-04-30",
+            "1.725"
+          ],
+          [
+            "2026-06-10",
+            "1.648"
+          ]
+        ]
+      ],
+      [
+        "516570",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516570,day,2026-04-30,2026-06-10,100,",
+        [
+          [
+            "2026-04-30",
+            "1.151"
+          ],
+          [
+            "2026-06-10",
+            "0.978"
+          ]
+        ]
+      ],
+      [
+        "159870",
+        "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159870,day,2026-04-30,2026-06-10,100,",
+        [
+          [
+            "2026-04-30",
+            "0.955"
+          ],
+          [
+            "2026-06-10",
+            "0.804"
+          ]
+        ]
+      ]
+    ],
+    "screenshots": [
+      {
+        "period": 280,
+        "date": "2026-02-10",
+        "url": "https://zhuanlan.zhihu.com/p/2004649133038916359",
+        "label": "黄金ETF",
+        "value_fen": 14616530,
+        "checks": [
+          {
+            "code": "159812",
+            "close": "10.642",
+            "exact_shares": null,
+            "residual_fen": 36990
+          },
+          {
+            "code": "159834",
+            "close": "11.138",
+            "exact_shares": null,
+            "residual_fen": 25750
+          },
+          {
+            "code": "159934",
+            "close": "11.155",
+            "exact_shares": null,
+            "residual_fen": 3480
+          },
+          {
+            "code": "159937",
+            "close": "10.652",
+            "exact_shares": null,
+            "residual_fen": 23290
+          },
+          {
+            "code": "518600",
+            "close": "11.126",
+            "exact_shares": null,
+            "residual_fen": 41470
+          },
+          {
+            "code": "518660",
+            "close": "10.685",
+            "exact_shares": null,
+            "residual_fen": 21920
+          },
+          {
+            "code": "518680",
+            "close": "11.159",
+            "exact_shares": null,
+            "residual_fen": 1760
+          },
+          {
+            "code": "518800",
+            "close": "10.548",
+            "exact_shares": null,
+            "residual_fen": 45190
+          },
+          {
+            "code": "518850",
+            "close": "10.761",
+            "exact_shares": null,
+            "residual_fen": 18430
+          },
+          {
+            "code": "518860",
+            "close": "10.705",
+            "exact_shares": null,
+            "residual_fen": 49320
+          },
+          {
+            "code": "518880",
+            "close": "10.669",
+            "exact_shares": 13700,
+            "residual_fen": 0
+          },
+          {
+            "code": "518890",
+            "close": "10.692",
+            "exact_shares": null,
+            "residual_fen": 31510
+          }
+        ]
+      },
+      {
+        "period": 352,
+        "date": "2026-04-23",
+        "url": "https://zhuanlan.zhihu.com/p/2030670259993174384",
+        "label": "黄金ETF",
+        "value_fen": 15543000,
+        "checks": [
+          {
+            "code": "159812",
+            "close": "9.868",
+            "exact_shares": null,
+            "residual_fen": 48440
+          },
+          {
+            "code": "159834",
+            "close": "10.330",
+            "exact_shares": null,
+            "residual_fen": 48000
+          },
+          {
+            "code": "159934",
+            "close": "10.343",
+            "exact_shares": null,
+            "residual_fen": 28500
+          },
+          {
+            "code": "159937",
+            "close": "9.878",
+            "exact_shares": null,
+            "residual_fen": 34540
+          },
+          {
+            "code": "518600",
+            "close": "10.319",
+            "exact_shares": null,
+            "residual_fen": 38690
+          },
+          {
+            "code": "518660",
+            "close": "9.921",
+            "exact_shares": null,
+            "residual_fen": 32970
+          },
+          {
+            "code": "518680",
+            "close": "10.356",
+            "exact_shares": null,
+            "residual_fen": 9000
+          },
+          {
+            "code": "518800",
+            "close": "10.377",
+            "exact_shares": null,
+            "residual_fen": 22500
+          },
+          {
+            "code": "518850",
+            "close": "9.988",
+            "exact_shares": null,
+            "residual_fen": 38280
+          },
+          {
+            "code": "518860",
+            "close": "9.923",
+            "exact_shares": null,
+            "residual_fen": 36110
+          },
+          {
+            "code": "518880",
+            "close": "9.900",
+            "exact_shares": 15700,
+            "residual_fen": 0
+          },
+          {
+            "code": "518890",
+            "close": "9.918",
+            "exact_shares": null,
+            "residual_fen": 28260
+          }
+        ]
+      },
+      {
+        "period": 359,
+        "date": "2026-04-30",
+        "url": "https://zhuanlan.zhihu.com/p/2033205667067114918",
+        "label": "能源化工",
+        "value_fen": 16163250,
+        "checks": [
+          {
+            "code": "159870",
+            "close": "0.955",
+            "exact_shares": null,
+            "residual_fen": 4650
+          },
+          {
+            "code": "159981",
+            "close": "1.725",
+            "exact_shares": 93700,
+            "residual_fen": 0
+          },
+          {
+            "code": "516570",
+            "close": "1.151",
+            "exact_shares": null,
+            "residual_fen": 3210
+          }
+        ]
+      },
+      {
+        "period": 400,
+        "date": "2026-06-10",
+        "url": "https://zhuanlan.zhihu.com/p/2048064103386764639",
+        "label": "能源化工",
+        "value_fen": 16183360,
+        "checks": [
+          {
+            "code": "159870",
+            "close": "0.804",
+            "exact_shares": null,
+            "residual_fen": 1160
+          },
+          {
+            "code": "159981",
+            "close": "1.648",
+            "exact_shares": 98200,
+            "residual_fen": 0
+          },
+          {
+            "code": "516570",
+            "close": "0.978",
+            "exact_shares": null,
+            "residual_fen": 2540
+          }
+        ]
+      }
+    ],
+    "coverage_after": {
+      "unique_price_candidate_rows": 182,
+      "total_rows": 192,
+      "unique_price_and_balanced_snapshots": 19,
+      "including_name_differentiation_rows": 183,
+      "including_name_differentiation_snapshots": 20
+    }
   }
 }
