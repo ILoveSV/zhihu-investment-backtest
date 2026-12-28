@@ -5970,5 +5970,101 @@
     "jan29_silver_release_mirror": "https://vip.stock.finance.sina.com.cn/fund/go.php/vAkFundInfo_JJGKXX/q/5042196.phtml",
     "jan30_silver_release": "https://static.cninfo.com.cn/finalpage/2026-01-30/1224955959.PDF#page=1",
     "nikkei_identity": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-03-21/513520_20250321_9OF5.pdf#page=1"
+  },
+  "period_269_2026_12_28": {
+    "original": "https://zhuanlan.zhihu.com/p/2000662174415212766",
+    "visible_rows": [
+      {
+        "label": "中韩芯片",
+        "code_candidate": "513310",
+        "value_fen": 18283710,
+        "price": 3.739,
+        "price_date": "2026-01-30",
+        "units": 48900,
+        "quote_source": "../baseline/quotes/sh513310.csv",
+        "previous_close_valuation_only": false
+      },
+      {
+        "label": "半导体",
+        "code_candidate": "512480",
+        "value_fen": 15056800,
+        "price": 1.711,
+        "price_date": "2026-01-30",
+        "units": 88000,
+        "quote_source": "../baseline/quotes/sh512480.csv",
+        "previous_close_valuation_only": false
+      },
+      {
+        "label": "30年国债",
+        "code_candidate": "511090",
+        "value_fen": 14905020,
+        "price": 114.654,
+        "price_date": "2026-01-30",
+        "units": 1300,
+        "quote_source": "../baseline/quotes/sh511090.csv",
+        "previous_close_valuation_only": false
+      },
+      {
+        "label": "白银基金",
+        "code_candidate": "161226",
+        "value_fen": 10126710,
+        "price": 5.247,
+        "price_date": "2026-01-29",
+        "units": 19300,
+        "quote_source": "../baseline/quotes/sz161226.csv",
+        "previous_close_valuation_only": true
+      },
+      {
+        "label": "创业板AI",
+        "code_candidate": "159363",
+        "value_fen": 14898140,
+        "price": 1.154,
+        "price_date": "2026-01-30",
+        "units": 129100,
+        "quote_source": "../baseline/quotes/sz159363.csv",
+        "previous_close_valuation_only": false
+      },
+      {
+        "label": "红利央企",
+        "code_candidate": "513910",
+        "value_fen": 15069600,
+        "price": 1.638,
+        "price_date": "2026-01-30",
+        "units": 92000,
+        "quote_source": "../baseline/quotes/sh513910.csv",
+        "previous_close_valuation_only": false
+      },
+      {
+        "label": "科创指基",
+        "code_candidate": "588030",
+        "value_fen": 22853250,
+        "price": 1.575,
+        "price_date": "2026-01-30",
+        "units": 145100,
+        "quote_source": "../baseline/quotes/sh588030.csv",
+        "previous_close_valuation_only": false
+      },
+      {
+        "label": "日经ETF",
+        "code_candidate": "513520",
+        "value_fen": 15080000,
+        "price": 1.885,
+        "price_date": "2026-01-30",
+        "units": 80000,
+        "quote_source": "../baseline/quotes/sh513520.csv",
+        "previous_close_valuation_only": false
+      }
+    ],
+    "unshown_joint_residual_candidate": {
+      "code": "162411",
+      "previous_origin": "https://zhuanlan.zhihu.com/p/2000310974658389250",
+      "unchanged_units_assumed": 205800,
+      "prior_close": 0.912,
+      "current_close": 0.821,
+      "remaining_value_fen": 16896180,
+      "remaining_pnl_fen": -1872780,
+      "quote_source": "../baseline/quotes/sz162411.csv",
+      "status": "joint match diagnostic; not shown in source and not added to raw holdings or trading replay"
+    }
   }
 }
