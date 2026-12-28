@@ -2813,5 +2813,484 @@
         ]
       }
     ]
+  },
+  "merged_snapshot_coverage_2026_12_28": {
+    "join_key": [
+      "period",
+      "displayed_label",
+      "reported_value_fen"
+    ],
+    "original_rows": 192,
+    "rows_with_one_recorded_candidate_before": 162,
+    "rows_with_one_recorded_candidate_after": 172,
+    "zero_balance_difference_and_all_rows_mapped_before": 5,
+    "zero_balance_difference_and_all_rows_mapped_after": 12,
+    "notes": "Candidates only; original holdings and backtest unchanged. Missing security rows are not counted in 192.",
+    "per_snapshot": [
+      {
+        "period": 210,
+        "date": "2025-12-02",
+        "url": "https://zhuanlan.zhihu.com/p/1979232028500202390",
+        "complete": true,
+        "holdings_count": 8,
+        "exact_candidate_count": 7,
+        "unresolved": [
+          {
+            "label": "纳指生物",
+            "amount": 14848500,
+            "codes": []
+          }
+        ],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 104754820,
+        "reported_invested": 119603320
+      },
+      {
+        "period": 212,
+        "date": "2025-12-04",
+        "url": "https://zhuanlan.zhihu.com/p/1979934931422564805",
+        "complete": true,
+        "holdings_count": 8,
+        "exact_candidate_count": 7,
+        "unresolved": [
+          {
+            "label": "纳指生物",
+            "amount": 15532500,
+            "codes": []
+          }
+        ],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 104810750,
+        "reported_invested": 120343250
+      },
+      {
+        "period": 216,
+        "date": "2025-12-08",
+        "url": "https://zhuanlan.zhihu.com/p/1981388591960699056",
+        "complete": true,
+        "holdings_count": 8,
+        "exact_candidate_count": 7,
+        "unresolved": [
+          {
+            "label": "纳指生物",
+            "amount": 15209500,
+            "codes": []
+          }
+        ],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 105685030,
+        "reported_invested": 120894530
+      },
+      {
+        "period": 217,
+        "date": "2025-12-09",
+        "url": "https://zhuanlan.zhihu.com/p/1981750293235512342",
+        "complete": true,
+        "holdings_count": 8,
+        "exact_candidate_count": 7,
+        "unresolved": [
+          {
+            "label": "纳指生物",
+            "amount": 15219000,
+            "codes": []
+          }
+        ],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 105653830,
+        "reported_invested": 120872830
+      },
+      {
+        "period": 218,
+        "date": "2025-12-10",
+        "url": "https://zhuanlan.zhihu.com/p/1982107249913657055",
+        "complete": true,
+        "holdings_count": 7,
+        "exact_candidate_count": 7,
+        "unresolved": [],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 120958320,
+        "reported_invested": 120958320
+      },
+      {
+        "period": 220,
+        "date": "2025-12-12",
+        "url": "https://zhuanlan.zhihu.com/p/1983665955096782330",
+        "complete": false,
+        "holdings_count": 7,
+        "exact_candidate_count": 7,
+        "unresolved": [],
+        "cash_diff": 100,
+        "missing_invested": 0,
+        "matched_fen": 119689770,
+        "reported_invested": 119689770
+      },
+      {
+        "period": 223,
+        "date": "2025-12-15",
+        "url": "https://zhuanlan.zhihu.com/p/1983925506643609574",
+        "complete": true,
+        "holdings_count": 7,
+        "exact_candidate_count": 7,
+        "unresolved": [],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 118717840,
+        "reported_invested": 118717840
+      },
+      {
+        "period": 224,
+        "date": "2025-12-16",
+        "url": "https://zhuanlan.zhihu.com/p/1984290550627718246",
+        "complete": true,
+        "holdings_count": 7,
+        "exact_candidate_count": 7,
+        "unresolved": [],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 117431660,
+        "reported_invested": 117431660
+      },
+      {
+        "period": 225,
+        "date": "2025-12-17",
+        "url": "https://zhuanlan.zhihu.com/p/1984644851896182180",
+        "complete": true,
+        "holdings_count": 7,
+        "exact_candidate_count": 7,
+        "unresolved": [],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 119026560,
+        "reported_invested": 119026560
+      },
+      {
+        "period": 227,
+        "date": "2025-12-19",
+        "url": "https://zhuanlan.zhihu.com/p/1985398607604630707",
+        "complete": true,
+        "holdings_count": 7,
+        "exact_candidate_count": 7,
+        "unresolved": [],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 118678600,
+        "reported_invested": 118678600
+      },
+      {
+        "period": 230,
+        "date": "2025-12-22",
+        "url": "https://zhuanlan.zhihu.com/p/1986459274516402794",
+        "complete": true,
+        "holdings_count": 7,
+        "exact_candidate_count": 7,
+        "unresolved": [],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 119666330,
+        "reported_invested": 119666330
+      },
+      {
+        "period": 231,
+        "date": "2025-12-23",
+        "url": "https://zhuanlan.zhihu.com/p/1986819529326740405",
+        "complete": true,
+        "holdings_count": 6,
+        "exact_candidate_count": 5,
+        "unresolved": [
+          {
+            "label": "锂电池50",
+            "amount": 15651000,
+            "codes": []
+          }
+        ],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 103662960,
+        "reported_invested": 119313960
+      },
+      {
+        "period": 232,
+        "date": "2025-12-24",
+        "url": "https://zhuanlan.zhihu.com/p/1987275365694055088",
+        "complete": true,
+        "holdings_count": 8,
+        "exact_candidate_count": 8,
+        "unresolved": [],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 119827050,
+        "reported_invested": 119827050
+      },
+      {
+        "period": 233,
+        "date": "2025-12-25",
+        "url": "https://zhuanlan.zhihu.com/p/1987553907644309751",
+        "complete": true,
+        "holdings_count": 8,
+        "exact_candidate_count": 8,
+        "unresolved": [],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 120550280,
+        "reported_invested": 120550280
+      },
+      {
+        "period": 234,
+        "date": "2025-12-26",
+        "url": "https://zhuanlan.zhihu.com/p/1987963279608399017",
+        "complete": true,
+        "holdings_count": 7,
+        "exact_candidate_count": 7,
+        "unresolved": [],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 120888980,
+        "reported_invested": 120888980
+      },
+      {
+        "period": 237,
+        "date": "2025-12-29",
+        "url": "https://zhuanlan.zhihu.com/p/1988997680400200919",
+        "complete": true,
+        "holdings_count": 7,
+        "exact_candidate_count": 7,
+        "unresolved": [],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 121538790,
+        "reported_invested": 121538790
+      },
+      {
+        "period": 238,
+        "date": "2025-12-30",
+        "url": "https://zhuanlan.zhihu.com/p/1989356923015944053",
+        "complete": true,
+        "holdings_count": 7,
+        "exact_candidate_count": 7,
+        "unresolved": [],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 121690250,
+        "reported_invested": 121690250
+      },
+      {
+        "period": 244,
+        "date": "2026-01-05",
+        "url": "https://zhuanlan.zhihu.com/p/1991536904907298329",
+        "complete": true,
+        "holdings_count": 7,
+        "exact_candidate_count": 7,
+        "unresolved": [],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 126136530,
+        "reported_invested": 126136530
+      },
+      {
+        "period": 245,
+        "date": "2026-01-06",
+        "url": "https://zhuanlan.zhihu.com/p/1991897404379775659",
+        "complete": false,
+        "holdings_count": 0,
+        "exact_candidate_count": 0,
+        "unresolved": [],
+        "cash_diff": 0,
+        "missing_invested": 129892920,
+        "matched_fen": 0,
+        "reported_invested": 129892920
+      },
+      {
+        "period": 246,
+        "date": "2026-01-07",
+        "url": "https://zhuanlan.zhihu.com/p/1992270513519732068",
+        "complete": true,
+        "holdings_count": 8,
+        "exact_candidate_count": 7,
+        "unresolved": [
+          {
+            "label": "稀土基金",
+            "amount": 16696860,
+            "codes": []
+          }
+        ],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 114392390,
+        "reported_invested": 131089250
+      },
+      {
+        "period": 272,
+        "date": "2026-02-02",
+        "url": "https://zhuanlan.zhihu.com/p/2001713251017332407",
+        "complete": false,
+        "holdings_count": 7,
+        "exact_candidate_count": 4,
+        "unresolved": [
+          {
+            "label": "消费ETF",
+            "amount": 14630910,
+            "codes": []
+          },
+          {
+            "label": "豆粕ETF",
+            "amount": 14627340,
+            "codes": []
+          },
+          {
+            "label": "半导体",
+            "amount": 14238400,
+            "codes": []
+          }
+        ],
+        "cash_diff": 0,
+        "missing_invested": 25568310,
+        "matched_fen": 67249990,
+        "reported_invested": 136314950
+      },
+      {
+        "period": 280,
+        "date": "2026-02-10",
+        "url": "https://zhuanlan.zhihu.com/p/2004649133038916359",
+        "complete": true,
+        "holdings_count": 7,
+        "exact_candidate_count": 6,
+        "unresolved": [
+          {
+            "label": "黄金ETF",
+            "amount": 14616530,
+            "codes": []
+          }
+        ],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 121900400,
+        "reported_invested": 136516930
+      },
+      {
+        "period": 325,
+        "date": "2026-03-27",
+        "url": "https://zhuanlan.zhihu.com/p/2020893413365560761",
+        "complete": true,
+        "holdings_count": 7,
+        "exact_candidate_count": 6,
+        "unresolved": [
+          {
+            "label": "易货币",
+            "amount": 30003000,
+            "codes": []
+          }
+        ],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 104913100,
+        "reported_invested": 134916100
+      },
+      {
+        "period": 329,
+        "date": "2026-03-31",
+        "url": "https://zhuanlan.zhihu.com/p/2022336989148587214",
+        "complete": true,
+        "holdings_count": 7,
+        "exact_candidate_count": 6,
+        "unresolved": [
+          {
+            "label": "易货币",
+            "amount": 29999100,
+            "codes": []
+          }
+        ],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 105019480,
+        "reported_invested": 135018580
+      },
+      {
+        "period": 352,
+        "date": "2026-04-23",
+        "url": "https://zhuanlan.zhihu.com/p/2030670259993174384",
+        "complete": true,
+        "holdings_count": 8,
+        "exact_candidate_count": 6,
+        "unresolved": [
+          {
+            "label": "黄金ETF",
+            "amount": 15543000,
+            "codes": []
+          },
+          {
+            "label": "卫星ETF",
+            "amount": 16224230,
+            "codes": []
+          }
+        ],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 106750660,
+        "reported_invested": 138517890
+      },
+      {
+        "period": 359,
+        "date": "2026-04-30",
+        "url": "https://zhuanlan.zhihu.com/p/2033205667067114918",
+        "complete": true,
+        "holdings_count": 8,
+        "exact_candidate_count": 6,
+        "unresolved": [
+          {
+            "label": "能源化工",
+            "amount": 16163250,
+            "codes": []
+          },
+          {
+            "label": "芯片ETF",
+            "amount": 15671880,
+            "codes": []
+          }
+        ],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 108359010,
+        "reported_invested": 140194140
+      },
+      {
+        "period": 400,
+        "date": "2026-06-10",
+        "url": "https://zhuanlan.zhihu.com/p/2048064103386764639",
+        "complete": true,
+        "holdings_count": 9,
+        "exact_candidate_count": 5,
+        "unresolved": [
+          {
+            "label": "能源化工",
+            "amount": 16183360,
+            "codes": []
+          },
+          {
+            "label": "银行ETF",
+            "amount": 17256460,
+            "codes": []
+          },
+          {
+            "label": "法国ETF",
+            "amount": 17671000,
+            "codes": []
+          },
+          {
+            "label": "标普科技",
+            "amount": 15740340,
+            "codes": []
+          }
+        ],
+        "cash_diff": 0,
+        "missing_invested": 0,
+        "matched_fen": 77289850,
+        "reported_invested": 144141010
+      }
+    ]
   }
 }
