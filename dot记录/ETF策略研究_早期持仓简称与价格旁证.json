@@ -6230,5 +6230,150 @@
       "quote_source": "../baseline/quotes/sh518880.csv",
       "status": "hypothesis only; do not impute in original"
     }
+  },
+  "periods_282_283_2026_12_28": {
+    "period_282": [
+      {
+        "label": "中证2000",
+        "candidate_code": "159531",
+        "value_fen": 15391320,
+        "shown_price": 1.533,
+        "close": 1.533,
+        "implied_units": 100400,
+        "quote_source": "../baseline/quotes/sz159531.csv"
+      },
+      {
+        "label": "电网设备",
+        "candidate_code": "159326",
+        "value_fen": 15325800,
+        "shown_price": 1.869,
+        "close": 1.869,
+        "implied_units": 82000,
+        "quote_source": "../baseline/quotes/sz159326.csv"
+      },
+      {
+        "label": "红利央企",
+        "candidate_code": "513910",
+        "value_fen": 15175680,
+        "shown_price": 1.664,
+        "close": 1.664,
+        "implied_units": 91200,
+        "quote_source": "../baseline/quotes/sh513910.csv"
+      },
+      {
+        "label": "转债ETF",
+        "candidate_code": "511380",
+        "value_fen": 15285920,
+        "shown_price": 14.698,
+        "close": 14.698,
+        "implied_units": 10400,
+        "quote_source": "../baseline/quotes/sh511380.csv"
+      },
+      {
+        "label": "法国ETF",
+        "candidate_code": "513080",
+        "value_fen": 15286950,
+        "shown_price": 1.899,
+        "close": 1.899,
+        "implied_units": 80500,
+        "quote_source": "../baseline/quotes/sh513080.csv"
+      },
+      {
+        "label": "华宝油气",
+        "candidate_code": "162411",
+        "value_fen": 30847750,
+        "shown_price": 0.815,
+        "close": 0.815,
+        "implied_units": 378500,
+        "quote_source": "../baseline/quotes/sz162411.csv"
+      },
+      {
+        "label": "日经ETF",
+        "candidate_code": "513520",
+        "value_fen": 15302700,
+        "shown_price": 2.082,
+        "close": 2.082,
+        "implied_units": 73500,
+        "quote_source": "../baseline/quotes/sh513520.csv"
+      },
+      {
+        "label": "游戏ETF",
+        "candidate_code": "159869",
+        "value_fen": 14518800,
+        "shown_price": 1.635,
+        "close": 1.635,
+        "implied_units": 88800,
+        "quote_source": "../baseline/quotes/sz159869.csv"
+      }
+    ],
+    "period_283": [
+      {
+        "label": "日经ETF",
+        "candidate_code": "513520",
+        "value_fen": 15515850,
+        "shown_price": 2.111,
+        "close": 2.111,
+        "implied_units": 73500,
+        "quote_source": "../baseline/quotes/sh513520.csv"
+      },
+      {
+        "label": "法国ETF",
+        "candidate_code": "513080",
+        "value_fen": 15335250,
+        "shown_price": 1.905,
+        "close": 1.905,
+        "implied_units": 80500,
+        "quote_source": "../baseline/quotes/sh513080.csv"
+      },
+      {
+        "label": "半导体",
+        "candidate_code": "512480",
+        "value_fen": 15176350,
+        "shown_price": 1.655,
+        "close": 1.655,
+        "implied_units": 91700,
+        "quote_source": "../baseline/quotes/sh512480.csv"
+      },
+      {
+        "label": "中证2000",
+        "candidate_code": "159531",
+        "value_fen": 15290920,
+        "shown_price": 1.523,
+        "close": 1.523,
+        "implied_units": 100400,
+        "quote_source": "../baseline/quotes/sz159531.csv"
+      },
+      {
+        "label": "游戏ETF",
+        "candidate_code": "159869",
+        "value_fen": 14412240,
+        "shown_price": 1.623,
+        "close": 1.623,
+        "implied_units": 88800,
+        "quote_source": "../baseline/quotes/sz159869.csv"
+      },
+      {
+        "label": "红利央企",
+        "candidate_code": "513910",
+        "value_fen": 14975040,
+        "shown_price": 1.642,
+        "close": 1.642,
+        "implied_units": 91200,
+        "quote_source": "../baseline/quotes/sh513910.csv"
+      },
+      {
+        "label": "华宝油气",
+        "candidate_code": "162411",
+        "value_fen": 30015050,
+        "shown_price": 0.793,
+        "close": 0.793,
+        "implied_units": 378500,
+        "quote_source": "../baseline/quotes/sz162411.csv"
+      }
+    ],
+    "french_etf_exchange_identity": "https://www.sse.com.cn/disclosure/announcement/listing/c/c_20200611_5123627.shtml",
+    "code_513080_prior_close": 1.816,
+    "france_position_basis_on_feb12": 1.907,
+    "scope": "code candidates and implied lot quantities, not transaction or times"
   }
 }
