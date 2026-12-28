@@ -3862,6 +3862,75 @@
     "mid": 102297.00482305228,
     "days": 528,
     "ann": 0.08419601078885308,
-    "eq": 114912.48527910611
+    "eq": 114912.48527910611,
+    "passive_benchmarks": {
+      "style": {
+        "ticker": "515450",
+        "open": 1.466,
+        "close": 1.533,
+        "dividends": [
+          [
+            "2025-12-15",
+            0.03,
+            "https://data.eastmoney.com/notices/detail/515450/AN202512091797060054.html"
+          ],
+          [
+            "2026-07-15",
+            0.01,
+            "https://fundf10.eastmoney.com/fhsp_515450.html"
+          ],
+          [
+            "2026-09-09",
+            0.015,
+            "https://fundf10.eastmoney.com/fhsp_515450.html"
+          ],
+          [
+            "2026-11-10",
+            0.025,
+            "https://fundf10.eastmoney.com/fhsp_515450.html"
+          ]
+        ],
+        "excluded": [
+          [
+            "2025-07-15",
+            0.045,
+            "record date 2025-07-14; purchase on ex-date not entitled",
+            "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-07-10/515450_20250710_BFVG.pdf#page=2"
+          ]
+        ],
+        "cashPerUnit": 0.08,
+        "units": 68178.73464359227,
+        "final": 109972.29898011433,
+        "return": 0.09972298980114336,
+        "startSource": "https://q.stock.sohu.com/cn/515450/lshq.shtml",
+        "endSource": "baseline/quotes/sh515450.csv"
+      },
+      "broad": {
+        "ticker": "510300",
+        "open": 4.082,
+        "close": 3.978,
+        "dividends": [
+          [
+            "2026-01-19",
+            0.123,
+            "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-01-12/510300_20260112_VTCZ.pdf#page=2"
+          ]
+        ],
+        "excluded": [
+          [
+            "2025-06-18",
+            0.088,
+            "before start",
+            "https://basic.10jqka.com.cn/510300/bonus.html"
+          ]
+        ],
+        "cashPerUnit": 0.123,
+        "units": 24485.55242222103,
+        "final": 100415.25048352845,
+        "return": 0.0041525048352843985,
+        "startSource": "https://q.stock.sohu.com/cn/510300/lshq.shtml",
+        "endSource": "baseline/quotes/sh510300.csv"
+      }
+    }
   }
 }
