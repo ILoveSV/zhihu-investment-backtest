@@ -4586,5 +4586,266 @@
       "total_visible": 192,
       "full_balanced_snapshots_with_name_evidence": 24
     }
+  },
+  "period_253_2026_12_28": {
+    "date": "2026-01-14",
+    "source_url": "https://zhuanlan.zhihu.com/p/1994795505776092100",
+    "holdings_image": "https://picx.zhimg.com/v2-9a3ae00c5d57a4c5f28b0a9593b19b8f_1440w.jpg",
+    "published_beijing": "2026-01-14 16:40",
+    "verification": "Names, unadjusted price and lot values support candidates, not original printed codes or holdings/trades on other days.",
+    "rows": [
+      {
+        "label": "软件ETF",
+        "candidate_code": "515230",
+        "identity": "https://www.sse.com.cn/disclosure/announcement/listing/c/c_20210301_5329104.shtml",
+        "reported_value_fen": 17612720,
+        "displayed_price_yuan": 1.096,
+        "unadjusted_quote": {
+          "prev": 1.05,
+          "close": 1.096,
+          "ref": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh515230,day,2026-01-13,2026-01-14,10,"
+        },
+        "implied_units": 160700,
+        "reported_day_pnl_fen": 739220,
+        "unchanged_holdings_mark_fen": 739220,
+        "comparators": [
+          {
+            "code": "159852",
+            "prev": 1.021,
+            "close": 1.06,
+            "ref": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159852,day,2026-01-13,2026-01-14,10,"
+          },
+          {
+            "code": "159590",
+            "prev": 1.332,
+            "close": 1.386,
+            "ref": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159590,day,2026-01-13,2026-01-14,10,"
+          },
+          {
+            "code": "561010",
+            "prev": 1.34,
+            "close": 1.425,
+            "ref": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh561010,day,2026-01-13,2026-01-14,10,"
+          },
+          {
+            "code": "159107",
+            "prev": 1.071,
+            "close": 1.114,
+            "ref": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159107,day,2026-01-13,2026-01-14,10,"
+          }
+        ]
+      },
+      {
+        "label": "科创指基",
+        "candidate_code": "588030",
+        "identity": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=588030",
+        "reported_value_fen": 17624400,
+        "displayed_price_yuan": 1.546,
+        "unadjusted_quote": {
+          "prev": 1.535,
+          "close": 1.546,
+          "ref": "../baseline/quotes/sh588030.csv"
+        },
+        "implied_units": 114000,
+        "reported_day_pnl_fen": 199370,
+        "unchanged_holdings_mark_fen": 125400,
+        "comparators": [
+          {
+            "code": "588000",
+            "prev": 1.549,
+            "close": 1.579,
+            "ref": "../baseline/quotes/sh588000.csv"
+          },
+          {
+            "code": "588080",
+            "prev": 1.499,
+            "close": 1.53,
+            "ref": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh588080,day,2026-01-13,2026-01-14,10,"
+          },
+          {
+            "code": "588200",
+            "prev": 2.535,
+            "close": 2.599,
+            "ref": "../baseline/quotes/sh588200.csv"
+          }
+        ]
+      },
+      {
+        "label": "HK创新药",
+        "candidate_code": "513120",
+        "reported_value_fen": 17208200,
+        "displayed_price_yuan": 1.39,
+        "unadjusted_quote": {
+          "prev": 1.376,
+          "close": 1.39,
+          "ref": "../baseline/quotes/sh513120.csv"
+        },
+        "implied_units": 123800,
+        "reported_day_pnl_fen": 173320,
+        "unchanged_holdings_mark_fen": 173320,
+        "comparators": [
+          {
+            "code": "513060",
+            "prev": 0.665,
+            "close": 0.679,
+            "ref": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh513060,day,2026-01-13,2026-01-14,10,"
+          },
+          {
+            "code": "159567",
+            "prev": 0.833,
+            "close": 0.845,
+            "ref": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159567,day,2026-01-13,2026-01-14,10,"
+          },
+          {
+            "code": "520880",
+            "prev": 0.555,
+            "close": 0.561,
+            "ref": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh520880,day,2026-01-13,2026-01-14,10,"
+          }
+        ]
+      },
+      {
+        "label": "中证2000",
+        "candidate_code": "159531",
+        "reported_value_fen": 17096900,
+        "displayed_price_yuan": 1.513,
+        "unadjusted_quote": {
+          "prev": 1.504,
+          "close": 1.513,
+          "ref": "../baseline/quotes/sz159531.csv"
+        },
+        "implied_units": 113000,
+        "reported_day_pnl_fen": 101700,
+        "unchanged_holdings_mark_fen": 101700,
+        "comparators": [
+          {
+            "code": "563300",
+            "prev": 1.47,
+            "close": 1.477,
+            "ref": "../baseline/quotes/sh563300.csv"
+          },
+          {
+            "code": "159536",
+            "prev": 1.512,
+            "close": 1.514,
+            "ref": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159536,day,2026-01-13,2026-01-14,10,"
+          },
+          {
+            "code": "159532",
+            "prev": 1.68,
+            "close": 1.691,
+            "ref": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159532,day,2026-01-13,2026-01-14,10,"
+          },
+          {
+            "code": "563200",
+            "prev": 1.63,
+            "close": 1.631,
+            "ref": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh563200,day,2026-01-13,2026-01-14,10,"
+          }
+        ]
+      },
+      {
+        "label": "转债ETF",
+        "candidate_code": "511380",
+        "reported_value_fen": 16184990,
+        "displayed_price_yuan": 14.323,
+        "unadjusted_quote": {
+          "prev": 14.306,
+          "close": 14.323,
+          "ref": "../baseline/quotes/sh511380.csv"
+        },
+        "implied_units": 11300,
+        "reported_day_pnl_fen": 19210,
+        "unchanged_holdings_mark_fen": 19210,
+        "comparators": [
+          {
+            "code": "511180",
+            "prev": 13.198,
+            "close": 13.163,
+            "ref": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511180,day,2026-01-13,2026-01-14,10,"
+          }
+        ]
+      },
+      {
+        "label": "高端装备",
+        "candidate_code": "159638",
+        "identity": "https://www.szse.cn/disclosure/notice/t20220630_594429.html",
+        "reported_value_fen": 16980670,
+        "displayed_price_yuan": 1.219,
+        "unadjusted_quote": {
+          "prev": 1.221,
+          "close": 1.219,
+          "ref": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159638,day,2026-01-13,2026-01-14,10,"
+        },
+        "implied_units": 139300,
+        "reported_day_pnl_fen": -27860,
+        "unchanged_holdings_mark_fen": -27860,
+        "comparators": [
+          {
+            "code": "516320",
+            "prev": 1.065,
+            "close": 1.074,
+            "ref": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516320,day,2026-01-13,2026-01-14,10,"
+          },
+          {
+            "code": "159667",
+            "prev": 1.69,
+            "close": 1.699,
+            "ref": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159667,day,2026-01-13,2026-01-14,10,"
+          }
+        ]
+      },
+      {
+        "label": "标普生科",
+        "candidate_code": "159502",
+        "identity": "https://epaper.stcn.com/att/202601/23/ZQ23B063-XH_eBook.pdf#page=1",
+        "reported_value_fen": 16522700,
+        "displayed_price_yuan": 1.301,
+        "unadjusted_quote": {
+          "prev": 1.307,
+          "close": 1.301,
+          "ref": "../baseline/quotes/sz159502.csv"
+        },
+        "implied_units": 127000,
+        "reported_day_pnl_fen": -42400,
+        "unchanged_holdings_mark_fen": -76200,
+        "comparators": [
+          {
+            "code": "513290",
+            "prev": 1.541,
+            "close": 1.53,
+            "ref": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh513290,day,2026-01-13,2026-01-14,10,"
+          },
+          {
+            "code": "501009",
+            "prev": 1.377,
+            "close": 1.362,
+            "ref": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh501009,day,2026-01-13,2026-01-14,10,"
+          },
+          {
+            "code": "501010",
+            "prev": 1.372,
+            "close": 1.509,
+            "ref": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh501010,day,2026-01-13,2026-01-14,10,"
+          }
+        ]
+      },
+      {
+        "label": "中韩芯片",
+        "candidate_code": "513310",
+        "identity": "https://www.sse.com.cn/disclosure/fund/etflist/detail.shtml?etfClass=33&fundid=513310&type=557",
+        "reported_value_fen": 15852300,
+        "displayed_price_yuan": null,
+        "unadjusted_quote": {
+          "prev": 3.001,
+          "close": 2.991,
+          "ref": "../baseline/quotes/sh513310.csv"
+        },
+        "implied_units": 53000,
+        "reported_day_pnl_fen": -53000,
+        "unchanged_holdings_mark_fen": -53000,
+        "comparators": []
+      }
+    ]
   }
 }
