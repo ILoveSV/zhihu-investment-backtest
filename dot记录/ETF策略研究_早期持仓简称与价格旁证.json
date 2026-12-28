@@ -5744,5 +5744,231 @@
       }
     ],
     "usage": "收盘价乘整手的代码候选；不是原图明示或交易流水。白银两日开盘时停牌。"
+  },
+  "periods_267_268_2026_12_28": {
+    "period_267": [
+      {
+        "label": "白银基金",
+        "code_candidate": "161226",
+        "value_fen": 9206100,
+        "shown_price": 4.77,
+        "quote": {
+          "open": 4.445,
+          "close": 4.77
+        },
+        "units": 19300,
+        "quote_source": "../baseline/quotes/sz161226.csv"
+      },
+      {
+        "label": "华宝油气",
+        "code_candidate": "162411",
+        "value_fen": 17060820,
+        "shown_price": 0.829,
+        "quote": {
+          "open": 0.782,
+          "close": 0.829
+        },
+        "units": 205800,
+        "quote_source": "../baseline/quotes/sz162411.csv"
+      },
+      {
+        "label": "中韩芯片",
+        "code_candidate": "513310",
+        "value_fen": 17667570,
+        "shown_price": 3.613,
+        "quote": {
+          "open": 3.431,
+          "close": 3.613
+        },
+        "units": 48900,
+        "quote_source": "../baseline/quotes/sh513310.csv"
+      },
+      {
+        "label": "有色ETF",
+        "code_candidate": "512400",
+        "value_fen": 16109680,
+        "shown_price": 2.549,
+        "quote": {
+          "open": 2.405,
+          "close": 2.549
+        },
+        "units": 63200,
+        "quote_source": "../baseline/quotes/sh512400.csv"
+      },
+      {
+        "label": "半导体",
+        "code_candidate": "512480",
+        "value_fen": 15523200,
+        "shown_price": 1.764,
+        "quote": {
+          "open": 1.754,
+          "close": 1.764
+        },
+        "units": 88000,
+        "quote_source": "../baseline/quotes/sh512480.csv"
+      },
+      {
+        "label": "转债ETF",
+        "code_candidate": "511380",
+        "value_fen": 15450240,
+        "shown_price": 14.856,
+        "quote": {
+          "open": 14.711,
+          "close": 14.856
+        },
+        "units": 10400,
+        "quote_source": "../baseline/quotes/sh511380.csv"
+      },
+      {
+        "label": "香港证券",
+        "code_candidate": "513090",
+        "value_fen": 15104950,
+        "shown_price": 2.095,
+        "quote": {
+          "open": 2.087,
+          "close": 2.095
+        },
+        "units": 72100,
+        "quote_source": "../baseline/quotes/sh513090.csv"
+      },
+      {
+        "label": "日经ETF",
+        "code_candidate": "513520",
+        "value_fen": 15304000,
+        "shown_price": 1.913,
+        "quote": {
+          "open": 1.885,
+          "close": 1.913
+        },
+        "units": 80000,
+        "quote_source": "../baseline/quotes/sh513520.csv"
+      },
+      {
+        "label": "科创指基",
+        "code_candidate": "588030",
+        "value_fen": 23491690,
+        "shown_price": 1.619,
+        "quote": {
+          "open": 1.62,
+          "close": 1.619
+        },
+        "units": 145100,
+        "quote_source": "../baseline/quotes/sh588030.csv"
+      }
+    ],
+    "period_268": [
+      {
+        "label": "白银基金",
+        "code_candidate": "161226",
+        "value_fen": 10126710,
+        "shown_price": 5.247,
+        "quote": {
+          "open": 4.86,
+          "close": 5.247
+        },
+        "units": 19300,
+        "quote_source": "../baseline/quotes/sz161226.csv"
+      },
+      {
+        "label": "华宝油气",
+        "code_candidate": "162411",
+        "value_fen": 18768960,
+        "shown_price": 0.912,
+        "quote": {
+          "open": 0.88,
+          "close": 0.912
+        },
+        "units": 205800,
+        "quote_source": "../baseline/quotes/sz162411.csv"
+      },
+      {
+        "label": "中韩芯片",
+        "code_candidate": "513310",
+        "value_fen": 17858280,
+        "shown_price": 3.652,
+        "quote": {
+          "open": 3.609,
+          "close": 3.652
+        },
+        "units": 48900,
+        "quote_source": "../baseline/quotes/sh513310.csv"
+      },
+      {
+        "label": "有色ETF",
+        "code_candidate": "512400",
+        "value_fen": 16400400,
+        "shown_price": 2.595,
+        "quote": {
+          "open": 2.63,
+          "close": 2.595
+        },
+        "units": 63200,
+        "quote_source": "../baseline/quotes/sh512400.csv"
+      },
+      {
+        "label": "半导体",
+        "code_candidate": "512480",
+        "value_fen": 14907200,
+        "shown_price": null,
+        "quote": {
+          "open": 1.763,
+          "close": 1.694
+        },
+        "units": 88000,
+        "quote_source": "../baseline/quotes/sh512480.csv"
+      },
+      {
+        "label": "转债ETF",
+        "code_candidate": "511380",
+        "value_fen": 15303600,
+        "shown_price": 14.715,
+        "quote": {
+          "open": 14.855,
+          "close": 14.715
+        },
+        "units": 10400,
+        "quote_source": "../baseline/quotes/sh511380.csv"
+      },
+      {
+        "label": "香港证券",
+        "code_candidate": "513090",
+        "value_fen": 15422190,
+        "shown_price": 2.139,
+        "quote": {
+          "open": 2.085,
+          "close": 2.139
+        },
+        "units": 72100,
+        "quote_source": "../baseline/quotes/sh513090.csv"
+      },
+      {
+        "label": "日经ETF",
+        "code_candidate": "513520",
+        "value_fen": 15200000,
+        "shown_price": 1.9,
+        "quote": {
+          "open": 1.905,
+          "close": 1.9
+        },
+        "units": 80000,
+        "quote_source": "../baseline/quotes/sh513520.csv"
+      },
+      {
+        "label": "科创指基",
+        "code_candidate": "588030",
+        "value_fen": 22911290,
+        "shown_price": 1.579,
+        "quote": {
+          "open": 1.612,
+          "close": 1.579
+        },
+        "units": 145100,
+        "quote_source": "../baseline/quotes/sh588030.csv"
+      }
+    ],
+    "jan28_silver_release_mirror": "https://www.9fzt.com/detail/fund_161226_2_10683945.html",
+    "jan29_silver_release_mirror": "https://vip.stock.finance.sina.com.cn/fund/go.php/vAkFundInfo_JJGKXX/q/5042196.phtml",
+    "jan30_silver_release": "https://static.cninfo.com.cn/finalpage/2026-01-30/1224955959.PDF#page=1",
+    "nikkei_identity": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-03-21/513520_20250321_9OF5.pdf#page=1"
   }
 }
