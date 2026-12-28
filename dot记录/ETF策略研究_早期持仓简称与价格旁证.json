@@ -5483,5 +5483,266 @@
     "reopening_notice_jan23": "https://static.cninfo.com.cn/finalpage/2026-01-23/1224945534.PDF#page=1",
     "code_159636_identity": "https://www.szse.cn/disclosure/notice/t20240906_609265.html",
     "code_162411_identity": "https://www.szse.cn/disclosure/notice/fund/t20110831_516201.html"
+  },
+  "periods_265_266_2026_12_28": {
+    "period_265": [
+      {
+        "label": "白银基金",
+        "candidate_code": "161226",
+        "value_fen": 8073190,
+        "shown_price": 4.183,
+        "close": 4.183,
+        "implied_units": 19300,
+        "quote_source": "../baseline/quotes/sz161226.csv",
+        "related_candidates": []
+      },
+      {
+        "label": "华宝油气",
+        "candidate_code": "162411",
+        "value_fen": 15826020,
+        "shown_price": 0.769,
+        "close": 0.769,
+        "implied_units": 205800,
+        "quote_source": "../baseline/quotes/sz162411.csv",
+        "related_candidates": []
+      },
+      {
+        "label": "中韩芯片",
+        "candidate_code": "513310",
+        "value_fen": 15736020,
+        "shown_price": 3.218,
+        "close": 3.218,
+        "implied_units": 48900,
+        "quote_source": "../baseline/quotes/sh513310.csv",
+        "related_candidates": []
+      },
+      {
+        "label": "香港证券",
+        "candidate_code": "513090",
+        "value_fen": 14982380,
+        "shown_price": 2.078,
+        "close": 2.078,
+        "implied_units": 72100,
+        "quote_source": "../baseline/quotes/sh513090.csv",
+        "related_candidates": [
+          {
+            "code": "513190",
+            "close": 1.763,
+            "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh513190,day,2026-01-26,2026-01-27,10,"
+          },
+          {
+            "code": "513750",
+            "close": 1.776,
+            "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh513750,day,2026-01-26,2026-01-27,10,"
+          }
+        ]
+      },
+      {
+        "label": "有色ETF",
+        "candidate_code": "512400",
+        "value_fen": 15256480,
+        "shown_price": 2.414,
+        "close": 2.414,
+        "implied_units": 63200,
+        "quote_source": "../baseline/quotes/sh512400.csv",
+        "related_candidates": [
+          {
+            "code": "159871",
+            "close": 2.445,
+            "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159871,day,2026-01-26,2026-01-27,10,"
+          },
+          {
+            "code": "159876",
+            "close": 1.252,
+            "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159876,day,2026-01-26,2026-01-27,10,"
+          },
+          {
+            "code": "159880",
+            "close": 2.449,
+            "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159880,day,2026-01-26,2026-01-27,10,"
+          },
+          {
+            "code": "159980",
+            "close": 2.142,
+            "source": "../baseline/quotes/sz159980.csv"
+          },
+          {
+            "code": "516680",
+            "close": null,
+            "source": null
+          }
+        ]
+      },
+      {
+        "label": "转债ETF",
+        "candidate_code": "511380",
+        "value_fen": 15253680,
+        "shown_price": 14.667,
+        "close": 14.667,
+        "implied_units": 10400,
+        "quote_source": "../baseline/quotes/sh511380.csv",
+        "related_candidates": []
+      },
+      {
+        "label": "中证2000",
+        "candidate_code": "159531",
+        "value_fen": 15375990,
+        "shown_price": 1.533,
+        "close": 1.533,
+        "implied_units": 100300,
+        "quote_source": "../baseline/quotes/sz159531.csv",
+        "related_candidates": []
+      },
+      {
+        "label": "半导体",
+        "candidate_code": "512480",
+        "value_fen": 14942400,
+        "shown_price": 1.698,
+        "close": 1.698,
+        "implied_units": 88000,
+        "quote_source": "../baseline/quotes/sh512480.csv",
+        "related_candidates": []
+      },
+      {
+        "label": "科创指基",
+        "candidate_code": "588030",
+        "value_fen": 22911290,
+        "shown_price": 1.579,
+        "close": 1.579,
+        "implied_units": 145100,
+        "quote_source": "../baseline/quotes/sh588030.csv",
+        "related_candidates": []
+      }
+    ],
+    "period_266": [
+      {
+        "label": "白银基金",
+        "candidate_code": "161226",
+        "value_fen": 8368480,
+        "shown_price": 4.336,
+        "close": 4.336,
+        "implied_units": 19300,
+        "quote_source": "../baseline/quotes/sz161226.csv",
+        "related_candidates": []
+      },
+      {
+        "label": "华宝油气",
+        "candidate_code": "162411",
+        "value_fen": 15661380,
+        "shown_price": null,
+        "close": 0.761,
+        "implied_units": 205800,
+        "quote_source": "../baseline/quotes/sz162411.csv",
+        "related_candidates": []
+      },
+      {
+        "label": "中韩芯片",
+        "candidate_code": "513310",
+        "value_fen": 16445070,
+        "shown_price": 3.363,
+        "close": 3.363,
+        "implied_units": 48900,
+        "quote_source": "../baseline/quotes/sh513310.csv",
+        "related_candidates": []
+      },
+      {
+        "label": "香港证券",
+        "candidate_code": "513090",
+        "value_fen": 15011220,
+        "shown_price": 2.082,
+        "close": 2.082,
+        "implied_units": 72100,
+        "quote_source": "../baseline/quotes/sh513090.csv",
+        "related_candidates": [
+          {
+            "code": "513190",
+            "close": 1.8,
+            "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh513190,day,2026-01-26,2026-01-27,10,"
+          },
+          {
+            "code": "513750",
+            "close": 1.827,
+            "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh513750,day,2026-01-26,2026-01-27,10,"
+          }
+        ]
+      },
+      {
+        "label": "有色ETF",
+        "candidate_code": "512400",
+        "value_fen": 15111120,
+        "shown_price": 2.391,
+        "close": 2.391,
+        "implied_units": 63200,
+        "quote_source": "../baseline/quotes/sh512400.csv",
+        "related_candidates": [
+          {
+            "code": "159871",
+            "close": 2.409,
+            "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159871,day,2026-01-26,2026-01-27,10,"
+          },
+          {
+            "code": "159876",
+            "close": 1.238,
+            "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159876,day,2026-01-26,2026-01-27,10,"
+          },
+          {
+            "code": "159880",
+            "close": 2.42,
+            "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159880,day,2026-01-26,2026-01-27,10,"
+          },
+          {
+            "code": "159980",
+            "close": 2.167,
+            "source": "../baseline/quotes/sz159980.csv"
+          },
+          {
+            "code": "516680",
+            "close": null,
+            "source": null
+          }
+        ]
+      },
+      {
+        "label": "转债ETF",
+        "candidate_code": "511380",
+        "value_fen": 15298400,
+        "shown_price": 14.71,
+        "close": 14.71,
+        "implied_units": 10400,
+        "quote_source": "../baseline/quotes/sh511380.csv",
+        "related_candidates": []
+      },
+      {
+        "label": "中证2000",
+        "candidate_code": "159531",
+        "value_fen": 15466260,
+        "shown_price": 1.542,
+        "close": 1.542,
+        "implied_units": 100300,
+        "quote_source": "../baseline/quotes/sz159531.csv",
+        "related_candidates": []
+      },
+      {
+        "label": "半导体",
+        "candidate_code": "512480",
+        "value_fen": 15347200,
+        "shown_price": 1.744,
+        "close": 1.744,
+        "implied_units": 88000,
+        "quote_source": "../baseline/quotes/sh512480.csv",
+        "related_candidates": []
+      },
+      {
+        "label": "科创指基",
+        "candidate_code": "588030",
+        "value_fen": 23535220,
+        "shown_price": 1.622,
+        "close": 1.622,
+        "implied_units": 145100,
+        "quote_source": "../baseline/quotes/sh588030.csv",
+        "related_candidates": []
+      }
+    ],
+    "usage": "收盘价乘整手的代码候选；不是原图明示或交易流水。白银两日开盘时停牌。"
   }
 }
