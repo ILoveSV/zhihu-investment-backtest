@@ -6066,5 +6066,169 @@
       "quote_source": "../baseline/quotes/sz162411.csv",
       "status": "joint match diagnostic; not shown in source and not added to raw holdings or trading replay"
     }
+  },
+  "periods_275_279_2026_12_28": {
+    "period_275": [
+      {
+        "label": "30年国债",
+        "candidate_code": "511090",
+        "value_fen": 14980420,
+        "shown_price": 115.234,
+        "close": 115.234,
+        "implied_units": 1300,
+        "quote_source": "../baseline/quotes/sh511090.csv"
+      },
+      {
+        "label": "消费ETF",
+        "candidate_code": "159928",
+        "value_fen": 14043040,
+        "shown_price": 0.808,
+        "close": 0.808,
+        "implied_units": 173800,
+        "quote_source": "../baseline/quotes/sz159928.csv"
+      },
+      {
+        "label": "银华日利",
+        "candidate_code": "511880",
+        "value_fen": 26043940,
+        "shown_price": 100.169,
+        "close": 100.169,
+        "implied_units": 2600,
+        "quote_source": "../baseline/quotes/sh511880.csv"
+      },
+      {
+        "label": "50ETF",
+        "candidate_code": "510050",
+        "value_fen": 14022390,
+        "shown_price": 3.137,
+        "close": 3.137,
+        "implied_units": 44700,
+        "quote_source": "../baseline/quotes/sh510050.csv"
+      },
+      {
+        "label": "有色ETF",
+        "candidate_code": "512400",
+        "value_fen": 14021760,
+        "shown_price": 2.144,
+        "close": 2.144,
+        "implied_units": 65400,
+        "quote_source": "../baseline/quotes/sh512400.csv"
+      },
+      {
+        "label": "红利央企",
+        "candidate_code": "513910",
+        "value_fen": 14820380,
+        "shown_price": 1.634,
+        "close": 1.634,
+        "implied_units": 90700,
+        "quote_source": "../baseline/quotes/sh513910.csv"
+      },
+      {
+        "label": "日经ETF",
+        "candidate_code": "513520",
+        "value_fen": 14333220,
+        "shown_price": 1.881,
+        "close": 1.881,
+        "implied_units": 76200,
+        "quote_source": "../baseline/quotes/sh513520.csv"
+      },
+      {
+        "label": "中韩芯片",
+        "candidate_code": "513310",
+        "value_fen": 15026000,
+        "shown_price": 3.415,
+        "close": 3.415,
+        "implied_units": 44000,
+        "quote_source": "../baseline/quotes/sh513310.csv"
+      },
+      {
+        "label": "白银基金",
+        "candidate_code": "161226",
+        "value_fen": 6644990,
+        "shown_price": null,
+        "close": 3.443,
+        "implied_units": 19300,
+        "quote_source": "../baseline/quotes/sz161226.csv"
+      }
+    ],
+    "period_279": [
+      {
+        "label": "中韩芯片",
+        "candidate_code": "513310",
+        "value_fen": 15545200,
+        "shown_price": 3.533,
+        "close": 3.533,
+        "implied_units": 44000,
+        "quote_source": "../baseline/quotes/sh513310.csv"
+      },
+      {
+        "label": "中证2000",
+        "candidate_code": "159531",
+        "value_fen": 14183400,
+        "shown_price": 1.535,
+        "close": 1.535,
+        "implied_units": 92400,
+        "quote_source": "../baseline/quotes/sz159531.csv"
+      },
+      {
+        "label": "HK创新药",
+        "candidate_code": "513120",
+        "value_fen": 14045220,
+        "shown_price": 1.278,
+        "close": 1.278,
+        "implied_units": 109900,
+        "quote_source": "../baseline/quotes/sh513120.csv"
+      },
+      {
+        "label": "通信ETF",
+        "candidate_code": "515880",
+        "value_fen": 14738250,
+        "shown_price": 1.075,
+        "close": 1.075,
+        "implied_units": 137100,
+        "quote_source": "../baseline/quotes/sh515880.csv"
+      },
+      {
+        "label": "30年国债",
+        "candidate_code": "511090",
+        "value_fen": 15040870,
+        "shown_price": 115.699,
+        "close": 115.699,
+        "implied_units": 1300,
+        "quote_source": "../baseline/quotes/sh511090.csv"
+      },
+      {
+        "label": "华宝油气",
+        "candidate_code": "162411",
+        "value_fen": 33135400,
+        "shown_price": 0.788,
+        "close": 0.788,
+        "implied_units": 420500,
+        "quote_source": "../baseline/quotes/sz162411.csv"
+      },
+      {
+        "label": "H股金融",
+        "candidate_code": "513190",
+        "value_fen": 14718040,
+        "shown_price": 1.849,
+        "close": 1.849,
+        "implied_units": 79600,
+        "quote_source": "../baseline/quotes/sh513190.csv"
+      }
+    ],
+    "gold_clipped": {
+      "label_in_source": "黄金ETF",
+      "reported_value_fen": null,
+      "reported_daily_pnl_fen": -9590,
+      "inferred_residual_fen": 14685030,
+      "candidate_code": "518880",
+      "candidate_close": 10.719,
+      "implied_units": 13700,
+      "next_image_url": "https://zhuanlan.zhihu.com/p/2004649133038916359",
+      "next_close": 10.669,
+      "next_image_value_fen": 14616530,
+      "quote_source": "../baseline/quotes/sh518880.csv",
+      "status": "hypothesis only; do not impute in original"
+    }
   }
 }
