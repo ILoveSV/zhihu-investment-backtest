@@ -1,7 +1,7 @@
 {
   "scope": "2025-12 至 2026-06 年初截图按简称匹配；不是交易、真实份额或回测输入。候选来自既有简称考证（中证2000采用另外验证的159531）；未全查其他同名产品。仅保留日线可核候选。整百隐含份额逐图计算；不对间隔日插值。",
   "source_snapshot": "ETF策略研究_早期持仓核对.json",
-  "line_count": 149,
+  "line_count": 162,
   "snapshot_count": 26,
   "section": [
     {
@@ -1470,6 +1470,156 @@
           "residual_fen": 0
         }
       ]
+    },
+    {
+      "displayed_label": "自由现金",
+      "candidate_code": "159201",
+      "exchange_identity_reference": "https://www.szse.cn/disclosure/notice/fund/t20250224_611985.html",
+      "quote_source": "../baseline/quotes/sz159201.csv",
+      "items": [
+        {
+          "period": 210,
+          "session_date": "2025-12-02",
+          "source_url": "https://zhuanlan.zhihu.com/p/1979232028500202390",
+          "reported_value_fen": 14740800,
+          "candidate_close_yuan": 1.184,
+          "implied_lot_units": 124500,
+          "residual_fen": 0
+        },
+        {
+          "period": 216,
+          "session_date": "2025-12-08",
+          "source_url": "https://zhuanlan.zhihu.com/p/1981388591960699056",
+          "reported_value_fen": 14928840,
+          "candidate_close_yuan": 1.202,
+          "implied_lot_units": 124200,
+          "residual_fen": 0
+        },
+        {
+          "period": 223,
+          "session_date": "2025-12-15",
+          "source_url": "https://zhuanlan.zhihu.com/p/1983925506643609574",
+          "reported_value_fen": 15214400,
+          "candidate_close_yuan": 1.184,
+          "implied_lot_units": 128500,
+          "residual_fen": 0
+        },
+        {
+          "period": 224,
+          "session_date": "2025-12-16",
+          "source_url": "https://zhuanlan.zhihu.com/p/1984290550627718246",
+          "reported_value_fen": 15060200,
+          "candidate_close_yuan": 1.172,
+          "implied_lot_units": 128500,
+          "residual_fen": 0
+        },
+        {
+          "period": 225,
+          "session_date": "2025-12-17",
+          "source_url": "https://zhuanlan.zhihu.com/p/1984644851896182180",
+          "reported_value_fen": 15227250,
+          "candidate_close_yuan": 1.185,
+          "implied_lot_units": 128500,
+          "residual_fen": 0
+        },
+        {
+          "period": 227,
+          "session_date": "2025-12-19",
+          "source_url": "https://zhuanlan.zhihu.com/p/1985398607604630707",
+          "reported_value_fen": 15368600,
+          "candidate_close_yuan": 1.196,
+          "implied_lot_units": 128500,
+          "residual_fen": 0
+        },
+        {
+          "period": 230,
+          "session_date": "2025-12-22",
+          "source_url": "https://zhuanlan.zhihu.com/p/1986459274516402794",
+          "reported_value_fen": 15394300,
+          "candidate_close_yuan": 1.198,
+          "implied_lot_units": 128500,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "游戏ETF",
+      "candidate_code": "159869",
+      "exchange_identity_reference": "https://www.szse.cn/disclosure/notice/t20210302_584898.html",
+      "quote_source": "../baseline/quotes/sz159869.csv",
+      "items": [
+        {
+          "period": 227,
+          "session_date": "2025-12-19",
+          "source_url": "https://zhuanlan.zhihu.com/p/1985398607604630707",
+          "reported_value_fen": 14792920,
+          "candidate_close_yuan": 1.439,
+          "implied_lot_units": 102800,
+          "residual_fen": 0
+        },
+        {
+          "period": 280,
+          "session_date": "2026-02-10",
+          "source_url": "https://zhuanlan.zhihu.com/p/2004649133038916359",
+          "reported_value_fen": 29676960,
+          "candidate_close_yuan": 1.671,
+          "implied_lot_units": 177600,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "HK创新药",
+      "candidate_code": "513120",
+      "exchange_identity_reference": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-11-02/513120_20261102_ZK9X.pdf#page=1",
+      "quote_source": "../baseline/quotes/sh513120.csv",
+      "items": [
+        {
+          "period": 325,
+          "session_date": "2026-03-27",
+          "source_url": "https://zhuanlan.zhihu.com/p/2020893413365560761",
+          "reported_value_fen": 31460000,
+          "candidate_close_yuan": 1.21,
+          "implied_lot_units": 260000,
+          "residual_fen": 0
+        },
+        {
+          "period": 329,
+          "session_date": "2026-03-31",
+          "source_url": "https://zhuanlan.zhihu.com/p/2022336989148587214",
+          "reported_value_fen": 31590000,
+          "candidate_close_yuan": 1.215,
+          "implied_lot_units": 260000,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "创业板AI",
+      "candidate_code": "159363",
+      "exchange_identity_reference": "https://www.szse.cn/www/fund/dynamic/t20241211_610919.html",
+      "quote_source": "../baseline/quotes/sz159363.csv",
+      "items": [
+        {
+          "period": 352,
+          "session_date": "2026-04-23",
+          "source_url": "https://zhuanlan.zhihu.com/p/2030670259993174384",
+          "reported_value_fen": 16648840,
+          "candidate_close_yuan": 1.313,
+          "implied_lot_units": 126800,
+          "residual_fen": 0
+        },
+        {
+          "period": 359,
+          "session_date": "2026-04-30",
+          "source_url": "https://zhuanlan.zhihu.com/p/2033205667067114918",
+          "reported_value_fen": 15710520,
+          "candidate_close_yuan": 1.239,
+          "implied_lot_units": 126800,
+          "residual_fen": 0
+        }
+      ]
     }
-  ]
+  ],
+  "additional_screen_scope": "在冻结ETF目标中出现过的56个代码及仓库内可读收盘价做整百份额、分级市值匹配。仅追加多张图、同名或同主题有交易所公告对证的四项。候选在此集合内唯一，不代表全市场唯一；未知产品仍保留为未知。"
 }
