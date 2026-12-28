@@ -2006,5 +2006,812 @@
         ]
       }
     ]
+  },
+  "free_cashflow_price_candidates_2026_12_28": {
+    "scope": "six equity ETF candidates for screenshot label 自由现金; no claim of exhaustive listing or verified transactions",
+    "method": "Eastmoney daily fqt=0 for six symbols; Tencent raw day cross-check agrees for 562080 all 15 dates, no data from Tencent for other symbols in this run. Exact cent-residual using 100-share multiples",
+    "matches_by_code": {
+      "159201": 7,
+      "159221": 0,
+      "159222": 0,
+      "159229": 0,
+      "159233": 0,
+      "562080": 0
+    },
+    "product_names": {
+      "159201": "华夏国证",
+      "159221": "嘉实国证",
+      "159222": "易方达国证",
+      "159229": "广发中证800",
+      "159233": "平安中证全指",
+      "562080": "华宝沪深300"
+    },
+    "sources": {
+      "华夏159201": "https://www.szse.cn/disclosure/notice/fund/t20250224_611985.html",
+      "华宝562080": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-04-15/562080_20250415_J7TJ.pdf#page=1"
+    },
+    "urls": [
+      "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.159201&klt=101&fqt=0&beg=20251202&end=20251222&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
+      "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.562080&klt=101&fqt=0&beg=20251202&end=20251222&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
+      "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.159221&klt=101&fqt=0&beg=20251202&end=20251222&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
+      "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.159222&klt=101&fqt=0&beg=20251202&end=20251222&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
+      "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.159229&klt=101&fqt=0&beg=20251202&end=20251222&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
+      "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.159233&klt=101&fqt=0&beg=20251202&end=20251222&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
+      "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh562080,day,2025-12-02,2025-12-22,30,"
+    ],
+    "close_arrays": [
+      [
+        "159201",
+        "EM",
+        [
+          [
+            "2025-12-02",
+            "1.184"
+          ],
+          [
+            "2025-12-03",
+            "1.190"
+          ],
+          [
+            "2025-12-04",
+            "1.189"
+          ],
+          [
+            "2025-12-05",
+            "1.206"
+          ],
+          [
+            "2025-12-08",
+            "1.202"
+          ],
+          [
+            "2025-12-09",
+            "1.180"
+          ],
+          [
+            "2025-12-10",
+            "1.183"
+          ],
+          [
+            "2025-12-11",
+            "1.174"
+          ],
+          [
+            "2025-12-12",
+            "1.185"
+          ],
+          [
+            "2025-12-15",
+            "1.184"
+          ],
+          [
+            "2025-12-16",
+            "1.172"
+          ],
+          [
+            "2025-12-17",
+            "1.185"
+          ],
+          [
+            "2025-12-18",
+            "1.185"
+          ],
+          [
+            "2025-12-19",
+            "1.196"
+          ],
+          [
+            "2025-12-22",
+            "1.198"
+          ]
+        ]
+      ],
+      [
+        "562080",
+        "TX",
+        [
+          [
+            "2025-12-02",
+            "0.606"
+          ],
+          [
+            "2025-12-03",
+            "0.604"
+          ],
+          [
+            "2025-12-04",
+            "0.606"
+          ],
+          [
+            "2025-12-05",
+            "0.609"
+          ],
+          [
+            "2025-12-08",
+            "0.605"
+          ],
+          [
+            "2025-12-09",
+            "0.597"
+          ],
+          [
+            "2025-12-10",
+            "0.596"
+          ],
+          [
+            "2025-12-11",
+            "0.596"
+          ],
+          [
+            "2025-12-12",
+            "0.598"
+          ],
+          [
+            "2025-12-15",
+            "0.597"
+          ],
+          [
+            "2025-12-16",
+            "0.594"
+          ],
+          [
+            "2025-12-17",
+            "0.599"
+          ],
+          [
+            "2025-12-18",
+            "0.600"
+          ],
+          [
+            "2025-12-19",
+            "0.601"
+          ],
+          [
+            "2025-12-22",
+            "0.602"
+          ]
+        ]
+      ],
+      [
+        "562080",
+        "EM",
+        [
+          [
+            "2025-12-02",
+            "0.606"
+          ],
+          [
+            "2025-12-03",
+            "0.604"
+          ],
+          [
+            "2025-12-04",
+            "0.606"
+          ],
+          [
+            "2025-12-05",
+            "0.609"
+          ],
+          [
+            "2025-12-08",
+            "0.605"
+          ],
+          [
+            "2025-12-09",
+            "0.597"
+          ],
+          [
+            "2025-12-10",
+            "0.596"
+          ],
+          [
+            "2025-12-11",
+            "0.596"
+          ],
+          [
+            "2025-12-12",
+            "0.598"
+          ],
+          [
+            "2025-12-15",
+            "0.597"
+          ],
+          [
+            "2025-12-16",
+            "0.594"
+          ],
+          [
+            "2025-12-17",
+            "0.599"
+          ],
+          [
+            "2025-12-18",
+            "0.600"
+          ],
+          [
+            "2025-12-19",
+            "0.601"
+          ],
+          [
+            "2025-12-22",
+            "0.602"
+          ]
+        ]
+      ],
+      [
+        "159221",
+        "EM",
+        [
+          [
+            "2025-12-02",
+            "1.194"
+          ],
+          [
+            "2025-12-03",
+            "1.200"
+          ],
+          [
+            "2025-12-04",
+            "1.201"
+          ],
+          [
+            "2025-12-05",
+            "1.217"
+          ],
+          [
+            "2025-12-08",
+            "1.213"
+          ],
+          [
+            "2025-12-09",
+            "1.193"
+          ],
+          [
+            "2025-12-10",
+            "1.197"
+          ],
+          [
+            "2025-12-11",
+            "1.188"
+          ],
+          [
+            "2025-12-12",
+            "1.195"
+          ],
+          [
+            "2025-12-15",
+            "1.193"
+          ],
+          [
+            "2025-12-16",
+            "1.180"
+          ],
+          [
+            "2025-12-17",
+            "1.192"
+          ],
+          [
+            "2025-12-18",
+            "1.195"
+          ],
+          [
+            "2025-12-19",
+            "1.205"
+          ],
+          [
+            "2025-12-22",
+            "1.207"
+          ]
+        ]
+      ],
+      [
+        "159222",
+        "EM",
+        [
+          [
+            "2025-12-02",
+            "1.256"
+          ],
+          [
+            "2025-12-03",
+            "1.262"
+          ],
+          [
+            "2025-12-04",
+            "1.261"
+          ],
+          [
+            "2025-12-05",
+            "1.280"
+          ],
+          [
+            "2025-12-08",
+            "1.273"
+          ],
+          [
+            "2025-12-09",
+            "1.250"
+          ],
+          [
+            "2025-12-10",
+            "1.256"
+          ],
+          [
+            "2025-12-11",
+            "1.247"
+          ],
+          [
+            "2025-12-12",
+            "1.256"
+          ],
+          [
+            "2025-12-15",
+            "1.257"
+          ],
+          [
+            "2025-12-16",
+            "1.243"
+          ],
+          [
+            "2025-12-17",
+            "1.258"
+          ],
+          [
+            "2025-12-18",
+            "1.258"
+          ],
+          [
+            "2025-12-19",
+            "1.269"
+          ],
+          [
+            "2025-12-22",
+            "1.271"
+          ]
+        ]
+      ],
+      [
+        "159229",
+        "EM",
+        [
+          [
+            "2025-12-02",
+            "1.203"
+          ],
+          [
+            "2025-12-03",
+            "1.212"
+          ],
+          [
+            "2025-12-04",
+            "1.213"
+          ],
+          [
+            "2025-12-05",
+            "1.224"
+          ],
+          [
+            "2025-12-08",
+            "1.219"
+          ],
+          [
+            "2025-12-09",
+            "1.196"
+          ],
+          [
+            "2025-12-10",
+            "1.200"
+          ],
+          [
+            "2025-12-11",
+            "1.192"
+          ],
+          [
+            "2025-12-12",
+            "1.200"
+          ],
+          [
+            "2025-12-15",
+            "1.198"
+          ],
+          [
+            "2025-12-16",
+            "1.190"
+          ],
+          [
+            "2025-12-17",
+            "1.203"
+          ],
+          [
+            "2025-12-18",
+            "1.203"
+          ],
+          [
+            "2025-12-19",
+            "1.211"
+          ],
+          [
+            "2025-12-22",
+            "1.213"
+          ]
+        ]
+      ],
+      [
+        "159233",
+        "EM",
+        [
+          [
+            "2025-12-02",
+            "1.195"
+          ],
+          [
+            "2025-12-03",
+            "1.204"
+          ],
+          [
+            "2025-12-04",
+            "1.203"
+          ],
+          [
+            "2025-12-05",
+            "1.219"
+          ],
+          [
+            "2025-12-08",
+            "1.208"
+          ],
+          [
+            "2025-12-09",
+            "1.188"
+          ],
+          [
+            "2025-12-10",
+            "1.191"
+          ],
+          [
+            "2025-12-11",
+            "1.183"
+          ],
+          [
+            "2025-12-12",
+            "1.189"
+          ],
+          [
+            "2025-12-15",
+            "1.194"
+          ],
+          [
+            "2025-12-16",
+            "1.182"
+          ],
+          [
+            "2025-12-17",
+            "1.195"
+          ],
+          [
+            "2025-12-18",
+            "1.197"
+          ],
+          [
+            "2025-12-19",
+            "1.206"
+          ],
+          [
+            "2025-12-22",
+            "1.205"
+          ]
+        ]
+      ]
+    ],
+    "screenshots": [
+      {
+        "period": 210,
+        "date": "2025-12-02",
+        "url": "https://zhuanlan.zhihu.com/p/1979232028500202390",
+        "value_fen": 14740800,
+        "checks": [
+          {
+            "code": "159201",
+            "close": "1.184",
+            "shares_if_exact": 124500,
+            "residual_fen": 0
+          },
+          {
+            "code": "562080",
+            "close": "0.606",
+            "shares_if_exact": null,
+            "residual_fen": 2880
+          },
+          {
+            "code": "159221",
+            "close": "1.194",
+            "shares_if_exact": null,
+            "residual_fen": 5100
+          },
+          {
+            "code": "159222",
+            "close": "1.256",
+            "shares_if_exact": null,
+            "residual_fen": 4640
+          },
+          {
+            "code": "159229",
+            "close": "1.203",
+            "shares_if_exact": null,
+            "residual_fen": 4050
+          },
+          {
+            "code": "159233",
+            "close": "1.195",
+            "shares_if_exact": null,
+            "residual_fen": 5500
+          }
+        ]
+      },
+      {
+        "period": 216,
+        "date": "2025-12-08",
+        "url": "https://zhuanlan.zhihu.com/p/1981388591960699056",
+        "value_fen": 14928840,
+        "checks": [
+          {
+            "code": "159201",
+            "close": "1.202",
+            "shares_if_exact": 124200,
+            "residual_fen": 0
+          },
+          {
+            "code": "562080",
+            "close": "0.605",
+            "shares_if_exact": null,
+            "residual_fen": 2560
+          },
+          {
+            "code": "159221",
+            "close": "1.213",
+            "shares_if_exact": null,
+            "residual_fen": 3190
+          },
+          {
+            "code": "159222",
+            "close": "1.273",
+            "shares_if_exact": null,
+            "residual_fen": 3450
+          },
+          {
+            "code": "159229",
+            "close": "1.219",
+            "shares_if_exact": null,
+            "residual_fen": 3910
+          },
+          {
+            "code": "159233",
+            "close": "1.208",
+            "shares_if_exact": null,
+            "residual_fen": 2040
+          }
+        ]
+      },
+      {
+        "period": 223,
+        "date": "2025-12-15",
+        "url": "https://zhuanlan.zhihu.com/p/1983925506643609574",
+        "value_fen": 15214400,
+        "checks": [
+          {
+            "code": "159201",
+            "close": "1.184",
+            "shares_if_exact": 128500,
+            "residual_fen": 0
+          },
+          {
+            "code": "562080",
+            "close": "0.597",
+            "shares_if_exact": null,
+            "residual_fen": 2840
+          },
+          {
+            "code": "159221",
+            "close": "1.193",
+            "shares_if_exact": null,
+            "residual_fen": 3650
+          },
+          {
+            "code": "159222",
+            "close": "1.257",
+            "shares_if_exact": null,
+            "residual_fen": 4700
+          },
+          {
+            "code": "159229",
+            "close": "1.198",
+            "shares_if_exact": null,
+            "residual_fen": 200
+          },
+          {
+            "code": "159233",
+            "close": "1.194",
+            "shares_if_exact": null,
+            "residual_fen": 2840
+          }
+        ]
+      },
+      {
+        "period": 224,
+        "date": "2025-12-16",
+        "url": "https://zhuanlan.zhihu.com/p/1984290550627718246",
+        "value_fen": 15060200,
+        "checks": [
+          {
+            "code": "159201",
+            "close": "1.172",
+            "shares_if_exact": 128500,
+            "residual_fen": 0
+          },
+          {
+            "code": "562080",
+            "close": "0.594",
+            "shares_if_exact": null,
+            "residual_fen": 2300
+          },
+          {
+            "code": "159221",
+            "close": "1.180",
+            "shares_if_exact": null,
+            "residual_fen": 3400
+          },
+          {
+            "code": "159222",
+            "close": "1.243",
+            "shares_if_exact": null,
+            "residual_fen": 4960
+          },
+          {
+            "code": "159229",
+            "close": "1.190",
+            "shares_if_exact": null,
+            "residual_fen": 5200
+          },
+          {
+            "code": "159233",
+            "close": "1.182",
+            "shares_if_exact": null,
+            "residual_fen": 1520
+          }
+        ]
+      },
+      {
+        "period": 225,
+        "date": "2025-12-17",
+        "url": "https://zhuanlan.zhihu.com/p/1984644851896182180",
+        "value_fen": 15227250,
+        "checks": [
+          {
+            "code": "159201",
+            "close": "1.185",
+            "shares_if_exact": 128500,
+            "residual_fen": 0
+          },
+          {
+            "code": "562080",
+            "close": "0.599",
+            "shares_if_exact": null,
+            "residual_fen": 670
+          },
+          {
+            "code": "159221",
+            "close": "1.192",
+            "shares_if_exact": null,
+            "residual_fen": 5410
+          },
+          {
+            "code": "159222",
+            "close": "1.258",
+            "shares_if_exact": null,
+            "residual_fen": 5450
+          },
+          {
+            "code": "159229",
+            "close": "1.203",
+            "shares_if_exact": null,
+            "residual_fen": 2730
+          },
+          {
+            "code": "159233",
+            "close": "1.195",
+            "shares_if_exact": null,
+            "residual_fen": 2950
+          }
+        ]
+      },
+      {
+        "period": 227,
+        "date": "2025-12-19",
+        "url": "https://zhuanlan.zhihu.com/p/1985398607604630707",
+        "value_fen": 15368600,
+        "checks": [
+          {
+            "code": "159201",
+            "close": "1.196",
+            "shares_if_exact": 128500,
+            "residual_fen": 0
+          },
+          {
+            "code": "562080",
+            "close": "0.601",
+            "shares_if_exact": null,
+            "residual_fen": 1030
+          },
+          {
+            "code": "159221",
+            "close": "1.205",
+            "shares_if_exact": null,
+            "residual_fen": 4850
+          },
+          {
+            "code": "159222",
+            "close": "1.269",
+            "shares_if_exact": null,
+            "residual_fen": 1010
+          },
+          {
+            "code": "159229",
+            "close": "1.211",
+            "shares_if_exact": null,
+            "residual_fen": 1010
+          },
+          {
+            "code": "159233",
+            "close": "1.206",
+            "shares_if_exact": null,
+            "residual_fen": 4160
+          }
+        ]
+      },
+      {
+        "period": 230,
+        "date": "2025-12-22",
+        "url": "https://zhuanlan.zhihu.com/p/1986459274516402794",
+        "value_fen": 15394300,
+        "checks": [
+          {
+            "code": "159201",
+            "close": "1.198",
+            "shares_if_exact": 128500,
+            "residual_fen": 0
+          },
+          {
+            "code": "562080",
+            "close": "0.602",
+            "shares_if_exact": null,
+            "residual_fen": 1160
+          },
+          {
+            "code": "159221",
+            "close": "1.207",
+            "shares_if_exact": null,
+            "residual_fen": 5050
+          },
+          {
+            "code": "159222",
+            "close": "1.271",
+            "shares_if_exact": null,
+            "residual_fen": 2490
+          },
+          {
+            "code": "159229",
+            "close": "1.213",
+            "shares_if_exact": null,
+            "residual_fen": 1330
+          },
+          {
+            "code": "159233",
+            "close": "1.205",
+            "shares_if_exact": null,
+            "residual_fen": 5600
+          }
+        ]
+      }
+    ]
   }
 }
