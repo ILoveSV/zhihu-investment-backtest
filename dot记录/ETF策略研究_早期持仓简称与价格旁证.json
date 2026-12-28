@@ -6510,5 +6510,150 @@
     ],
     "source_294": "https://zhuanlan.zhihu.com/p/2009676616788365761",
     "source_295": "https://zhuanlan.zhihu.com/p/2010036752824424023"
+  },
+  "periods_296_297_2026_12_28": {
+    "source_296": "https://zhuanlan.zhihu.com/p/2010395294001563539",
+    "source_297": "https://zhuanlan.zhihu.com/p/2010743775769670358",
+    "bond_etf_identity": "https://www.sse.com.cn/disclosure/announcement/general/jjzssgg/c/c_20260123_10806490.shtml",
+    "period_296": [
+      {
+        "label": "中韩芯片",
+        "candidate_code": "513310",
+        "value_fen": 16851900,
+        "shown_price": 4.321,
+        "close": 4.321,
+        "implied_units": 39000,
+        "quote_source": "../baseline/quotes/sh513310.csv"
+      },
+      {
+        "label": "法国ETF",
+        "candidate_code": "513080",
+        "value_fen": 16156350,
+        "shown_price": 2.007,
+        "close": 2.007,
+        "implied_units": 80500,
+        "quote_source": "../baseline/quotes/sh513080.csv"
+      },
+      {
+        "label": "中证2000",
+        "candidate_code": "159531",
+        "value_fen": 15752760,
+        "shown_price": 1.569,
+        "close": 1.569,
+        "implied_units": 100400,
+        "quote_source": "../baseline/quotes/sz159531.csv"
+      },
+      {
+        "label": "科创债券",
+        "candidate_code": "551030",
+        "value_fen": 14042000,
+        "shown_price": 100.3,
+        "close": 100.3,
+        "implied_units": 1400,
+        "quote_source": "../baseline/quotes/sh551030.csv"
+      },
+      {
+        "label": "电网设备",
+        "candidate_code": "159326",
+        "value_fen": 22054700,
+        "shown_price": 1.978,
+        "close": 1.978,
+        "implied_units": 111500,
+        "quote_source": "../baseline/quotes/sz159326.csv"
+      },
+      {
+        "label": "红利央企",
+        "candidate_code": "513910",
+        "value_fen": 15221280,
+        "shown_price": 1.669,
+        "close": 1.669,
+        "implied_units": 91200,
+        "quote_source": "../baseline/quotes/sh513910.csv"
+      },
+      {
+        "label": "有色ETF",
+        "candidate_code": "512400",
+        "value_fen": 7056870,
+        "shown_price": 2.329,
+        "close": 2.329,
+        "implied_units": 30300,
+        "quote_source": "../baseline/quotes/sh512400.csv"
+      },
+      {
+        "label": "华宝油气",
+        "candidate_code": "162411",
+        "value_fen": 31074850,
+        "shown_price": null,
+        "close": 0.821,
+        "implied_units": 378500,
+        "quote_source": "../baseline/quotes/sz162411.csv"
+      }
+    ],
+    "period_297": [
+      {
+        "label": "中韩芯片",
+        "candidate_code": "513310",
+        "value_fen": 16598400,
+        "shown_price": 4.256,
+        "close": 4.256,
+        "implied_units": 39000,
+        "quote_source": "../baseline/quotes/sh513310.csv"
+      },
+      {
+        "label": "法国ETF",
+        "candidate_code": "513080",
+        "value_fen": 16413950,
+        "shown_price": 2.039,
+        "close": 2.039,
+        "implied_units": 80500,
+        "quote_source": "../baseline/quotes/sh513080.csv"
+      },
+      {
+        "label": "中证2000",
+        "candidate_code": "159531",
+        "value_fen": 15883280,
+        "shown_price": 1.582,
+        "close": 1.582,
+        "implied_units": 100400,
+        "quote_source": "../baseline/quotes/sz159531.csv"
+      },
+      {
+        "label": "科创债券",
+        "candidate_code": "551030",
+        "value_fen": 14044800,
+        "shown_price": 100.32,
+        "close": 100.32,
+        "implied_units": 1400,
+        "quote_source": "../baseline/quotes/sh551030.csv"
+      },
+      {
+        "label": "红利央企",
+        "candidate_code": "513910",
+        "value_fen": 15276000,
+        "shown_price": 1.675,
+        "close": 1.675,
+        "implied_units": 91200,
+        "quote_source": "../baseline/quotes/sh513910.csv"
+      },
+      {
+        "label": "有色ETF",
+        "candidate_code": "512400",
+        "value_fen": 14604600,
+        "shown_price": 2.41,
+        "close": 2.41,
+        "implied_units": 60600,
+        "quote_source": "../baseline/quotes/sh512400.csv"
+      },
+      {
+        "label": "华宝油气",
+        "candidate_code": "162411",
+        "value_fen": 30885600,
+        "shown_price": 0.816,
+        "close": 0.816,
+        "implied_units": 378500,
+        "quote_source": "../baseline/quotes/sz162411.csv"
+      }
+    ],
+    "scope": "name and unadjusted trading close imply units; not executions; shown_price null if obscured"
   }
 }
