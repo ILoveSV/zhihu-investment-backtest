@@ -1621,5 +1621,390 @@
       ]
     }
   ],
-  "additional_screen_scope": "在冻结ETF目标中出现过的56个代码及仓库内可读收盘价做整百份额、分级市值匹配。仅追加多张图、同名或同主题有交易所公告对证的四项。候选在此集合内唯一，不代表全市场唯一；未知产品仍保留为未知。"
+  "additional_screen_scope": "在冻结ETF目标中出现过的56个代码及仓库内可读收盘价做整百份额、分级市值匹配。仅追加多张图、同名或同主题有交易所公告对证的四项。候选在此集合内唯一，不代表全市场唯一；未知产品仍保留为未知。",
+  "equipment_dual_source_2026_12_28": {
+    "method": "Tencent raw day and Eastmoney fqt=0 agree for each of 21 days per symbol. Screenshot value in fen versus unadjusted close times integer 100-share lots; nearest lot absolute residual. Only the ten transcribed rows; not original ticker disclosure or trades.",
+    "source_urls": [
+      "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159638,day,2025-12-08,2026-01-07,40,",
+      "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516320,day,2025-12-08,2026-01-07,40,",
+      "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.159638&klt=101&fqt=0&beg=20251208&end=20260107&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
+      "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516320&klt=101&fqt=0&beg=20251208&end=20260107&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61"
+    ],
+    "historical_close": {
+      "159638": [
+        [
+          "2025-12-08",
+          "0.902"
+        ],
+        [
+          "2025-12-09",
+          "0.896"
+        ],
+        [
+          "2025-12-10",
+          "0.904"
+        ],
+        [
+          "2025-12-11",
+          "0.902"
+        ],
+        [
+          "2025-12-12",
+          "0.910"
+        ],
+        [
+          "2025-12-15",
+          "0.924"
+        ],
+        [
+          "2025-12-16",
+          "0.920"
+        ],
+        [
+          "2025-12-17",
+          "0.917"
+        ],
+        [
+          "2025-12-18",
+          "0.932"
+        ],
+        [
+          "2025-12-19",
+          "0.946"
+        ],
+        [
+          "2025-12-22",
+          "0.953"
+        ],
+        [
+          "2025-12-23",
+          "0.935"
+        ],
+        [
+          "2025-12-24",
+          "0.966"
+        ],
+        [
+          "2025-12-25",
+          "1.000"
+        ],
+        [
+          "2025-12-26",
+          "1.017"
+        ],
+        [
+          "2025-12-29",
+          "1.038"
+        ],
+        [
+          "2025-12-30",
+          "1.030"
+        ],
+        [
+          "2025-12-31",
+          "1.064"
+        ],
+        [
+          "2026-01-05",
+          "1.093"
+        ],
+        [
+          "2026-01-06",
+          "1.139"
+        ],
+        [
+          "2026-01-07",
+          "1.125"
+        ]
+      ],
+      "516320": [
+        [
+          "2025-12-08",
+          "0.986"
+        ],
+        [
+          "2025-12-09",
+          "0.982"
+        ],
+        [
+          "2025-12-10",
+          "0.983"
+        ],
+        [
+          "2025-12-11",
+          "0.976"
+        ],
+        [
+          "2025-12-12",
+          "0.987"
+        ],
+        [
+          "2025-12-15",
+          "0.980"
+        ],
+        [
+          "2025-12-16",
+          "0.959"
+        ],
+        [
+          "2025-12-17",
+          "0.972"
+        ],
+        [
+          "2025-12-18",
+          "0.961"
+        ],
+        [
+          "2025-12-19",
+          "0.968"
+        ],
+        [
+          "2025-12-22",
+          "0.976"
+        ],
+        [
+          "2025-12-23",
+          "0.982"
+        ],
+        [
+          "2025-12-24",
+          "0.989"
+        ],
+        [
+          "2025-12-25",
+          "1.002"
+        ],
+        [
+          "2025-12-26",
+          "1.014"
+        ],
+        [
+          "2025-12-29",
+          "1.007"
+        ],
+        [
+          "2025-12-30",
+          "1.011"
+        ],
+        [
+          "2025-12-31",
+          "1.007"
+        ],
+        [
+          "2026-01-05",
+          "1.028"
+        ],
+        [
+          "2026-01-06",
+          "1.043"
+        ],
+        [
+          "2026-01-07",
+          "1.048"
+        ]
+      ]
+    },
+    "screenshots": [
+      {
+        "period": 216,
+        "date": "2025-12-08",
+        "url": "https://zhuanlan.zhihu.com/p/1981388591960699056",
+        "value_fen": 15117520,
+        "checks": [
+          {
+            "code": "159638",
+            "close": "0.902",
+            "shares_if_exact": 167600,
+            "absolute_residual_fen": 0
+          },
+          {
+            "code": "516320",
+            "close": "0.986",
+            "shares_if_exact": null,
+            "absolute_residual_fen": 2140
+          }
+        ]
+      },
+      {
+        "period": 220,
+        "date": "2025-12-12",
+        "url": "https://zhuanlan.zhihu.com/p/1983665955096782330",
+        "value_fen": 14760200,
+        "checks": [
+          {
+            "code": "159638",
+            "close": "0.910",
+            "shares_if_exact": 162200,
+            "absolute_residual_fen": 0
+          },
+          {
+            "code": "516320",
+            "close": "0.987",
+            "shares_if_exact": null,
+            "absolute_residual_fen": 4550
+          }
+        ]
+      },
+      {
+        "period": 223,
+        "date": "2025-12-15",
+        "url": "https://zhuanlan.zhihu.com/p/1983925506643609574",
+        "value_fen": 14987280,
+        "checks": [
+          {
+            "code": "159638",
+            "close": "0.924",
+            "shares_if_exact": 162200,
+            "absolute_residual_fen": 0
+          },
+          {
+            "code": "516320",
+            "close": "0.980",
+            "shares_if_exact": null,
+            "absolute_residual_fen": 3080
+          }
+        ]
+      },
+      {
+        "period": 224,
+        "date": "2025-12-16",
+        "url": "https://zhuanlan.zhihu.com/p/1984290550627718246",
+        "value_fen": 14922400,
+        "checks": [
+          {
+            "code": "159638",
+            "close": "0.920",
+            "shares_if_exact": 162200,
+            "absolute_residual_fen": 0
+          },
+          {
+            "code": "516320",
+            "close": "0.959",
+            "shares_if_exact": null,
+            "absolute_residual_fen": 360
+          }
+        ]
+      },
+      {
+        "period": 233,
+        "date": "2025-12-25",
+        "url": "https://zhuanlan.zhihu.com/p/1987553907644309751",
+        "value_fen": 15680000,
+        "checks": [
+          {
+            "code": "159638",
+            "close": "1.000",
+            "shares_if_exact": 156800,
+            "absolute_residual_fen": 0
+          },
+          {
+            "code": "516320",
+            "close": "1.002",
+            "shares_if_exact": null,
+            "absolute_residual_fen": 1300
+          }
+        ]
+      },
+      {
+        "period": 234,
+        "date": "2025-12-26",
+        "url": "https://zhuanlan.zhihu.com/p/1987963279608399017",
+        "value_fen": 30123540,
+        "checks": [
+          {
+            "code": "159638",
+            "close": "1.017",
+            "shares_if_exact": 296200,
+            "absolute_residual_fen": 0
+          },
+          {
+            "code": "516320",
+            "close": "1.014",
+            "shares_if_exact": null,
+            "absolute_residual_fen": 2400
+          }
+        ]
+      },
+      {
+        "period": 237,
+        "date": "2025-12-29",
+        "url": "https://zhuanlan.zhihu.com/p/1988997680400200919",
+        "value_fen": 30745560,
+        "checks": [
+          {
+            "code": "159638",
+            "close": "1.038",
+            "shares_if_exact": 296200,
+            "absolute_residual_fen": 0
+          },
+          {
+            "code": "516320",
+            "close": "1.007",
+            "shares_if_exact": null,
+            "absolute_residual_fen": 1850
+          }
+        ]
+      },
+      {
+        "period": 238,
+        "date": "2025-12-30",
+        "url": "https://zhuanlan.zhihu.com/p/1989356923015944053",
+        "value_fen": 30508600,
+        "checks": [
+          {
+            "code": "159638",
+            "close": "1.030",
+            "shares_if_exact": 296200,
+            "absolute_residual_fen": 0
+          },
+          {
+            "code": "516320",
+            "close": "1.011",
+            "shares_if_exact": null,
+            "absolute_residual_fen": 3380
+          }
+        ]
+      },
+      {
+        "period": 244,
+        "date": "2026-01-05",
+        "url": "https://zhuanlan.zhihu.com/p/1991536904907298329",
+        "value_fen": 32374660,
+        "checks": [
+          {
+            "code": "159638",
+            "close": "1.093",
+            "shares_if_exact": 296200,
+            "absolute_residual_fen": 0
+          },
+          {
+            "code": "516320",
+            "close": "1.028",
+            "shares_if_exact": null,
+            "absolute_residual_fen": 2940
+          }
+        ]
+      },
+      {
+        "period": 246,
+        "date": "2026-01-07",
+        "url": "https://zhuanlan.zhihu.com/p/1992270513519732068",
+        "value_fen": 16661250,
+        "checks": [
+          {
+            "code": "159638",
+            "close": "1.125",
+            "shares_if_exact": 148100,
+            "absolute_residual_fen": 0
+          },
+          {
+            "code": "516320",
+            "close": "1.048",
+            "shares_if_exact": null,
+            "absolute_residual_fen": 1950
+          }
+        ]
+      }
+    ]
+  }
 }
