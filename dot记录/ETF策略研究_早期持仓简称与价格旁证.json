@@ -6655,5 +6655,137 @@
       }
     ],
     "scope": "name and unadjusted trading close imply units; not executions; shown_price null if obscured"
+  },
+  "period_300_2026_12_29": {
+    "date": "2026-03-02",
+    "published_local": "17:35",
+    "source_url": "https://zhuanlan.zhihu.com/p/2011841622149731629",
+    "scope": "原图未显示代码，未复权收盘价与整百份反推为持仓旁证，不是成交；不穷举同名。",
+    "rows": [
+      {
+        "label": "中韩芯片",
+        "candidate_code": "513310",
+        "shown_price": 4.103,
+        "close": 4.103,
+        "implied_units": 39000,
+        "residual_fen": 0,
+        "value_fen": 16001700,
+        "day_pnl_fen": -596700,
+        "quote_source": "../baseline/quotes/sh513310.csv",
+        "prior_comparison": {
+          "units_2026_02_27": 39000,
+          "asset_change_fen": -596700
+        }
+      },
+      {
+        "label": "红利央企",
+        "candidate_code": "513910",
+        "shown_price": 1.682,
+        "close": 1.682,
+        "implied_units": 91200,
+        "residual_fen": 0,
+        "value_fen": 15339840,
+        "day_pnl_fen": 63840,
+        "quote_source": "../baseline/quotes/sh513910.csv",
+        "prior_comparison": {
+          "units_2026_02_27": 91200,
+          "asset_change_fen": 63840
+        }
+      },
+      {
+        "label": "华宝油气",
+        "candidate_code": "162411",
+        "shown_price": 0.898,
+        "close": 0.898,
+        "implied_units": 378500,
+        "residual_fen": 0,
+        "value_fen": 33989300,
+        "day_pnl_fen": 3103700,
+        "quote_source": "../baseline/quotes/sz162411.csv",
+        "prior_comparison": {
+          "units_2026_02_27": 378500,
+          "asset_change_fen": 3103700
+        }
+      },
+      {
+        "label": "30年国债",
+        "candidate_code": "511090",
+        "shown_price": 115.511,
+        "close": 115.511,
+        "implied_units": 1200,
+        "residual_fen": 0,
+        "value_fen": 13861320,
+        "day_pnl_fen": 120,
+        "quote_source": "../baseline/quotes/sh511090.csv",
+        "prior_comparison": null
+      },
+      {
+        "label": "中证2000",
+        "candidate_code": "159531",
+        "shown_price": 1.553,
+        "close": 1.553,
+        "implied_units": 100400,
+        "residual_fen": 0,
+        "value_fen": 15592120,
+        "day_pnl_fen": -291160,
+        "quote_source": "../baseline/quotes/sz159531.csv",
+        "prior_comparison": {
+          "units_2026_02_27": 100400,
+          "asset_change_fen": -291160
+        }
+      },
+      {
+        "label": "电网设备",
+        "candidate_code": "159326",
+        "shown_price": 2.007,
+        "close": 2.007,
+        "implied_units": 78000,
+        "residual_fen": 0,
+        "value_fen": 15654600,
+        "day_pnl_fen": 0,
+        "quote_source": "../baseline/quotes/sz159326.csv",
+        "prior_comparison": null
+      },
+      {
+        "label": "有色ETF",
+        "candidate_code": "512400",
+        "shown_price": 2.498,
+        "close": 2.498,
+        "implied_units": 60600,
+        "residual_fen": 0,
+        "value_fen": 15137880,
+        "day_pnl_fen": 533280,
+        "quote_source": "../baseline/quotes/sh512400.csv",
+        "prior_comparison": {
+          "units_2026_02_27": 60600,
+          "asset_change_fen": 533280
+        }
+      },
+      {
+        "label": "黄金ETF",
+        "candidate_code": "518880",
+        "shown_price": 11.417,
+        "close": 11.417,
+        "implied_units": 13900,
+        "residual_fen": 0,
+        "value_fen": 15869630,
+        "day_pnl_fen": 15290,
+        "quote_source": "../baseline/quotes/sh518880.csv",
+        "prior_comparison": null
+      }
+    ],
+    "zero_value_rows": [
+      {
+        "label": "科创债券",
+        "value_fen": 0,
+        "day_pnl_fen": 980
+      },
+      {
+        "label": "法国ETF",
+        "value_fen": 0,
+        "day_pnl_fen": -724500,
+        "shown_price": null
+      }
+    ]
   }
 }
