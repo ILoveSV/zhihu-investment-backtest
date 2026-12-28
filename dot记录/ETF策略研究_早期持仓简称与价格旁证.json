@@ -5156,5 +5156,332 @@
         ]
       }
     ]
+  },
+  "periods_261_262_2026_12_28": {
+    "period_261": [
+      {
+        "label": "中韩芯片",
+        "code_candidate": "513310",
+        "reported_value_fen": 15863160,
+        "shown_price": 3.244,
+        "target_date": "2026-01-22",
+        "quote_date_used": "2026-01-22",
+        "comparison_price": 3.244,
+        "raw_day_quote": {
+          "open": 3.297,
+          "high": 3.345,
+          "low": 3.23,
+          "close": 3.244,
+          "volume": 1060736261
+        },
+        "inferred_units": 48900,
+        "price_kind": "unadjusted_close",
+        "quote_file": "../baseline/quotes/sh513310.csv"
+      },
+      {
+        "label": "中证2000",
+        "code_candidate": "159531",
+        "reported_value_fen": 15386020,
+        "shown_price": 1.534,
+        "target_date": "2026-01-22",
+        "quote_date_used": "2026-01-22",
+        "comparison_price": 1.534,
+        "raw_day_quote": {
+          "open": 1.517,
+          "high": 1.534,
+          "low": 1.516,
+          "close": 1.534,
+          "volume": 75572100
+        },
+        "inferred_units": 100300,
+        "price_kind": "unadjusted_close",
+        "quote_file": "../baseline/quotes/sz159531.csv"
+      },
+      {
+        "label": "转债ETF",
+        "code_candidate": "511380",
+        "reported_value_fen": 15225600,
+        "shown_price": 14.64,
+        "target_date": "2026-01-22",
+        "quote_date_used": "2026-01-22",
+        "comparison_price": 14.64,
+        "raw_day_quote": {
+          "open": 14.516,
+          "high": 14.652,
+          "low": 14.515,
+          "close": 14.64,
+          "volume": 762326838
+        },
+        "inferred_units": 10400,
+        "price_kind": "unadjusted_close",
+        "quote_file": "../baseline/quotes/sh511380.csv"
+      },
+      {
+        "label": "电网设备",
+        "code_candidate": "159326",
+        "reported_value_fen": 15250760,
+        "shown_price": 1.757,
+        "target_date": "2026-01-22",
+        "quote_date_used": "2026-01-22",
+        "comparison_price": 1.757,
+        "raw_day_quote": {
+          "open": 1.779,
+          "high": 1.81,
+          "low": 1.741,
+          "close": 1.757,
+          "volume": 1004288126
+        },
+        "inferred_units": 86800,
+        "price_kind": "unadjusted_close",
+        "quote_file": "../baseline/quotes/sz159326.csv"
+      },
+      {
+        "label": "白银基金",
+        "code_candidate": "161226",
+        "reported_value_fen": 15092000,
+        "shown_price": 3.92,
+        "target_date": "2026-01-22",
+        "quote_date_used": "2026-01-21",
+        "comparison_price": 3.92,
+        "raw_day_quote": null,
+        "inferred_units": 38500,
+        "price_kind": "previous_trade_close_valuation_only",
+        "quote_file": "../baseline/quotes/sz161226.csv"
+      },
+      {
+        "label": "华宝油气",
+        "code_candidate": "162411",
+        "reported_value_fen": 15208620,
+        "shown_price": 0.739,
+        "target_date": "2026-01-22",
+        "quote_date_used": "2026-01-22",
+        "comparison_price": 0.739,
+        "raw_day_quote": {
+          "open": 0.736,
+          "high": 0.741,
+          "low": 0.735,
+          "close": 0.739,
+          "volume": 154844326
+        },
+        "inferred_units": 205800,
+        "price_kind": "unadjusted_close",
+        "quote_file": "../baseline/quotes/sz162411.csv"
+      },
+      {
+        "label": "科创指基",
+        "code_candidate": "588030",
+        "reported_value_fen": 15122640,
+        "shown_price": 1.572,
+        "target_date": "2026-01-22",
+        "quote_date_used": "2026-01-22",
+        "comparison_price": 1.572,
+        "raw_day_quote": {
+          "open": 1.58,
+          "high": 1.591,
+          "low": 1.555,
+          "close": 1.572,
+          "volume": 234710368
+        },
+        "inferred_units": 96200,
+        "price_kind": "unadjusted_close",
+        "quote_file": "../baseline/quotes/sh588030.csv"
+      },
+      {
+        "label": "HK创新药",
+        "code_candidate": "513120",
+        "reported_value_fen": 15049650,
+        "shown_price": 1.303,
+        "target_date": "2026-01-22",
+        "quote_date_used": "2026-01-22",
+        "comparison_price": 1.303,
+        "raw_day_quote": {
+          "open": 1.322,
+          "high": 1.327,
+          "low": 1.3,
+          "close": 1.303,
+          "volume": 2046221668
+        },
+        "inferred_units": 115500,
+        "price_kind": "unadjusted_close",
+        "quote_file": "../baseline/quotes/sh513120.csv"
+      },
+      {
+        "label": "半导体",
+        "code_candidate": "512480",
+        "reported_value_fen": 15268000,
+        "shown_price": 1.735,
+        "target_date": "2026-01-22",
+        "quote_date_used": "2026-01-22",
+        "comparison_price": 1.735,
+        "raw_day_quote": {
+          "open": 1.781,
+          "high": 1.787,
+          "low": 1.72,
+          "close": 1.735,
+          "volume": 964667164
+        },
+        "inferred_units": 88000,
+        "price_kind": "unadjusted_close",
+        "quote_file": "../baseline/quotes/sh512480.csv"
+      }
+    ],
+    "period_262": [
+      {
+        "label": "科创指基",
+        "code_candidate": "588030",
+        "reported_value_fen": 23564240,
+        "shown_price": 1.624,
+        "target_date": "2026-01-23",
+        "quote_date_used": "2026-01-23",
+        "comparison_price": 1.624,
+        "raw_day_quote": {
+          "open": 1.572,
+          "high": 1.626,
+          "low": 1.572,
+          "close": 1.624,
+          "volume": 214186572
+        },
+        "inferred_units": 145100,
+        "price_kind": "unadjusted_close",
+        "quote_file": "../baseline/quotes/sh588030.csv"
+      },
+      {
+        "label": "白银基金",
+        "code_candidate": "161226",
+        "reported_value_fen": 7478750,
+        "shown_price": 3.875,
+        "target_date": "2026-01-23",
+        "quote_date_used": "2026-01-23",
+        "comparison_price": 3.875,
+        "raw_day_quote": {
+          "open": 3.92,
+          "high": 4.22,
+          "low": 3.57,
+          "close": 3.875,
+          "volume": 1096480686
+        },
+        "inferred_units": 19300,
+        "price_kind": "unadjusted_close",
+        "quote_file": "../baseline/quotes/sz161226.csv"
+      },
+      {
+        "label": "中证2000",
+        "code_candidate": "159531",
+        "reported_value_fen": 15646800,
+        "shown_price": 1.56,
+        "target_date": "2026-01-23",
+        "quote_date_used": "2026-01-23",
+        "comparison_price": 1.56,
+        "raw_day_quote": {
+          "open": 1.54,
+          "high": 1.566,
+          "low": 1.533,
+          "close": 1.56,
+          "volume": 81069700
+        },
+        "inferred_units": 100300,
+        "price_kind": "unadjusted_close",
+        "quote_file": "../baseline/quotes/sz159531.csv"
+      },
+      {
+        "label": "转债ETF",
+        "code_candidate": "511380",
+        "reported_value_fen": 15420080,
+        "shown_price": 14.827,
+        "target_date": "2026-01-23",
+        "quote_date_used": "2026-01-23",
+        "comparison_price": 14.827,
+        "raw_day_quote": {
+          "open": 14.65,
+          "high": 14.878,
+          "low": 14.65,
+          "close": 14.827,
+          "volume": 778428810
+        },
+        "inferred_units": 10400,
+        "price_kind": "unadjusted_close",
+        "quote_file": "../baseline/quotes/sh511380.csv"
+      },
+      {
+        "label": "半导体",
+        "code_candidate": "512480",
+        "reported_value_fen": 15294400,
+        "shown_price": 1.738,
+        "target_date": "2026-01-23",
+        "quote_date_used": "2026-01-23",
+        "comparison_price": 1.738,
+        "raw_day_quote": {
+          "open": 1.721,
+          "high": 1.74,
+          "low": 1.704,
+          "close": 1.738,
+          "volume": 871985460
+        },
+        "inferred_units": 88000,
+        "price_kind": "unadjusted_close",
+        "quote_file": "../baseline/quotes/sh512480.csv"
+      },
+      {
+        "label": "港科技30",
+        "code_candidate": "159636",
+        "reported_value_fen": 15291830,
+        "shown_price": 0.691,
+        "target_date": "2026-01-23",
+        "quote_date_used": "2026-01-23",
+        "comparison_price": 0.691,
+        "raw_day_quote": {
+          "open": 0.687,
+          "high": 0.692,
+          "low": 0.686,
+          "close": 0.691,
+          "volume": 776980500
+        },
+        "inferred_units": 221300,
+        "price_kind": "unadjusted_close",
+        "quote_file": "../baseline/quotes/sz159636.csv"
+      },
+      {
+        "label": "华宝油气",
+        "code_candidate": "162411",
+        "reported_value_fen": 15208620,
+        "shown_price": 0.739,
+        "target_date": "2026-01-23",
+        "quote_date_used": "2026-01-23",
+        "comparison_price": 0.739,
+        "raw_day_quote": {
+          "open": 0.739,
+          "high": 0.741,
+          "low": 0.736,
+          "close": 0.739,
+          "volume": 67440910
+        },
+        "inferred_units": 205800,
+        "price_kind": "unadjusted_close",
+        "quote_file": "../baseline/quotes/sz162411.csv"
+      },
+      {
+        "label": "中韩芯片",
+        "code_candidate": "513310",
+        "reported_value_fen": 15608880,
+        "shown_price": null,
+        "target_date": "2026-01-23",
+        "quote_date_used": "2026-01-23",
+        "comparison_price": 3.192,
+        "raw_day_quote": {
+          "open": 3.132,
+          "high": 3.239,
+          "low": 3.091,
+          "close": 3.192,
+          "volume": 844030970
+        },
+        "inferred_units": 48900,
+        "price_kind": "unadjusted_close",
+        "quote_file": "../baseline/quotes/sh513310.csv"
+      }
+    ],
+    "suspension_notice_jan22": "https://static.cninfo.com.cn/finalpage/2026-01-22/1224944095.PDF#page=1",
+    "reopening_notice_jan23": "https://static.cninfo.com.cn/finalpage/2026-01-23/1224945534.PDF#page=1",
+    "code_159636_identity": "https://www.szse.cn/disclosure/notice/t20240906_609265.html",
+    "code_162411_identity": "https://www.szse.cn/disclosure/notice/fund/t20110831_516201.html"
   }
 }
