@@ -1,0 +1,1475 @@
+{
+  "scope": "2025-12 至 2026-06 年初截图按简称匹配；不是交易、真实份额或回测输入。候选来自既有简称考证（中证2000采用另外验证的159531）；未全查其他同名产品。仅保留日线可核候选。整百隐含份额逐图计算；不对间隔日插值。",
+  "source_snapshot": "ETF策略研究_早期持仓核对.json",
+  "line_count": 149,
+  "snapshot_count": 26,
+  "section": [
+    {
+      "displayed_label": "中韩芯片",
+      "candidate_code": "513310",
+      "quote_source": "../baseline/quotes/sh513310.csv",
+      "items": [
+        {
+          "period": 217,
+          "session_date": "2025-12-09",
+          "source_url": "https://zhuanlan.zhihu.com/p/1981750293235512342",
+          "reported_value_fen": 14905800,
+          "candidate_close_yuan": 2.548,
+          "implied_lot_units": 58500,
+          "residual_fen": 0
+        },
+        {
+          "period": 218,
+          "session_date": "2025-12-10",
+          "source_url": "https://zhuanlan.zhihu.com/p/1982107249913657055",
+          "reported_value_fen": 14829750,
+          "candidate_close_yuan": 2.535,
+          "implied_lot_units": 58500,
+          "residual_fen": 0
+        },
+        {
+          "period": 220,
+          "session_date": "2025-12-12",
+          "source_url": "https://zhuanlan.zhihu.com/p/1983665955096782330",
+          "reported_value_fen": 14619150,
+          "candidate_close_yuan": 2.499,
+          "implied_lot_units": 58500,
+          "residual_fen": 0
+        },
+        {
+          "period": 231,
+          "session_date": "2025-12-23",
+          "source_url": "https://zhuanlan.zhihu.com/p/1986819529326740405",
+          "reported_value_fen": 29188320,
+          "candidate_close_yuan": 2.482,
+          "implied_lot_units": 117600,
+          "residual_fen": 0
+        },
+        {
+          "period": 232,
+          "session_date": "2025-12-24",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987275365694055088",
+          "reported_value_fen": 14729400,
+          "candidate_close_yuan": 2.505,
+          "implied_lot_units": 58800,
+          "residual_fen": 0
+        },
+        {
+          "period": 233,
+          "session_date": "2025-12-25",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987553907644309751",
+          "reported_value_fen": 14770560,
+          "candidate_close_yuan": 2.512,
+          "implied_lot_units": 58800,
+          "residual_fen": 0
+        },
+        {
+          "period": 234,
+          "session_date": "2025-12-26",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987963279608399017",
+          "reported_value_fen": 14888160,
+          "candidate_close_yuan": 2.532,
+          "implied_lot_units": 58800,
+          "residual_fen": 0
+        },
+        {
+          "period": 237,
+          "session_date": "2025-12-29",
+          "source_url": "https://zhuanlan.zhihu.com/p/1988997680400200919",
+          "reported_value_fen": 15235080,
+          "candidate_close_yuan": 2.591,
+          "implied_lot_units": 58800,
+          "residual_fen": 0
+        },
+        {
+          "period": 238,
+          "session_date": "2025-12-30",
+          "source_url": "https://zhuanlan.zhihu.com/p/1989356923015944053",
+          "reported_value_fen": 15364440,
+          "candidate_close_yuan": 2.613,
+          "implied_lot_units": 58800,
+          "residual_fen": 0
+        },
+        {
+          "period": 244,
+          "session_date": "2026-01-05",
+          "source_url": "https://zhuanlan.zhihu.com/p/1991536904907298329",
+          "reported_value_fen": 16434600,
+          "candidate_close_yuan": 2.795,
+          "implied_lot_units": 58800,
+          "residual_fen": 0
+        },
+        {
+          "period": 246,
+          "session_date": "2026-01-07",
+          "source_url": "https://zhuanlan.zhihu.com/p/1992270513519732068",
+          "reported_value_fen": 16567800,
+          "candidate_close_yuan": 3.126,
+          "implied_lot_units": 53000,
+          "residual_fen": 0
+        },
+        {
+          "period": 352,
+          "session_date": "2026-04-23",
+          "source_url": "https://zhuanlan.zhihu.com/p/2030670259993174384",
+          "reported_value_fen": 15542550,
+          "candidate_close_yuan": 3.915,
+          "implied_lot_units": 39700,
+          "residual_fen": 0
+        },
+        {
+          "period": 359,
+          "session_date": "2026-04-30",
+          "source_url": "https://zhuanlan.zhihu.com/p/2033205667067114918",
+          "reported_value_fen": 17035270,
+          "candidate_close_yuan": 4.291,
+          "implied_lot_units": 39700,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "科创指基",
+      "candidate_code": "588030",
+      "quote_source": "../baseline/quotes/sh588030.csv",
+      "items": [
+        {
+          "period": 232,
+          "session_date": "2025-12-24",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987275365694055088",
+          "reported_value_fen": 22611800,
+          "candidate_close_yuan": 1.354,
+          "implied_lot_units": 167000,
+          "residual_fen": 0
+        },
+        {
+          "period": 233,
+          "session_date": "2025-12-25",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987553907644309751",
+          "reported_value_fen": 22995900,
+          "candidate_close_yuan": 1.377,
+          "implied_lot_units": 167000,
+          "residual_fen": 0
+        },
+        {
+          "period": 234,
+          "session_date": "2025-12-26",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987963279608399017",
+          "reported_value_fen": 22979200,
+          "candidate_close_yuan": 1.376,
+          "implied_lot_units": 167000,
+          "residual_fen": 0
+        },
+        {
+          "period": 237,
+          "session_date": "2025-12-29",
+          "source_url": "https://zhuanlan.zhihu.com/p/1988997680400200919",
+          "reported_value_fen": 22995900,
+          "candidate_close_yuan": 1.377,
+          "implied_lot_units": 167000,
+          "residual_fen": 0
+        },
+        {
+          "period": 238,
+          "session_date": "2025-12-30",
+          "source_url": "https://zhuanlan.zhihu.com/p/1989356923015944053",
+          "reported_value_fen": 23062700,
+          "candidate_close_yuan": 1.381,
+          "implied_lot_units": 167000,
+          "residual_fen": 0
+        },
+        {
+          "period": 244,
+          "session_date": "2026-01-05",
+          "source_url": "https://zhuanlan.zhihu.com/p/1991536904907298329",
+          "reported_value_fen": 23881000,
+          "candidate_close_yuan": 1.43,
+          "implied_lot_units": 167000,
+          "residual_fen": 0
+        },
+        {
+          "period": 246,
+          "session_date": "2026-01-07",
+          "source_url": "https://zhuanlan.zhihu.com/p/1992270513519732068",
+          "reported_value_fen": 25412830,
+          "candidate_close_yuan": 1.487,
+          "implied_lot_units": 170900,
+          "residual_fen": 0
+        },
+        {
+          "period": 400,
+          "session_date": "2026-06-10",
+          "source_url": "https://zhuanlan.zhihu.com/p/2048064103386764639",
+          "reported_value_fen": 17693210,
+          "candidate_close_yuan": 1.789,
+          "implied_lot_units": 98900,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "转债ETF",
+      "candidate_code": "511380",
+      "quote_source": "../baseline/quotes/sh511380.csv",
+      "items": [
+        {
+          "period": 225,
+          "session_date": "2025-12-17",
+          "source_url": "https://zhuanlan.zhihu.com/p/1984644851896182180",
+          "reported_value_fen": 14378660,
+          "candidate_close_yuan": 13.438,
+          "implied_lot_units": 10700,
+          "residual_fen": 0
+        },
+        {
+          "period": 227,
+          "session_date": "2025-12-19",
+          "source_url": "https://zhuanlan.zhihu.com/p/1985398607604630707",
+          "reported_value_fen": 14439650,
+          "candidate_close_yuan": 13.495,
+          "implied_lot_units": 10700,
+          "residual_fen": 0
+        },
+        {
+          "period": 230,
+          "session_date": "2025-12-22",
+          "source_url": "https://zhuanlan.zhihu.com/p/1986459274516402794",
+          "reported_value_fen": 14512410,
+          "candidate_close_yuan": 13.563,
+          "implied_lot_units": 10700,
+          "residual_fen": 0
+        },
+        {
+          "period": 231,
+          "session_date": "2025-12-23",
+          "source_url": "https://zhuanlan.zhihu.com/p/1986819529326740405",
+          "reported_value_fen": 14472820,
+          "candidate_close_yuan": 13.526,
+          "implied_lot_units": 10700,
+          "residual_fen": 0
+        },
+        {
+          "period": 232,
+          "session_date": "2025-12-24",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987275365694055088",
+          "reported_value_fen": 14568050,
+          "candidate_close_yuan": 13.615,
+          "implied_lot_units": 10700,
+          "residual_fen": 0
+        },
+        {
+          "period": 233,
+          "session_date": "2025-12-25",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987553907644309751",
+          "reported_value_fen": 14646160,
+          "candidate_close_yuan": 13.688,
+          "implied_lot_units": 10700,
+          "residual_fen": 0
+        },
+        {
+          "period": 234,
+          "session_date": "2025-12-26",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987963279608399017",
+          "reported_value_fen": 14631180,
+          "candidate_close_yuan": 13.674,
+          "implied_lot_units": 10700,
+          "residual_fen": 0
+        },
+        {
+          "period": 237,
+          "session_date": "2025-12-29",
+          "source_url": "https://zhuanlan.zhihu.com/p/1988997680400200919",
+          "reported_value_fen": 14590520,
+          "candidate_close_yuan": 13.636,
+          "implied_lot_units": 10700,
+          "residual_fen": 0
+        },
+        {
+          "period": 238,
+          "session_date": "2025-12-30",
+          "source_url": "https://zhuanlan.zhihu.com/p/1989356923015944053",
+          "reported_value_fen": 14623690,
+          "candidate_close_yuan": 13.667,
+          "implied_lot_units": 10700,
+          "residual_fen": 0
+        },
+        {
+          "period": 244,
+          "session_date": "2026-01-05",
+          "source_url": "https://zhuanlan.zhihu.com/p/1991536904907298329",
+          "reported_value_fen": 14835550,
+          "candidate_close_yuan": 13.865,
+          "implied_lot_units": 10700,
+          "residual_fen": 0
+        },
+        {
+          "period": 246,
+          "session_date": "2026-01-07",
+          "source_url": "https://zhuanlan.zhihu.com/p/1992270513519732068",
+          "reported_value_fen": 15934130,
+          "candidate_close_yuan": 14.101,
+          "implied_lot_units": 11300,
+          "residual_fen": 0
+        },
+        {
+          "period": 352,
+          "session_date": "2026-04-23",
+          "source_url": "https://zhuanlan.zhihu.com/p/2030670259993174384",
+          "reported_value_fen": 10572380,
+          "candidate_close_yuan": 14.287,
+          "implied_lot_units": 7400,
+          "residual_fen": 0
+        },
+        {
+          "period": 359,
+          "session_date": "2026-04-30",
+          "source_url": "https://zhuanlan.zhihu.com/p/2033205667067114918",
+          "reported_value_fen": 10576820,
+          "candidate_close_yuan": 14.293,
+          "implied_lot_units": 7400,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "香港证券",
+      "candidate_code": "513090",
+      "quote_source": "../baseline/quotes/sh513090.csv",
+      "items": [
+        {
+          "period": 217,
+          "session_date": "2025-12-09",
+          "source_url": "https://zhuanlan.zhihu.com/p/1981750293235512342",
+          "reported_value_fen": 14596830,
+          "candidate_close_yuan": 2.053,
+          "implied_lot_units": 71100,
+          "residual_fen": 0
+        },
+        {
+          "period": 218,
+          "session_date": "2025-12-10",
+          "source_url": "https://zhuanlan.zhihu.com/p/1982107249913657055",
+          "reported_value_fen": 14511510,
+          "candidate_close_yuan": 2.041,
+          "implied_lot_units": 71100,
+          "residual_fen": 0
+        },
+        {
+          "period": 220,
+          "session_date": "2025-12-12",
+          "source_url": "https://zhuanlan.zhihu.com/p/1983665955096782330",
+          "reported_value_fen": 14894860,
+          "candidate_close_yuan": 2.063,
+          "implied_lot_units": 72200,
+          "residual_fen": 0
+        },
+        {
+          "period": 223,
+          "session_date": "2025-12-15",
+          "source_url": "https://zhuanlan.zhihu.com/p/1983925506643609574",
+          "reported_value_fen": 14930960,
+          "candidate_close_yuan": 2.068,
+          "implied_lot_units": 72200,
+          "residual_fen": 0
+        },
+        {
+          "period": 224,
+          "session_date": "2025-12-16",
+          "source_url": "https://zhuanlan.zhihu.com/p/1984290550627718246",
+          "reported_value_fen": 14714360,
+          "candidate_close_yuan": 2.038,
+          "implied_lot_units": 72200,
+          "residual_fen": 0
+        },
+        {
+          "period": 225,
+          "session_date": "2025-12-17",
+          "source_url": "https://zhuanlan.zhihu.com/p/1984644851896182180",
+          "reported_value_fen": 14995940,
+          "candidate_close_yuan": 2.077,
+          "implied_lot_units": 72200,
+          "residual_fen": 0
+        },
+        {
+          "period": 227,
+          "session_date": "2025-12-19",
+          "source_url": "https://zhuanlan.zhihu.com/p/1985398607604630707",
+          "reported_value_fen": 15060920,
+          "candidate_close_yuan": 2.086,
+          "implied_lot_units": 72200,
+          "residual_fen": 0
+        },
+        {
+          "period": 230,
+          "session_date": "2025-12-22",
+          "source_url": "https://zhuanlan.zhihu.com/p/1986459274516402794",
+          "reported_value_fen": 15046480,
+          "candidate_close_yuan": 2.084,
+          "implied_lot_units": 72200,
+          "residual_fen": 0
+        },
+        {
+          "period": 231,
+          "session_date": "2025-12-23",
+          "source_url": "https://zhuanlan.zhihu.com/p/1986819529326740405",
+          "reported_value_fen": 15060920,
+          "candidate_close_yuan": 2.086,
+          "implied_lot_units": 72200,
+          "residual_fen": 0
+        },
+        {
+          "period": 232,
+          "session_date": "2025-12-24",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987275365694055088",
+          "reported_value_fen": 15024820,
+          "candidate_close_yuan": 2.081,
+          "implied_lot_units": 72200,
+          "residual_fen": 0
+        },
+        {
+          "period": 233,
+          "session_date": "2025-12-25",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987553907644309751",
+          "reported_value_fen": 15068140,
+          "candidate_close_yuan": 2.087,
+          "implied_lot_units": 72200,
+          "residual_fen": 0
+        },
+        {
+          "period": 234,
+          "session_date": "2025-12-26",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987963279608399017",
+          "reported_value_fen": 15125900,
+          "candidate_close_yuan": 2.095,
+          "implied_lot_units": 72200,
+          "residual_fen": 0
+        },
+        {
+          "period": 244,
+          "session_date": "2026-01-05",
+          "source_url": "https://zhuanlan.zhihu.com/p/1991536904907298329",
+          "reported_value_fen": 15086120,
+          "candidate_close_yuan": 2.107,
+          "implied_lot_units": 71600,
+          "residual_fen": 0
+        },
+        {
+          "period": 246,
+          "session_date": "2026-01-07",
+          "source_url": "https://zhuanlan.zhihu.com/p/1992270513519732068",
+          "reported_value_fen": 15816440,
+          "candidate_close_yuan": 2.209,
+          "implied_lot_units": 71600,
+          "residual_fen": 0
+        },
+        {
+          "period": 352,
+          "session_date": "2026-04-23",
+          "source_url": "https://zhuanlan.zhihu.com/p/2030670259993174384",
+          "reported_value_fen": 14577130,
+          "candidate_close_yuan": 1.829,
+          "implied_lot_units": 79700,
+          "residual_fen": 0
+        },
+        {
+          "period": 359,
+          "session_date": "2026-04-30",
+          "source_url": "https://zhuanlan.zhihu.com/p/2033205667067114918",
+          "reported_value_fen": 14720590,
+          "candidate_close_yuan": 1.847,
+          "implied_lot_units": 79700,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "标普生科",
+      "candidate_code": "159502",
+      "quote_source": "../baseline/quotes/sz159502.csv",
+      "items": [
+        {
+          "period": 244,
+          "session_date": "2026-01-05",
+          "source_url": "https://zhuanlan.zhihu.com/p/1991536904907298329",
+          "reported_value_fen": 7501200,
+          "candidate_close_yuan": 1.33,
+          "implied_lot_units": 56400,
+          "residual_fen": 0
+        },
+        {
+          "period": 246,
+          "session_date": "2026-01-07",
+          "source_url": "https://zhuanlan.zhihu.com/p/1992270513519732068",
+          "reported_value_fen": 7727940,
+          "candidate_close_yuan": 1.301,
+          "implied_lot_units": 59400,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "纳指科技",
+      "candidate_code": "159509",
+      "quote_source": "../baseline/quotes/sz159509.csv",
+      "items": [
+        {
+          "period": 210,
+          "session_date": "2025-12-02",
+          "source_url": "https://zhuanlan.zhihu.com/p/1979232028500202390",
+          "reported_value_fen": 14793880,
+          "candidate_close_yuan": 2.269,
+          "implied_lot_units": 65200,
+          "residual_fen": 0
+        },
+        {
+          "period": 212,
+          "session_date": "2025-12-04",
+          "source_url": "https://zhuanlan.zhihu.com/p/1979934931422564805",
+          "reported_value_fen": 15178560,
+          "candidate_close_yuan": 2.328,
+          "implied_lot_units": 65200,
+          "residual_fen": 0
+        },
+        {
+          "period": 216,
+          "session_date": "2025-12-08",
+          "source_url": "https://zhuanlan.zhihu.com/p/1981388591960699056",
+          "reported_value_fen": 15308960,
+          "candidate_close_yuan": 2.348,
+          "implied_lot_units": 65200,
+          "residual_fen": 0
+        },
+        {
+          "period": 217,
+          "session_date": "2025-12-09",
+          "source_url": "https://zhuanlan.zhihu.com/p/1981750293235512342",
+          "reported_value_fen": 15282880,
+          "candidate_close_yuan": 2.344,
+          "implied_lot_units": 65200,
+          "residual_fen": 0
+        },
+        {
+          "period": 218,
+          "session_date": "2025-12-10",
+          "source_url": "https://zhuanlan.zhihu.com/p/1982107249913657055",
+          "reported_value_fen": 30632050,
+          "candidate_close_yuan": 2.395,
+          "implied_lot_units": 127900,
+          "residual_fen": 0
+        },
+        {
+          "period": 220,
+          "session_date": "2025-12-12",
+          "source_url": "https://zhuanlan.zhihu.com/p/1983665955096782330",
+          "reported_value_fen": 30005340,
+          "candidate_close_yuan": 2.346,
+          "implied_lot_units": 127900,
+          "residual_fen": 0
+        },
+        {
+          "period": 223,
+          "session_date": "2025-12-15",
+          "source_url": "https://zhuanlan.zhihu.com/p/1983925506643609574",
+          "reported_value_fen": 29480950,
+          "candidate_close_yuan": 2.305,
+          "implied_lot_units": 127900,
+          "residual_fen": 0
+        },
+        {
+          "period": 224,
+          "session_date": "2025-12-16",
+          "source_url": "https://zhuanlan.zhihu.com/p/1984290550627718246",
+          "reported_value_fen": 28956560,
+          "candidate_close_yuan": 2.264,
+          "implied_lot_units": 127900,
+          "residual_fen": 0
+        },
+        {
+          "period": 225,
+          "session_date": "2025-12-17",
+          "source_url": "https://zhuanlan.zhihu.com/p/1984644851896182180",
+          "reported_value_fen": 29583270,
+          "candidate_close_yuan": 2.313,
+          "implied_lot_units": 127900,
+          "residual_fen": 0
+        },
+        {
+          "period": 227,
+          "session_date": "2025-12-19",
+          "source_url": "https://zhuanlan.zhihu.com/p/1985398607604630707",
+          "reported_value_fen": 7318400,
+          "candidate_close_yuan": 2.287,
+          "implied_lot_units": 32000,
+          "residual_fen": 0
+        },
+        {
+          "period": 230,
+          "session_date": "2025-12-22",
+          "source_url": "https://zhuanlan.zhihu.com/p/1986459274516402794",
+          "reported_value_fen": 14988800,
+          "candidate_close_yuan": 2.342,
+          "implied_lot_units": 64000,
+          "residual_fen": 0
+        },
+        {
+          "period": 231,
+          "session_date": "2025-12-23",
+          "source_url": "https://zhuanlan.zhihu.com/p/1986819529326740405",
+          "reported_value_fen": 14937600,
+          "candidate_close_yuan": 2.334,
+          "implied_lot_units": 64000,
+          "residual_fen": 0
+        },
+        {
+          "period": 232,
+          "session_date": "2025-12-24",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987275365694055088",
+          "reported_value_fen": 7459200,
+          "candidate_close_yuan": 2.331,
+          "implied_lot_units": 32000,
+          "residual_fen": 0
+        },
+        {
+          "period": 233,
+          "session_date": "2025-12-25",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987553907644309751",
+          "reported_value_fen": 7427200,
+          "candidate_close_yuan": 2.321,
+          "implied_lot_units": 32000,
+          "residual_fen": 0
+        },
+        {
+          "period": 234,
+          "session_date": "2025-12-26",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987963279608399017",
+          "reported_value_fen": 7388800,
+          "candidate_close_yuan": 2.309,
+          "implied_lot_units": 32000,
+          "residual_fen": 0
+        },
+        {
+          "period": 237,
+          "session_date": "2025-12-29",
+          "source_url": "https://zhuanlan.zhihu.com/p/1988997680400200919",
+          "reported_value_fen": 7331200,
+          "candidate_close_yuan": 2.291,
+          "implied_lot_units": 32000,
+          "residual_fen": 0
+        },
+        {
+          "period": 238,
+          "session_date": "2025-12-30",
+          "source_url": "https://zhuanlan.zhihu.com/p/1989356923015944053",
+          "reported_value_fen": 7392000,
+          "candidate_close_yuan": 2.31,
+          "implied_lot_units": 32000,
+          "residual_fen": 0
+        },
+        {
+          "period": 325,
+          "session_date": "2026-03-27",
+          "source_url": "https://zhuanlan.zhihu.com/p/2020893413365560761",
+          "reported_value_fen": 15323220,
+          "candidate_close_yuan": 1.962,
+          "implied_lot_units": 78100,
+          "residual_fen": 0
+        },
+        {
+          "period": 352,
+          "session_date": "2026-04-23",
+          "source_url": "https://zhuanlan.zhihu.com/p/2030670259993174384",
+          "reported_value_fen": 33192000,
+          "candidate_close_yuan": 2.305,
+          "implied_lot_units": 144000,
+          "residual_fen": 0
+        },
+        {
+          "period": 359,
+          "session_date": "2026-04-30",
+          "source_url": "https://zhuanlan.zhihu.com/p/2033205667067114918",
+          "reported_value_fen": 34502400,
+          "candidate_close_yuan": 2.396,
+          "implied_lot_units": 144000,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "银华日利",
+      "candidate_code": "511880",
+      "quote_source": "../baseline/quotes/sh511880.csv",
+      "items": [
+        {
+          "period": 210,
+          "session_date": "2025-12-02",
+          "source_url": "https://zhuanlan.zhihu.com/p/1979232028500202390",
+          "reported_value_fen": 15170250,
+          "candidate_close_yuan": 101.135,
+          "implied_lot_units": 1500,
+          "residual_fen": 0
+        },
+        {
+          "period": 212,
+          "session_date": "2025-12-04",
+          "source_url": "https://zhuanlan.zhihu.com/p/1979934931422564805",
+          "reported_value_fen": 15169800,
+          "candidate_close_yuan": 101.132,
+          "implied_lot_units": 1500,
+          "residual_fen": 0
+        },
+        {
+          "period": 216,
+          "session_date": "2025-12-08",
+          "source_url": "https://zhuanlan.zhihu.com/p/1981388591960699056",
+          "reported_value_fen": 15169950,
+          "candidate_close_yuan": 101.133,
+          "implied_lot_units": 1500,
+          "residual_fen": 0
+        },
+        {
+          "period": 217,
+          "session_date": "2025-12-09",
+          "source_url": "https://zhuanlan.zhihu.com/p/1981750293235512342",
+          "reported_value_fen": 15170550,
+          "candidate_close_yuan": 101.137,
+          "implied_lot_units": 1500,
+          "residual_fen": 0
+        },
+        {
+          "period": 218,
+          "session_date": "2025-12-10",
+          "source_url": "https://zhuanlan.zhihu.com/p/1982107249913657055",
+          "reported_value_fen": 15171300,
+          "candidate_close_yuan": 101.142,
+          "implied_lot_units": 1500,
+          "residual_fen": 0
+        },
+        {
+          "period": 220,
+          "session_date": "2025-12-12",
+          "source_url": "https://zhuanlan.zhihu.com/p/1983665955096782330",
+          "reported_value_fen": 15171900,
+          "candidate_close_yuan": 101.146,
+          "implied_lot_units": 1500,
+          "residual_fen": 0
+        },
+        {
+          "period": 223,
+          "session_date": "2025-12-15",
+          "source_url": "https://zhuanlan.zhihu.com/p/1983925506643609574",
+          "reported_value_fen": 15172650,
+          "candidate_close_yuan": 101.151,
+          "implied_lot_units": 1500,
+          "residual_fen": 0
+        },
+        {
+          "period": 224,
+          "session_date": "2025-12-16",
+          "source_url": "https://zhuanlan.zhihu.com/p/1984290550627718246",
+          "reported_value_fen": 15174600,
+          "candidate_close_yuan": 101.164,
+          "implied_lot_units": 1500,
+          "residual_fen": 0
+        },
+        {
+          "period": 225,
+          "session_date": "2025-12-17",
+          "source_url": "https://zhuanlan.zhihu.com/p/1984644851896182180",
+          "reported_value_fen": 15173550,
+          "candidate_close_yuan": 101.157,
+          "implied_lot_units": 1500,
+          "residual_fen": 0
+        },
+        {
+          "period": 232,
+          "session_date": "2025-12-24",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987275365694055088",
+          "reported_value_fen": 14164780,
+          "candidate_close_yuan": 101.177,
+          "implied_lot_units": 1400,
+          "residual_fen": 0
+        },
+        {
+          "period": 233,
+          "session_date": "2025-12-25",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987553907644309751",
+          "reported_value_fen": 14164920,
+          "candidate_close_yuan": 101.178,
+          "implied_lot_units": 1400,
+          "residual_fen": 0
+        },
+        {
+          "period": 272,
+          "session_date": "2026-02-02",
+          "source_url": "https://zhuanlan.zhihu.com/p/2001713251017332407",
+          "reported_value_fen": 23036340,
+          "candidate_close_yuan": 100.158,
+          "implied_lot_units": 2300,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "通信ETF",
+      "candidate_code": "515880",
+      "quote_source": "../baseline/quotes/sh515880.csv",
+      "items": [
+        {
+          "period": 210,
+          "session_date": "2025-12-02",
+          "source_url": "https://zhuanlan.zhihu.com/p/1979232028500202390",
+          "reported_value_fen": 15439580,
+          "candidate_close_yuan": 2.762,
+          "implied_lot_units": 55900,
+          "residual_fen": 0
+        },
+        {
+          "period": 212,
+          "session_date": "2025-12-04",
+          "source_url": "https://zhuanlan.zhihu.com/p/1979934931422564805",
+          "reported_value_fen": 15422810,
+          "candidate_close_yuan": 2.759,
+          "implied_lot_units": 55900,
+          "residual_fen": 0
+        },
+        {
+          "period": 217,
+          "session_date": "2025-12-09",
+          "source_url": "https://zhuanlan.zhihu.com/p/1981750293235512342",
+          "reported_value_fen": 15402560,
+          "candidate_close_yuan": 3.032,
+          "implied_lot_units": 50800,
+          "residual_fen": 0
+        },
+        {
+          "period": 218,
+          "session_date": "2025-12-10",
+          "source_url": "https://zhuanlan.zhihu.com/p/1982107249913657055",
+          "reported_value_fen": 15539720,
+          "candidate_close_yuan": 3.059,
+          "implied_lot_units": 50800,
+          "residual_fen": 0
+        },
+        {
+          "period": 225,
+          "session_date": "2025-12-17",
+          "source_url": "https://zhuanlan.zhihu.com/p/1984644851896182180",
+          "reported_value_fen": 14467550,
+          "candidate_close_yuan": 2.983,
+          "implied_lot_units": 48500,
+          "residual_fen": 0
+        },
+        {
+          "period": 227,
+          "session_date": "2025-12-19",
+          "source_url": "https://zhuanlan.zhihu.com/p/1985398607604630707",
+          "reported_value_fen": 14273550,
+          "candidate_close_yuan": 2.943,
+          "implied_lot_units": 48500,
+          "residual_fen": 0
+        },
+        {
+          "period": 230,
+          "session_date": "2025-12-22",
+          "source_url": "https://zhuanlan.zhihu.com/p/1986459274516402794",
+          "reported_value_fen": 29648840,
+          "candidate_close_yuan": 3.082,
+          "implied_lot_units": 96200,
+          "residual_fen": 0
+        },
+        {
+          "period": 232,
+          "session_date": "2025-12-24",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987275365694055088",
+          "reported_value_fen": 15675000,
+          "candidate_close_yuan": 3.135,
+          "implied_lot_units": 50000,
+          "residual_fen": 0
+        },
+        {
+          "period": 400,
+          "session_date": "2026-06-10",
+          "source_url": "https://zhuanlan.zhihu.com/p/2048064103386764639",
+          "reported_value_fen": 17049800,
+          "candidate_close_yuan": 1.63,
+          "implied_lot_units": 104600,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "H股金融",
+      "candidate_code": "513190",
+      "quote_source": "../baseline/quotes/sh513190.csv",
+      "items": [
+        {
+          "period": 216,
+          "session_date": "2025-12-08",
+          "source_url": "https://zhuanlan.zhihu.com/p/1981388591960699056",
+          "reported_value_fen": 14889160,
+          "candidate_close_yuan": 1.781,
+          "implied_lot_units": 83600,
+          "residual_fen": 0
+        },
+        {
+          "period": 237,
+          "session_date": "2025-12-29",
+          "source_url": "https://zhuanlan.zhihu.com/p/1988997680400200919",
+          "reported_value_fen": 14910930,
+          "candidate_close_yuan": 1.773,
+          "implied_lot_units": 84100,
+          "residual_fen": 0
+        },
+        {
+          "period": 238,
+          "session_date": "2025-12-30",
+          "source_url": "https://zhuanlan.zhihu.com/p/1989356923015944053",
+          "reported_value_fen": 14986620,
+          "candidate_close_yuan": 1.782,
+          "implied_lot_units": 84100,
+          "residual_fen": 0
+        },
+        {
+          "period": 272,
+          "session_date": "2026-02-02",
+          "source_url": "https://zhuanlan.zhihu.com/p/2001713251017332407",
+          "reported_value_fen": 14630880,
+          "candidate_close_yuan": 1.793,
+          "implied_lot_units": 81600,
+          "residual_fen": 0
+        },
+        {
+          "period": 280,
+          "session_date": "2026-02-10",
+          "source_url": "https://zhuanlan.zhihu.com/p/2004649133038916359",
+          "reported_value_fen": 14749880,
+          "candidate_close_yuan": 1.853,
+          "implied_lot_units": 79600,
+          "residual_fen": 0
+        },
+        {
+          "period": 400,
+          "session_date": "2026-06-10",
+          "source_url": "https://zhuanlan.zhihu.com/p/2048064103386764639",
+          "reported_value_fen": 16923210,
+          "candidate_close_yuan": 1.761,
+          "implied_lot_units": 96100,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "红利央企",
+      "candidate_code": "513910",
+      "quote_source": "../baseline/quotes/sh513910.csv",
+      "items": [
+        {
+          "period": 210,
+          "session_date": "2025-12-02",
+          "source_url": "https://zhuanlan.zhihu.com/p/1979232028500202390",
+          "reported_value_fen": 14911920,
+          "candidate_close_yuan": 1.668,
+          "implied_lot_units": 89400,
+          "residual_fen": 0
+        },
+        {
+          "period": 212,
+          "session_date": "2025-12-04",
+          "source_url": "https://zhuanlan.zhihu.com/p/1979934931422564805",
+          "reported_value_fen": 14840400,
+          "candidate_close_yuan": 1.66,
+          "implied_lot_units": 89400,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "科创债券",
+      "candidate_code": "551030",
+      "quote_source": "../baseline/quotes/sh551030.csv",
+      "items": [
+        {
+          "period": 210,
+          "session_date": "2025-12-02",
+          "source_url": "https://zhuanlan.zhihu.com/p/1979232028500202390",
+          "reported_value_fen": 14973150,
+          "candidate_close_yuan": 99.821,
+          "implied_lot_units": 1500,
+          "residual_fen": 0
+        },
+        {
+          "period": 212,
+          "session_date": "2025-12-04",
+          "source_url": "https://zhuanlan.zhihu.com/p/1979934931422564805",
+          "reported_value_fen": 14946000,
+          "candidate_close_yuan": 99.64,
+          "implied_lot_units": 1500,
+          "residual_fen": 0
+        },
+        {
+          "period": 216,
+          "session_date": "2025-12-08",
+          "source_url": "https://zhuanlan.zhihu.com/p/1981388591960699056",
+          "reported_value_fen": 14940000,
+          "candidate_close_yuan": 99.6,
+          "implied_lot_units": 1500,
+          "residual_fen": 0
+        },
+        {
+          "period": 223,
+          "session_date": "2025-12-15",
+          "source_url": "https://zhuanlan.zhihu.com/p/1983925506643609574",
+          "reported_value_fen": 13951700,
+          "candidate_close_yuan": 99.655,
+          "implied_lot_units": 1400,
+          "residual_fen": 0
+        },
+        {
+          "period": 224,
+          "session_date": "2025-12-16",
+          "source_url": "https://zhuanlan.zhihu.com/p/1984290550627718246",
+          "reported_value_fen": 13944280,
+          "candidate_close_yuan": 99.602,
+          "implied_lot_units": 1400,
+          "residual_fen": 0
+        },
+        {
+          "period": 400,
+          "session_date": "2026-06-10",
+          "source_url": "https://zhuanlan.zhihu.com/p/2048064103386764639",
+          "reported_value_fen": 9131130,
+          "candidate_close_yuan": 101.457,
+          "implied_lot_units": 900,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "红利50",
+      "candidate_code": "515450",
+      "quote_source": "../baseline/quotes/sh515450.csv",
+      "items": [
+        {
+          "period": 325,
+          "session_date": "2026-03-27",
+          "source_url": "https://zhuanlan.zhihu.com/p/2020893413365560761",
+          "reported_value_fen": 15153600,
+          "candidate_close_yuan": 1.435,
+          "implied_lot_units": 105600,
+          "residual_fen": 0
+        },
+        {
+          "period": 329,
+          "session_date": "2026-03-31",
+          "source_url": "https://zhuanlan.zhihu.com/p/2022336989148587214",
+          "reported_value_fen": 15174720,
+          "candidate_close_yuan": 1.437,
+          "implied_lot_units": 105600,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "创业板50",
+      "candidate_code": "159949",
+      "quote_source": "../baseline/quotes/sz159949.csv",
+      "items": [
+        {
+          "period": 212,
+          "session_date": "2025-12-04",
+          "source_url": "https://zhuanlan.zhihu.com/p/1979934931422564805",
+          "reported_value_fen": 14639220,
+          "candidate_close_yuan": 1.461,
+          "implied_lot_units": 100200,
+          "residual_fen": 0
+        },
+        {
+          "period": 216,
+          "session_date": "2025-12-08",
+          "source_url": "https://zhuanlan.zhihu.com/p/1981388591960699056",
+          "reported_value_fen": 15330600,
+          "candidate_close_yuan": 1.53,
+          "implied_lot_units": 100200,
+          "residual_fen": 0
+        },
+        {
+          "period": 217,
+          "session_date": "2025-12-09",
+          "source_url": "https://zhuanlan.zhihu.com/p/1981750293235512342",
+          "reported_value_fen": 15380700,
+          "candidate_close_yuan": 1.535,
+          "implied_lot_units": 100200,
+          "residual_fen": 0
+        },
+        {
+          "period": 218,
+          "session_date": "2025-12-10",
+          "source_url": "https://zhuanlan.zhihu.com/p/1982107249913657055",
+          "reported_value_fen": 15350640,
+          "candidate_close_yuan": 1.532,
+          "implied_lot_units": 100200,
+          "residual_fen": 0
+        },
+        {
+          "period": 220,
+          "session_date": "2025-12-12",
+          "source_url": "https://zhuanlan.zhihu.com/p/1983665955096782330",
+          "reported_value_fen": 15300540,
+          "candidate_close_yuan": 1.527,
+          "implied_lot_units": 100200,
+          "residual_fen": 0
+        },
+        {
+          "period": 223,
+          "session_date": "2025-12-15",
+          "source_url": "https://zhuanlan.zhihu.com/p/1983925506643609574",
+          "reported_value_fen": 14979900,
+          "candidate_close_yuan": 1.495,
+          "implied_lot_units": 100200,
+          "residual_fen": 0
+        },
+        {
+          "period": 224,
+          "session_date": "2025-12-16",
+          "source_url": "https://zhuanlan.zhihu.com/p/1984290550627718246",
+          "reported_value_fen": 14659260,
+          "candidate_close_yuan": 1.463,
+          "implied_lot_units": 100200,
+          "residual_fen": 0
+        },
+        {
+          "period": 225,
+          "session_date": "2025-12-17",
+          "source_url": "https://zhuanlan.zhihu.com/p/1984644851896182180",
+          "reported_value_fen": 15200340,
+          "candidate_close_yuan": 1.517,
+          "implied_lot_units": 100200,
+          "residual_fen": 0
+        },
+        {
+          "period": 230,
+          "session_date": "2025-12-22",
+          "source_url": "https://zhuanlan.zhihu.com/p/1986459274516402794",
+          "reported_value_fen": 5323500,
+          "candidate_close_yuan": 1.521,
+          "implied_lot_units": 35000,
+          "residual_fen": 0
+        },
+        {
+          "period": 231,
+          "session_date": "2025-12-23",
+          "source_url": "https://zhuanlan.zhihu.com/p/1986819529326740405",
+          "reported_value_fen": 30003300,
+          "candidate_close_yuan": 1.53,
+          "implied_lot_units": 196100,
+          "residual_fen": 0
+        },
+        {
+          "period": 272,
+          "session_date": "2026-02-02",
+          "source_url": "https://zhuanlan.zhihu.com/p/2001713251017332407",
+          "reported_value_fen": 14635890,
+          "candidate_close_yuan": 1.539,
+          "implied_lot_units": 95100,
+          "residual_fen": 0
+        },
+        {
+          "period": 325,
+          "session_date": "2026-03-27",
+          "source_url": "https://zhuanlan.zhihu.com/p/2020893413365560761",
+          "reported_value_fen": 15565550,
+          "candidate_close_yuan": 1.555,
+          "implied_lot_units": 100100,
+          "residual_fen": 0
+        },
+        {
+          "period": 329,
+          "session_date": "2026-03-31",
+          "source_url": "https://zhuanlan.zhihu.com/p/2022336989148587214",
+          "reported_value_fen": 15045030,
+          "candidate_close_yuan": 1.503,
+          "implied_lot_units": 100100,
+          "residual_fen": 0
+        },
+        {
+          "period": 352,
+          "session_date": "2026-04-23",
+          "source_url": "https://zhuanlan.zhihu.com/p/2030670259993174384",
+          "reported_value_fen": 16217760,
+          "candidate_close_yuan": 1.794,
+          "implied_lot_units": 90400,
+          "residual_fen": 0
+        },
+        {
+          "period": 359,
+          "session_date": "2026-04-30",
+          "source_url": "https://zhuanlan.zhihu.com/p/2033205667067114918",
+          "reported_value_fen": 15813410,
+          "candidate_close_yuan": 1.759,
+          "implied_lot_units": 89900,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "华宝油气",
+      "candidate_code": "162411",
+      "quote_source": "../baseline/quotes/sz162411.csv",
+      "items": [
+        {
+          "period": 280,
+          "session_date": "2026-02-10",
+          "source_url": "https://zhuanlan.zhihu.com/p/2004649133038916359",
+          "reported_value_fen": 33429750,
+          "candidate_close_yuan": 0.795,
+          "implied_lot_units": 420500,
+          "residual_fen": 0
+        },
+        {
+          "period": 325,
+          "session_date": "2026-03-27",
+          "source_url": "https://zhuanlan.zhihu.com/p/2020893413365560761",
+          "reported_value_fen": 16960920,
+          "candidate_close_yuan": 1.038,
+          "implied_lot_units": 163400,
+          "residual_fen": 0
+        },
+        {
+          "period": 329,
+          "session_date": "2026-03-31",
+          "source_url": "https://zhuanlan.zhihu.com/p/2022336989148587214",
+          "reported_value_fen": 17892300,
+          "candidate_close_yuan": 1.095,
+          "implied_lot_units": 163400,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "政金债",
+      "candidate_code": "511520",
+      "quote_source": "../baseline/quotes/sh511520.csv",
+      "items": [
+        {
+          "period": 217,
+          "session_date": "2025-12-09",
+          "source_url": "https://zhuanlan.zhihu.com/p/1981750293235512342",
+          "reported_value_fen": 14914510,
+          "candidate_close_yuan": 114.727,
+          "implied_lot_units": 1300,
+          "residual_fen": 0
+        },
+        {
+          "period": 218,
+          "session_date": "2025-12-10",
+          "source_url": "https://zhuanlan.zhihu.com/p/1982107249913657055",
+          "reported_value_fen": 14923350,
+          "candidate_close_yuan": 114.795,
+          "implied_lot_units": 1300,
+          "residual_fen": 0
+        },
+        {
+          "period": 220,
+          "session_date": "2025-12-12",
+          "source_url": "https://zhuanlan.zhihu.com/p/1983665955096782330",
+          "reported_value_fen": 14937780,
+          "candidate_close_yuan": 114.906,
+          "implied_lot_units": 1300,
+          "residual_fen": 0
+        },
+        {
+          "period": 325,
+          "session_date": "2026-03-27",
+          "source_url": "https://zhuanlan.zhihu.com/p/2020893413365560761",
+          "reported_value_fen": 10449810,
+          "candidate_close_yuan": 116.109,
+          "implied_lot_units": 900,
+          "residual_fen": 0
+        },
+        {
+          "period": 329,
+          "session_date": "2026-03-31",
+          "source_url": "https://zhuanlan.zhihu.com/p/2022336989148587214",
+          "reported_value_fen": 10467270,
+          "candidate_close_yuan": 116.303,
+          "implied_lot_units": 900,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "日经ETF",
+      "candidate_code": "513520",
+      "quote_source": "../baseline/quotes/sh513520.csv",
+      "items": [
+        {
+          "period": 212,
+          "session_date": "2025-12-04",
+          "source_url": "https://zhuanlan.zhihu.com/p/1979934931422564805",
+          "reported_value_fen": 14613960,
+          "candidate_close_yuan": 1.893,
+          "implied_lot_units": 77200,
+          "residual_fen": 0
+        },
+        {
+          "period": 280,
+          "session_date": "2026-02-10",
+          "source_url": "https://zhuanlan.zhihu.com/p/2004649133038916359",
+          "reported_value_fen": 14861700,
+          "candidate_close_yuan": 2.022,
+          "implied_lot_units": 73500,
+          "residual_fen": 0
+        },
+        {
+          "period": 400,
+          "session_date": "2026-06-10",
+          "source_url": "https://zhuanlan.zhihu.com/p/2048064103386764639",
+          "reported_value_fen": 16492500,
+          "candidate_close_yuan": 2.25,
+          "implied_lot_units": 73300,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "30年国债",
+      "candidate_code": "511090",
+      "quote_source": "../baseline/quotes/sh511090.csv",
+      "items": [
+        {
+          "period": 272,
+          "session_date": "2026-02-02",
+          "source_url": "https://zhuanlan.zhihu.com/p/2001713251017332407",
+          "reported_value_fen": 14946880,
+          "candidate_close_yuan": 114.976,
+          "implied_lot_units": 1300,
+          "residual_fen": 0
+        },
+        {
+          "period": 280,
+          "session_date": "2026-02-10",
+          "source_url": "https://zhuanlan.zhihu.com/p/2004649133038916359",
+          "reported_value_fen": 15035670,
+          "candidate_close_yuan": 115.659,
+          "implied_lot_units": 1300,
+          "residual_fen": 0
+        }
+      ]
+    },
+    {
+      "displayed_label": "中证2000",
+      "candidate_code": "159531",
+      "quote_source": "../baseline/quotes/sz159531.csv",
+      "items": [
+        {
+          "period": 210,
+          "session_date": "2025-12-02",
+          "source_url": "https://zhuanlan.zhihu.com/p/1979232028500202390",
+          "reported_value_fen": 14725240,
+          "candidate_close_yuan": 1.346,
+          "implied_lot_units": 109400,
+          "residual_fen": 0
+        },
+        {
+          "period": 227,
+          "session_date": "2025-12-19",
+          "source_url": "https://zhuanlan.zhihu.com/p/1985398607604630707",
+          "reported_value_fen": 37424560,
+          "candidate_close_yuan": 1.354,
+          "implied_lot_units": 276400,
+          "residual_fen": 0
+        },
+        {
+          "period": 230,
+          "session_date": "2025-12-22",
+          "source_url": "https://zhuanlan.zhihu.com/p/1986459274516402794",
+          "reported_value_fen": 24752000,
+          "candidate_close_yuan": 1.36,
+          "implied_lot_units": 182000,
+          "residual_fen": 0
+        },
+        {
+          "period": 232,
+          "session_date": "2025-12-24",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987275365694055088",
+          "reported_value_fen": 15594000,
+          "candidate_close_yuan": 1.38,
+          "implied_lot_units": 113000,
+          "residual_fen": 0
+        },
+        {
+          "period": 233,
+          "session_date": "2025-12-25",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987553907644309751",
+          "reported_value_fen": 15797400,
+          "candidate_close_yuan": 1.398,
+          "implied_lot_units": 113000,
+          "residual_fen": 0
+        },
+        {
+          "period": 234,
+          "session_date": "2025-12-26",
+          "source_url": "https://zhuanlan.zhihu.com/p/1987963279608399017",
+          "reported_value_fen": 15752200,
+          "candidate_close_yuan": 1.394,
+          "implied_lot_units": 113000,
+          "residual_fen": 0
+        },
+        {
+          "period": 237,
+          "session_date": "2025-12-29",
+          "source_url": "https://zhuanlan.zhihu.com/p/1988997680400200919",
+          "reported_value_fen": 15729600,
+          "candidate_close_yuan": 1.392,
+          "implied_lot_units": 113000,
+          "residual_fen": 0
+        },
+        {
+          "period": 238,
+          "session_date": "2025-12-30",
+          "source_url": "https://zhuanlan.zhihu.com/p/1989356923015944053",
+          "reported_value_fen": 15752200,
+          "candidate_close_yuan": 1.394,
+          "implied_lot_units": 113000,
+          "residual_fen": 0
+        },
+        {
+          "period": 244,
+          "session_date": "2026-01-05",
+          "source_url": "https://zhuanlan.zhihu.com/p/1991536904907298329",
+          "reported_value_fen": 16023400,
+          "candidate_close_yuan": 1.418,
+          "implied_lot_units": 113000,
+          "residual_fen": 0
+        },
+        {
+          "period": 246,
+          "session_date": "2026-01-07",
+          "source_url": "https://zhuanlan.zhihu.com/p/1992270513519732068",
+          "reported_value_fen": 16272000,
+          "candidate_close_yuan": 1.44,
+          "implied_lot_units": 113000,
+          "residual_fen": 0
+        },
+        {
+          "period": 280,
+          "session_date": "2026-02-10",
+          "source_url": "https://zhuanlan.zhihu.com/p/2004649133038916359",
+          "reported_value_fen": 14146440,
+          "candidate_close_yuan": 1.531,
+          "implied_lot_units": 92400,
+          "residual_fen": 0
+        },
+        {
+          "period": 329,
+          "session_date": "2026-03-31",
+          "source_url": "https://zhuanlan.zhihu.com/p/2022336989148587214",
+          "reported_value_fen": 14850160,
+          "candidate_close_yuan": 1.417,
+          "implied_lot_units": 104800,
+          "residual_fen": 0
+        }
+      ]
+    }
+  ]
+}
