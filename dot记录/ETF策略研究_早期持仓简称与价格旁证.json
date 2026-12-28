@@ -3292,5 +3292,177 @@
         "reported_invested": 144141010
       }
     ]
+  },
+  "nasdaq_biotech_check_2026_12_28": {
+    "method": "Tencent raw day 100-share multiples; Eastmoney returned HTTP 503 for this request. Metadata from exchange disclosures.",
+    "sources": [
+      {
+        "code": "513290",
+        "provider": "TX",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh513290,day,2025-12-02,2025-12-09,20,",
+        "data": [
+          [
+            "2025-12-02",
+            "1.563"
+          ],
+          [
+            "2025-12-03",
+            "1.595"
+          ],
+          [
+            "2025-12-04",
+            "1.635"
+          ],
+          [
+            "2025-12-05",
+            "1.615"
+          ],
+          [
+            "2025-12-08",
+            "1.601"
+          ],
+          [
+            "2025-12-09",
+            "1.602"
+          ]
+        ]
+      },
+      {
+        "code": "513290",
+        "provider": "EM",
+        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.513290&klt=101&fqt=0&beg=20251202&end=20251209&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
+        "data": "<HTTPError 503: 'Service Unavailable'>"
+      },
+      {
+        "code": "159502",
+        "provider": "TX",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159502,day,2025-12-02,2025-12-09,20,",
+        "data": [
+          [
+            "2025-12-02",
+            "1.289"
+          ],
+          [
+            "2025-12-03",
+            "1.298"
+          ],
+          [
+            "2025-12-04",
+            "1.348"
+          ],
+          [
+            "2025-12-05",
+            "1.353"
+          ],
+          [
+            "2025-12-08",
+            "1.335"
+          ],
+          [
+            "2025-12-09",
+            "1.338"
+          ]
+        ]
+      },
+      {
+        "code": "159502",
+        "provider": "EM",
+        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.159502&klt=101&fqt=0&beg=20251202&end=20251209&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
+        "data": "<HTTPError 503: 'Service Unavailable'>"
+      }
+    ],
+    "rows": [
+      {
+        "period": 210,
+        "date": "2025-12-02",
+        "url": "https://zhuanlan.zhihu.com/p/1979232028500202390",
+        "value_fen": 14848500,
+        "checks": [
+          {
+            "code": "513290",
+            "close": "1.563",
+            "shares": 95000,
+            "error_fen": 0
+          },
+          {
+            "code": "159502",
+            "close": "1.289",
+            "shares": null,
+            "error_fen": 780
+          }
+        ]
+      },
+      {
+        "period": 212,
+        "date": "2025-12-04",
+        "url": "https://zhuanlan.zhihu.com/p/1979934931422564805",
+        "value_fen": 15532500,
+        "checks": [
+          {
+            "code": "513290",
+            "close": "1.635",
+            "shares": 95000,
+            "error_fen": 0
+          },
+          {
+            "code": "159502",
+            "close": "1.348",
+            "shares": null,
+            "error_fen": 3540
+          }
+        ]
+      },
+      {
+        "period": 216,
+        "date": "2025-12-08",
+        "url": "https://zhuanlan.zhihu.com/p/1981388591960699056",
+        "value_fen": 15209500,
+        "checks": [
+          {
+            "code": "513290",
+            "close": "1.601",
+            "shares": 95000,
+            "error_fen": 0
+          },
+          {
+            "code": "159502",
+            "close": "1.335",
+            "shares": null,
+            "error_fen": 3850
+          }
+        ]
+      },
+      {
+        "period": 217,
+        "date": "2025-12-09",
+        "url": "https://zhuanlan.zhihu.com/p/1981750293235512342",
+        "value_fen": 15219000,
+        "checks": [
+          {
+            "code": "513290",
+            "close": "1.602",
+            "shares": 95000,
+            "error_fen": 0
+          },
+          {
+            "code": "159502",
+            "close": "1.338",
+            "shares": null,
+            "error_fen": 5940
+          }
+        ]
+      }
+    ],
+    "coverage_after": {
+      "candidate_lines": 176,
+      "total_transcribed_lines": 192,
+      "all_rows_and_balances_exact_snapshots": 16,
+      "added_periods": [
+        210,
+        212,
+        216,
+        217
+      ]
+    }
   }
 }
