@@ -6375,5 +6375,140 @@
     "code_513080_prior_close": 1.816,
     "france_position_basis_on_feb12": 1.907,
     "scope": "code candidates and implied lot quantities, not transaction or times"
+  },
+  "periods_294_295_2026_12_28": {
+    "scope": "short-name code candidates and implied end-of-day units, not fill evidence; null shown_price = watermark",
+    "period_294": [
+      {
+        "label": "华宝油气",
+        "candidate_code": "162411",
+        "value_fen": 31869700,
+        "shown_price": 0.842,
+        "close": 0.842,
+        "implied_units": 378500,
+        "quote_source": "../baseline/quotes/sz162411.csv"
+      },
+      {
+        "label": "法国ETF",
+        "candidate_code": "513080",
+        "value_fen": 15963150,
+        "shown_price": 1.983,
+        "close": 1.983,
+        "implied_units": 80500,
+        "quote_source": "../baseline/quotes/sh513080.csv"
+      },
+      {
+        "label": "红利央企",
+        "candidate_code": "513910",
+        "value_fen": 15339840,
+        "shown_price": 1.682,
+        "close": 1.682,
+        "implied_units": 91200,
+        "quote_source": "../baseline/quotes/sh513910.csv"
+      },
+      {
+        "label": "中证2000",
+        "candidate_code": "159531",
+        "value_fen": 15451560,
+        "shown_price": 1.539,
+        "close": 1.539,
+        "implied_units": 100400,
+        "quote_source": "../baseline/quotes/sz159531.csv"
+      },
+      {
+        "label": "中韩芯片",
+        "candidate_code": "513310",
+        "value_fen": 15018900,
+        "shown_price": 3.851,
+        "close": 3.851,
+        "implied_units": 39000,
+        "quote_source": "../baseline/quotes/sh513310.csv"
+      },
+      {
+        "label": "转债ETF",
+        "candidate_code": "511380",
+        "value_fen": 14738000,
+        "shown_price": 14.738,
+        "close": 14.738,
+        "implied_units": 10000,
+        "quote_source": "../baseline/quotes/sh511380.csv"
+      },
+      {
+        "label": "电网设备",
+        "candidate_code": "159326",
+        "value_fen": 29700500,
+        "shown_price": 1.91,
+        "close": 1.91,
+        "implied_units": 155500,
+        "quote_source": "../baseline/quotes/sz159326.csv"
+      }
+    ],
+    "period_295": [
+      {
+        "label": "华宝油气",
+        "candidate_code": "162411",
+        "value_fen": 31718300,
+        "shown_price": 0.838,
+        "close": 0.838,
+        "implied_units": 378500,
+        "quote_source": "../baseline/quotes/sz162411.csv"
+      },
+      {
+        "label": "法国ETF",
+        "candidate_code": "513080",
+        "value_fen": 15802150,
+        "shown_price": null,
+        "close": 1.963,
+        "implied_units": 80500,
+        "quote_source": "../baseline/quotes/sh513080.csv"
+      },
+      {
+        "label": "红利央企",
+        "candidate_code": "513910",
+        "value_fen": 15312480,
+        "shown_price": 1.679,
+        "close": 1.679,
+        "implied_units": 91200,
+        "quote_source": "../baseline/quotes/sh513910.csv"
+      },
+      {
+        "label": "中证2000",
+        "candidate_code": "159531",
+        "value_fen": 15622240,
+        "shown_price": 1.556,
+        "close": 1.556,
+        "implied_units": 100400,
+        "quote_source": "../baseline/quotes/sz159531.csv"
+      },
+      {
+        "label": "中韩芯片",
+        "candidate_code": "513310",
+        "value_fen": 15369900,
+        "shown_price": 3.941,
+        "close": 3.941,
+        "implied_units": 39000,
+        "quote_source": "../baseline/quotes/sh513310.csv"
+      },
+      {
+        "label": "转债ETF",
+        "candidate_code": "511380",
+        "value_fen": 14717000,
+        "shown_price": 14.717,
+        "close": 14.717,
+        "implied_units": 10000,
+        "quote_source": "../baseline/quotes/sh511380.csv"
+      },
+      {
+        "label": "有色ETF",
+        "candidate_code": "512400",
+        "value_fen": 29853840,
+        "shown_price": 2.347,
+        "close": 2.347,
+        "implied_units": 127200,
+        "quote_source": "../baseline/quotes/sh512400.csv"
+      }
+    ],
+    "source_294": "https://zhuanlan.zhihu.com/p/2009676616788365761",
+    "source_295": "https://zhuanlan.zhihu.com/p/2010036752824424023"
   }
 }
