@@ -1192,3 +1192,9 @@
 |电网设备|156,270.60|−4,489.20|2.019（水印较淡，市值与77,400份一致）|77,400|
 
 八项正仓市值、九项盈亏均精确对账。与第310天相比，七只存续证券份额不变，科创债从1,000份到0、政金债从无到800份；[511520日线](../baseline/quotes/sh511520.csv)当日收盘115.893吻合，仍是价格候选而非图片明示代码。基建50同名候选516970的[当日行情报道](https://finance.sina.com.cn/money/fund/aiassistant/etfsp/2026-03-13/doc-inhqvnzk4128851.shtml)收涨1.14%，吻合相邻两图1.319→1.334及图示涨跌，但报道不给绝对收盘价，证据级别不提升为确证。豆粕一项盈利6,132.10元、其他项合计−4,778.10元；[区间图](https://pica.zhimg.com/v2-caa028c2458beb5c1aa668b4619fd3ba_1440w.jpg)2025/5/1至2026/3/13自报累计+365,186.06元（+36.54%），同上证+24.90%；图间累计额差+1,640.55元，不等于当日可跟随收益。早期125日现 **56张完整图、52张证券对分、51张含现金对分**；53处有链接待照片核对、3处仅总览或占位、13处未定位。冻结榜不动。
+
+### 12月29日 16:10｜中韩半导体开市停牌连续段核至3/27
+
+接续已核的3/3–3/17，以下均明确 **513310自当日开市停至10:30（北京）**：[3/18券商公告](https://www.cjsc.com.cn/main/a/20260318/38060.shtml)、[3/19管理人登报](https://epaper.stcn.com/att/202603/19/ZQ19B059-MM_eBook.pdf)、[3/20上交所公告](https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-20/513310_20260320_BN95.pdf)、[3/23管理人公告转载](https://vip.stock.finance.sina.com.cn/fund/go.php/vAkFundInfo_JJGKXX/q/5088010.phtml)、[3/24上交所公告](https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-24/513310_20260324_LUFT.pdf)、[3/25上交所公告](https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-25/513310_20260325_QPTG.pdf)、[3/26上交所公告](https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-26/513310_20260326_MIX3.pdf)、[3/27管理人登报](https://epaper.stcn.com/att/202603/27/ZQ27B173-BB_eBook.pdf)。从3/3到3/27已核连续 **19个交易日**。[3/31也明确开市停牌](https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-31/513310_20260331_VHG7.pdf)，但3/30检出若干溢价风险提示、未核是日明确停牌文件，所以不把31日接进连续段，不反推30日能交易。
+
+这些是模型执行约束，不代表期间每一天作者实际持有513310；日线open不能代表9:30，10:30也不保证某对手价成交。早期截图覆盖及正式半年榜都不变。
