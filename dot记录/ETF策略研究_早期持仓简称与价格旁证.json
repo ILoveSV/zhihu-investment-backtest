@@ -8915,5 +8915,121 @@
         }
       ]
     }
+  },
+  "period_304_no_net_share_change_diagnostic": {
+    "scope": "Diagnostic five sessions. No corporate action assumed for this session. Rebalance model targets prior screenshot values at next open even with no source share change; hold model keeps follower shares.",
+    "source": "https://zhuanlan.zhihu.com/p/2013282900959834738",
+    "publication": "2026-03-06T16:01:56+08:00",
+    "executionDate": "2026-03-09",
+    "sourceAssets": 1385052.06,
+    "cash": 195.36,
+    "feeRate": 0.0005,
+    "rows": [
+      {
+        "code": "sz162411",
+        "open": 0.963,
+        "close": 0.905,
+        "sourceValue": 333458.5,
+        "previousShares": 26911.459370951103,
+        "previousClose": 0.881,
+        "targetWeight": 0.24075521031317768,
+        "noTradeIntraday": -1560.8646435151625,
+        "overnight": 2206.7396684179894,
+        "rebalanceShares": 24787.07116070742,
+        "shareDifference": -2124.3882102436837,
+        "rebalanceTradeNotional": -2045.7858464646674
+      },
+      {
+        "code": "sh513910",
+        "open": 1.676,
+        "close": 1.653,
+        "sourceValue": 153216,
+        "previousShares": 6473.575831815403,
+        "previousClose": 1.68,
+        "targetWeight": 0.11062111268221932,
+        "noTradeIntraday": -148.89224413175367,
+        "overnight": -25.894303327261635,
+        "rebalanceShares": 6543.947616725051,
+        "shareDifference": 70.37178490964834,
+        "rebalanceTradeNotional": 117.94311150857061
+      },
+      {
+        "code": "sh518880",
+        "open": 10.858,
+        "close": 10.868,
+        "sourceValue": 151134.7,
+        "previousShares": 997.8925826049398,
+        "previousClose": 10.873,
+        "targetWeight": 0.10911842548358797,
+        "noTradeIntraday": 9.978925826049185,
+        "overnight": -14.968388739072891,
+        "rebalanceShares": 996.3778386332907,
+        "shareDifference": -1.514743971649068,
+        "rebalanceTradeNotional": -16.44709004416558
+      },
+      {
+        "code": "sz159531",
+        "open": 1.502,
+        "close": 1.519,
+        "sourceValue": 148166.8,
+        "previousShares": 6861.282880438188,
+        "previousClose": 1.537,
+        "targetWeight": 0.10697561794175446,
+        "noTradeIntraday": 116.64180896744854,
+        "overnight": -240.14490081533603,
+        "rebalanceShares": 7061.397788053144,
+        "shareDifference": 200.11490761495588,
+        "rebalanceTradeNotional": 300.57259123766374
+      },
+      {
+        "code": "sz159326",
+        "open": 2.036,
+        "close": 2.1,
+        "sourceValue": 317157.9,
+        "previousShares": 10832.478498887993,
+        "previousClose": 2.077,
+        "targetWeight": 0.22898626640792116,
+        "noTradeIntraday": 693.2786239288322,
+        "overnight": -444.1316184544069,
+        "rebalanceShares": 11150.837023758602,
+        "shareDifference": 318.3585248706095,
+        "rebalanceTradeNotional": 648.1779566365609
+      },
+      {
+        "code": "sh513310",
+        "open": 3.806,
+        "close": 3.995,
+        "sourceValue": 142554,
+        "previousShares": 2446.222986103019,
+        "previousClose": 4.132,
+        "targetWeight": 0.10292320708869239,
+        "noTradeIntraday": 462.33614437347074,
+        "overnight": -797.4686934695833,
+        "rebalanceShares": 2681.1451887155913,
+        "shareDifference": 234.92220261257216,
+        "rebalanceTradeNotional": 894.1139031434496
+      },
+      {
+        "code": "sh511520",
+        "open": 115.9,
+        "close": 115.739,
+        "sourceValue": 139168.8,
+        "previousShares": 85.09816542806337,
+        "previousClose": 115.974,
+        "targetWeight": 0.10047911123282975,
+        "noTradeIntraday": -13.700804633918318,
+        "overnight": -6.297264241676524,
+        "rebalanceShares": 85.9544082915355,
+        "shareDifference": 0.8562428634721329,
+        "rebalanceTradeNotional": 99.2385478764202
+      }
+    ],
+    "vOpen": 99148.20006092369,
+    "turnover": 4122.279046911498,
+    "fee": 2.0611395234557457,
+    "endHold": 98706.97787173865,
+    "endReset": 98894.53689013062,
+    "benchmark": 97588.83477476619,
+    "delta": 187.5590183919703
   }
 }
