@@ -398,3 +398,12 @@
 - 现版判断：当时业绩超预期，库存压力有所缓解，AI拉动的数据中心比游戏业务更像增长驱动，并称未来1–2季度的基本面仍好。另一层是估值过高和美股挤空持续性警告，偏好在美联储和市场不一致时少配；没有实际卖出、放空、轻仓比例、价格估值阈值或离场规则。
 - [英伟达FY2024一季官方公告](https://investor.nvidia.com/news/press-release-details/2023/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2024/default.aspx)确认营收71.92亿美元、同比−13%、GAAP毛利率64.6%、库存由51.59亿降至46.11亿美元，近似少5.48亿。数据中心42.8亿、游戏22.4亿，当季合占约90.7%；文中列的另外两个年度的四组数字未核同期间、单位，不从当前文章原数字换算历史业务。
 - [次季公司公告](https://investor.nvidia.com/news/press-release-details/2023/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2024/default.aspx)营收135.1亿美元、数据中心103.2亿，次季总营收超过此前公司自身110亿美元指引中值约22.8%；[第三季公司公告](https://investor.nvidia.com/news/press-release-details/2023/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2024/default.aspx)分别181.2亿、145.1亿。这两季实际业务印证现版的基本面叙述，不证明他曾买入、盈利或指标对股价有可复现的预测。当前正文有跨年修改，暂不以2023价格替现版回看半年/一年收益；目录仍180/361，正式榜不变。
+
+### 20:35｜英伟达旧文的市场参照：保留历史价格，不当成作者仓位
+
+用首发日期（2023-05-25）之后下一场美股常规交易日的**收盘**2023-05-26作纯市场对照起点，不假定作者或读者在此成交；满年周末后的第一场常规交易日是2024-05-28（[FRED日线](https://fred.stlouisfed.org/data/SP500)在5/27没有报价）。两端均在英伟达[2024年6月十拆一](https://s201.q4cdn.com/141608511/files/doc_downloads/2024/06/nvidia-2024-stock-split_faq_investors.pdf#page=1)之前，同用当时未拆股的美元普通股收盘口径，不把后来折算价与当时报价直接相除。
+
+- NVDA：[2023-05-26收389.46美元](https://www.stocksbnb.com/wp-content/uploads/pdf/NVDA20230529.pdf#page=1) → [2024-05-28收1,139.01美元](https://www.marketwatch.com/data-news/nvidia-corp-stock-rises-tuesday-outperforms-market-e61987d0-74f933c89cb4)，价格 **+192.46%**。此前[业绩公布所跨的一天](https://www.aaii.com/investingideas/article/61396-why-nvidia-corporation8217s-nvda-stock-is-up-2437)由5/24的305.38到5/25的379.80（+24.37%），这段不算入上述一年。
+- S&P 500 [FRED公布](https://fred.stlouisfed.org/data/SP500)同日期4205.45 → 5306.04，价格指数 **+26.17%**。均不加股息、汇率、税费，不是投资工具执行结果。按另一数据商的日后复权/调整收盘会出现约38.8、113.4一类价格，不能和389.46、1139.01跨口径混算；本轮未用该源补半年精确点。
+
+结果只回答这段市场怎么走；原答当前版跨年编辑、没有作者实际仓位或空仓比例，不能用上涨倒算作者亏损，也不能假设他付过空头借券费或始终没买。
