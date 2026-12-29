@@ -18126,5 +18126,141 @@
       "2026-03-16",
       "2026-03-17"
     ]
+  },
+  "period_317_2026_12_29": {
+    "period": 317,
+    "session_date": "2026-03-19",
+    "source": "https://zhuanlan.zhihu.com/p/2017996973970600170",
+    "page_local_time": "2026-03-19T17:13:00+08:00",
+    "page_time_kind": "published_displayed_minutes",
+    "images": [
+      "https://pic4.zhimg.com/v2-e7e8c174cf06cce4a8219a55a74014f1_1440w.jpg",
+      "https://pic2.zhimg.com/v2-2972b740247ad2d7fe04d852ac419567_1440w.jpg",
+      "https://pic1.zhimg.com/v2-4037d455872f6387cf4456b73022b58a_1440w.jpg"
+    ],
+    "total_asset": 1349439.55,
+    "stock_value": 1349423.8,
+    "cash": 15.75,
+    "day_pnl": -1609.8,
+    "holding_pnl": 48620.18,
+    "rows": [
+      {
+        "label": "华宝油气",
+        "value": 334980.1,
+        "price": 0.917,
+        "day_pnl": 8401.9,
+        "candidate_code": "162411",
+        "security_code": null,
+        "implied_units": 365300,
+        "prior_units": 365300
+      },
+      {
+        "label": "创业板AI",
+        "value": 78914.6,
+        "price": 1.093,
+        "day_pnl": 433.2,
+        "candidate_code": "159363",
+        "security_code": null,
+        "implied_units": 72200,
+        "prior_units": null
+      },
+      {
+        "label": "政金债",
+        "value": 92930.4,
+        "price": 116.163,
+        "day_pnl": 109.6,
+        "candidate_code": "511520",
+        "security_code": null,
+        "implied_units": 800,
+        "prior_units": 800
+      },
+      {
+        "label": "易货币",
+        "value": 70000.7,
+        "price": 100.001,
+        "day_pnl": 0,
+        "candidate_code": "511800",
+        "security_code": null,
+        "implied_units": 700,
+        "prior_units": 700
+      },
+      {
+        "label": "豆粕ETF",
+        "value": 154611.6,
+        "price": 2.244,
+        "day_pnl": -482.3,
+        "candidate_code": "159985",
+        "security_code": null,
+        "implied_units": 68900,
+        "prior_units": 68900
+      },
+      {
+        "label": "创业板50",
+        "value": 156556.4,
+        "price": 1.564,
+        "day_pnl": -1401.4,
+        "candidate_code": "159949",
+        "security_code": null,
+        "implied_units": 100100,
+        "prior_units": 100100
+      },
+      {
+        "label": "红利央企",
+        "value": 161040,
+        "price": 1.65,
+        "day_pnl": -1854.4,
+        "candidate_code": "513910",
+        "security_code": null,
+        "implied_units": 97600,
+        "prior_units": 97600
+      },
+      {
+        "label": "纳指科技",
+        "value": 151164,
+        "price": 2.04,
+        "day_pnl": -2223,
+        "candidate_code": "159509",
+        "security_code": null,
+        "implied_units": 74100,
+        "prior_units": 74100
+      },
+      {
+        "label": "消费ETF",
+        "value": 149226,
+        "price": 0.77,
+        "day_pnl": -2325.6,
+        "candidate_code": "159928",
+        "security_code": null,
+        "implied_units": 193800,
+        "prior_units": 193800
+      },
+      {
+        "label": "HK创新药",
+        "value": 0,
+        "price": 1.178,
+        "day_pnl": -2267.8,
+        "candidate_code": "513120",
+        "security_code": null,
+        "implied_units": 0,
+        "prior_units": 66700
+      }
+    ],
+    "range": {
+      "start": "2025-05-01",
+      "end": "2026-03-19",
+      "profit": 347387.98,
+      "ret": 34.77,
+      "sse": 22.19
+    },
+    "asset_pnl_residual": -7.84,
+    "ai_short_name_corroboration": "https://static.cninfo.com.cn/finalpage/2026-07-31/1225449199.PDF#page=28",
+    "oil_timing_comparison": {
+      "prior_close": 0.894,
+      "next_open": 0.927,
+      "next_close": 0.917,
+      "author_old_units": 365300,
+      "reader_simulated_units": 26000,
+      "reader_open_close_change_before_fee": -260
+    }
   }
 }
