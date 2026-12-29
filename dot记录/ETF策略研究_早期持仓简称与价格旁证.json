@@ -18056,7 +18056,75 @@
         "exchange_education": "https://edu.sse.com.cn/etfgame/gametopic/c/4940402.shtml"
       },
       "cash_from_unsold_units": 0,
-      "conversion_threshold_cny": 100
+      "conversion_threshold_cny": 100,
+      "date_check_2026_12_29": {
+        "dates": [
+          "2026-03-17",
+          "2026-03-19"
+        ],
+        "checks": [
+          {
+            "source": "https://fundf10.eastmoney.com/jjlsjz_511800.html",
+            "result": "UI returned 暂无数据 for range"
+          },
+          {
+            "source": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=511800",
+            "result": "UI showed no dated rows after range submission; generic 万份 column label independently unsafe"
+          }
+        ],
+        "daily_distribution_per_100_units": null
+      }
     }
+  },
+  "corporate_bond_etf_511030_identity_and_actions_2026_12_29": {
+    "code": "511030",
+    "actions": [
+      {
+        "action": "split",
+        "record_date": "2021-01-07",
+        "effective_date": "2021-01-08",
+        "quantity_multiplier": 10,
+        "exchange_closed_action_day": true,
+        "exchange_reopen": "2021-01-11",
+        "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/2020-12-28/511030_20201229_1.pdf#page=1"
+      },
+      {
+        "action": "reverse_split",
+        "record_date": "2025-03-18",
+        "ex_date": "2025-03-19",
+        "quantity_divisor": 10,
+        "round_result": "ceil per registered holder",
+        "source": [
+          "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-03-13/511030_20250313_IP2O.pdf#page=1",
+          "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-03-19/511030_20250319_GBXP.pdf#page=1"
+        ],
+        "nav_same_date_before": 10.4965,
+        "nav_same_date_after": 104.9646,
+        "primary_market_min_creation_redemption_shares_after": 10000,
+        "fixture": {
+          "input_units": 900,
+          "output_units": 90,
+          "nav_before_mark": 9446.85,
+          "nav_after_mark": 9446.814
+        },
+        "odd_units_fixture": {
+          "input_units": 901,
+          "output_units": 91
+        }
+      },
+      {
+        "action": "extended_market_alias_change_only",
+        "effective_date": "2026-03-20",
+        "old": "公司债ETF",
+        "new": "公司债ETF平安",
+        "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-20/511030_20260320_CCN7.pdf#page=1",
+        "requires_trade": false
+      }
+    ],
+    "author_confirmed_code": false,
+    "unconfirmed_market_closes": [
+      "2026-03-16",
+      "2026-03-17"
+    ]
   }
 }
