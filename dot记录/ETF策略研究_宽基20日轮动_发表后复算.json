@@ -4646,5 +4646,122 @@
       "index_pick": "csi1000"
     },
     "conditions": "核指数信号8月、9月、10月；其余四个信号仍为ETF代理。继续使用原同样的ETF开盘、费率、持仓规则。8、10两处更正恰与ETF-4%场景同窗路径一致，是这两个日期的偶合，不是调参。"
+  },
+  "index_spotchecks_2005": {
+    "sources": [
+      "https://www.lubin19.com/859.html",
+      "https://www.fxbaogao.com/detail/5390138",
+      "https://www.fxbaogao.com/detail/5474093",
+      "https://www.100wjjw.com/index.php/knowledgeinfo/3421.html",
+      "https://flash.jin10.com/detail/20260630150523532800",
+      "https://finance.sina.com.cn/wm/2026-07-02/doc-inifkiyh2696746.shtml"
+    ],
+    "June": {
+      "lookback_date": "2026-04-28",
+      "signal_date": "2026-05-29",
+      "pick": "star50",
+      "points_and_returns_pct": {
+        "csi300": [
+          4758.21,
+          4892.12,
+          2.8142936104123217
+        ],
+        "csi500": [
+          8203.96,
+          8359.56,
+          1.8966450348368413
+        ],
+        "csi1000": [
+          8226.69,
+          8408.74,
+          2.2129191691919736
+        ],
+        "chinext": [
+          3596.71,
+          4037.95,
+          12.267878144192878
+        ],
+        "star50": [
+          1488.66,
+          1751.32,
+          17.64405572797012
+        ]
+      }
+    },
+    "July": {
+      "lookback_date": "2026-06-01",
+      "signal_date": "2026-06-30",
+      "pick": "star50",
+      "points_and_returns_pct": {
+        "csi300": {
+          "start": 4844.26,
+          "end_range": [
+            4979.43,
+            4979.43
+          ],
+          "return_range_pct": [
+            2.7903126586929616,
+            2.7903126586929616
+          ]
+        },
+        "csi500": {
+          "start": 8274.21,
+          "end_range": [
+            9031.182795698925,
+            9032.096233681788
+          ],
+          "return_range_pct": [
+            9.148580900157555,
+            9.159620479559848
+          ]
+        },
+        "csi1000": {
+          "start": 8345.13,
+          "end_range": [
+            8809.234357167668,
+            8810.118604535754
+          ],
+          "return_range_pct": [
+            5.56137959705445,
+            5.571975565818077
+          ]
+        },
+        "chinext": {
+          "start": 3950.94,
+          "end_range": [
+            4342.71,
+            4342.71
+          ],
+          "return_range_pct": [
+            9.915868122522742,
+            9.915868122522742
+          ]
+        },
+        "star50": {
+          "start": 1663.69,
+          "end_range": [
+            2207.86,
+            2207.86
+          ],
+          "return_range_pct": [
+            32.70861759101755,
+            32.70861759101755
+          ]
+        }
+      },
+      "note": "CSI500 and CSI1000 June30 inferred as narrow ranges for retrospective confirmation from July1 closes and rounded one-day moves. 300 ChiNext and STAR50 June30 read directly."
+    },
+    "all_validated_signals": [
+      "June",
+      "July",
+      "August",
+      "September",
+      "October"
+    ],
+    "remaining_signals": [
+      "November",
+      "December"
+    ],
+    "price_execution_unchanged_from_2000": true
   }
 }
