@@ -17027,5 +17027,126 @@
     "asset_pnl_residual": -39.84,
     "corporate_bond_short_name_source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-11-17/511030_20251117_L00U.pdf#page=1",
     "notes": "Eight positive balances and all 11 P&L lines reconcile. Company bond code a fund manager short-name candidate without independent market close; 516970 own close also unverified. Edit-only timestamp not first public version."
+  },
+  "period_314_159509_halt_2026_12_29": {
+    "rules": "New portfolio, CNY 100k, session 2026-03-17, fractional, 5 bps, target sleeves not redistributed, verified candidate codes only. Exclude 511030 (unverified market prices) from every scenario, leaving its intended amount in cash. Post is edit-only. Do not use model as formal ranked return or claim observed intraday fill.",
+    "halts_159509_open_to_1030": {
+      "2026-03-16": "https://notice.10jqka.com.cn/api/pdf/55e5464b9694cf5e.pdf#page=1",
+      "2026-03-17": "https://www.igwfmc.com/upload/20260317/20260317084401814.pdf#page=1",
+      "2026-03-18": "https://pdf.dfcfw.com/pdf/H2_AN202603171820600217_1.pdf#page=1",
+      "2026-03-19": "https://epaper.cs.com.cn/zgzqb/html/2026-03/19/nw.D110000zgzqb_20260319_1-B012.htm",
+      "2026-03-20": "https://notice.10jqka.com.cn/api/pdf/92e18e66140ebd9e.pdf#page=1"
+    },
+    "dated_risk_wire": "https://www.cls.cn/detail/2314248",
+    "v": [
+      {
+        "code": "159949",
+        "market": 158158,
+        "target": 11635.776377237466,
+        "ohlc": [
+          1.59,
+          1.596,
+          1.54,
+          1.541
+        ]
+      },
+      {
+        "code": "162411",
+        "market": 326943.5,
+        "target": 24053.424132774424,
+        "ohlc": [
+          0.892,
+          0.914,
+          0.889,
+          0.899
+        ]
+      },
+      {
+        "code": "513910",
+        "market": 162894.4,
+        "target": 11984.236089886508,
+        "ohlc": [
+          1.668,
+          1.683,
+          1.663,
+          1.664
+        ]
+      },
+      {
+        "code": "159509",
+        "market": 153387,
+        "target": 11284.77112239231,
+        "ohlc": [
+          2.072,
+          2.074,
+          2.038,
+          2.042
+        ]
+      },
+      {
+        "code": "159928",
+        "market": 153102,
+        "target": 11263.803506037066,
+        "ohlc": [
+          0.788,
+          0.801,
+          0.786,
+          0.788
+        ]
+      },
+      {
+        "code": "511030",
+        "market": 96479.1,
+        "target": 7098.023702102525,
+        "ohlc": null
+      },
+      {
+        "code": "159326",
+        "market": 152400.6,
+        "target": 11212.201098628057,
+        "ohlc": [
+          1.976,
+          1.983,
+          1.905,
+          1.908
+        ]
+      },
+      {
+        "code": "159985",
+        "market": 155851.8,
+        "target": 11466.107897102504,
+        "ohlc": [
+          2.25,
+          2.274,
+          2.188,
+          2.25
+        ]
+      }
+    ],
+    "skip": {
+      "cash": 18384.450898333977,
+      "mv": 80990.64286356134,
+      "total": 99375.09376189532,
+      "ret": -0.6249062381046855
+    },
+    "false_open": {
+      "cash": 7099.679775941668,
+      "mv": 92106.46653084212,
+      "total": 99206.14630678379,
+      "ret": -0.7938536932162066
+    },
+    "bound_best": {
+      "cash": 7099.679775941668,
+      "mv": 92291.91206798027,
+      "total": 99391.59184392194,
+      "ret": -0.6084081560780561
+    },
+    "bound_worst": {
+      "cash": 7099.679775941668,
+      "mv": 92095.7473180482,
+      "total": 99195.42709398987,
+      "ret": -0.8045729060101223
+    },
+    "exact_unfilled_reallocation": false
   }
 }
