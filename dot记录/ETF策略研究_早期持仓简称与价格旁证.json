@@ -16096,5 +16096,416 @@
       "https://pic2.zhimg.com/v2-e6eafc33324a2eef428c691eed4af65d_1440w.jpg",
       "https://static.cninfo.com.cn/finalpage/2026-03-05/1224995086.PDF#page=1"
     ]
+  },
+  "period_309_next_open_diagnostic": {
+    "capital": 100000,
+    "asset": 1367538.54,
+    "data": [
+      {
+        "displayed_label": "红利央企",
+        "security_code": null,
+        "candidate_code": "513910",
+        "price_csv": "../baseline/quotes/sh513910.csv",
+        "image_value_fen": 16289440,
+        "image_day_pnl_fen": 107360,
+        "image_current_price": 1.669,
+        "market_close": 1.669,
+        "previous_market_close": 1.658,
+        "implied_end_units": 97600,
+        "previous_image_end_units": 97600,
+        "old_units_by_close_change_fen": 107360,
+        "end_units_by_close_change_fen": 107360,
+        "note": "candidate supported, not screenshot-printed code",
+        "key": "sh513910",
+        "o": 1.668,
+        "c": 1.68,
+        "w": 0.11911503422784707
+      },
+      {
+        "displayed_label": "华宝油气",
+        "security_code": null,
+        "candidate_code": "162411",
+        "price_csv": "../baseline/quotes/sz162411.csv",
+        "image_value_fen": 31379270,
+        "image_day_pnl_fen": 109590,
+        "image_current_price": 0.859,
+        "market_close": 0.859,
+        "previous_market_close": 0.856,
+        "implied_end_units": 365300,
+        "previous_image_end_units": 365300,
+        "old_units_by_close_change_fen": 109590,
+        "end_units_by_close_change_fen": 109590,
+        "note": "candidate supported, not screenshot-printed code",
+        "key": "sz162411",
+        "o": 0.889,
+        "c": 0.88,
+        "w": 0.22945803048446445
+      },
+      {
+        "displayed_label": "创业板50",
+        "security_code": null,
+        "candidate_code": "159949",
+        "price_csv": "../baseline/quotes/sz159949.csv",
+        "image_value_fen": 15765750,
+        "image_day_pnl_fen": 0,
+        "image_current_price": 1.575,
+        "market_close": 1.575,
+        "previous_market_close": 1.551,
+        "implied_end_units": 100100,
+        "previous_image_end_units": 0,
+        "old_units_by_close_change_fen": 0,
+        "end_units_by_close_change_fen": 240240,
+        "note": "newly appearing in snapshot; label and same-day close support this candidate, not a unique ID",
+        "key": "sz159949",
+        "o": 1.575,
+        "c": 1.559,
+        "w": 0.11528559919049887
+      },
+      {
+        "displayed_label": "科创债券",
+        "security_code": null,
+        "candidate_code": "551030",
+        "price_csv": "../baseline/quotes/sh551030.csv",
+        "image_value_fen": 10044000,
+        "image_day_pnl_fen": 100,
+        "image_current_price": 100.44,
+        "market_close": 100.44,
+        "previous_market_close": 100.439,
+        "implied_end_units": 1000,
+        "previous_image_end_units": 1000,
+        "old_units_by_close_change_fen": 100,
+        "end_units_by_close_change_fen": 100,
+        "note": "candidate supported, not screenshot-printed code",
+        "key": "sh551030",
+        "o": 100.43,
+        "c": 100.459,
+        "w": 0.07344582771319921
+      },
+      {
+        "displayed_label": "电网设备",
+        "security_code": null,
+        "candidate_code": "159326",
+        "price_csv": "../baseline/quotes/sz159326.csv",
+        "image_value_fen": 16300440,
+        "image_day_pnl_fen": -69660,
+        "image_current_price": 2.106,
+        "market_close": 2.106,
+        "previous_market_close": 2.115,
+        "implied_end_units": 77400,
+        "previous_image_end_units": 77400,
+        "old_units_by_close_change_fen": -69660,
+        "end_units_by_close_change_fen": -69660,
+        "note": "candidate supported, not screenshot-printed code",
+        "key": "sz159326",
+        "o": 2.087,
+        "c": 2.077,
+        "w": 0.11919547071777589
+      },
+      {
+        "displayed_label": "中证2000",
+        "security_code": null,
+        "candidate_code": "159531",
+        "price_csv": "../baseline/quotes/sz159531.csv",
+        "image_value_fen": 15753330,
+        "image_day_pnl_fen": -223630,
+        "image_current_price": 1.549,
+        "market_close": 1.549,
+        "previous_market_close": 1.56,
+        "implied_end_units": 101700,
+        "previous_image_end_units": 203300,
+        "old_units_by_close_change_fen": -223630,
+        "end_units_by_close_change_fen": -111870,
+        "note": "candidate supported, not screenshot-printed code",
+        "key": "sz159531",
+        "o": 1.545,
+        "c": 1.531,
+        "w": 0.11519477908096104
+      },
+      {
+        "displayed_label": "HK创新药",
+        "security_code": null,
+        "candidate_code": "513120",
+        "price_csv": "../baseline/quotes/sh513120.csv",
+        "image_value_fen": 15151860,
+        "image_day_pnl_fen": -329940,
+        "image_current_price": 1.194,
+        "market_close": 1.194,
+        "previous_market_close": 1.22,
+        "implied_end_units": 126900,
+        "previous_image_end_units": 126900,
+        "old_units_by_close_change_fen": -329940,
+        "end_units_by_close_change_fen": -329940,
+        "note": "candidate supported, not screenshot-printed code",
+        "key": "sh513120",
+        "o": 1.194,
+        "c": 1.175,
+        "w": 0.11079658493573424
+      },
+      {
+        "displayed_label": "中韩芯片",
+        "security_code": null,
+        "candidate_code": "513310",
+        "price_csv": "../baseline/quotes/sh513310.csv",
+        "image_value_fen": 16067260,
+        "image_day_pnl_fen": -366160,
+        "image_current_price": null,
+        "market_close": 4.037,
+        "previous_market_close": 4.129,
+        "implied_end_units": 39800,
+        "previous_image_end_units": 39800,
+        "old_units_by_close_change_fen": -366160,
+        "end_units_by_close_change_fen": -366160,
+        "note": "current price not fully readable in screenshot, independently checked using unadjusted market close",
+        "key": "sh513310",
+        "o": 4.037,
+        "c": 3.996,
+        "w": 0.11749036337944815
+      }
+    ],
+    "skip": {
+      "cash": 11750.867364951919,
+      "fee": 44.10251505999405,
+      "end": 99356.79296927412,
+      "orders": [
+        [
+          "513910",
+          7137.620292242792,
+          11905.550647460976,
+          5.952775323730488,
+          11991.20209096789
+        ],
+        [
+          "162411",
+          25797.903127678506,
+          22934.33588050619,
+          11.467167940253095,
+          22702.154752357084
+        ],
+        [
+          "159949",
+          7316.062552247615,
+          11522.798519789992,
+          5.761399259894996,
+          11405.741518954032
+        ],
+        [
+          "551030",
+          73.09481544520901,
+          7340.912315162341,
+          3.6704561575811705,
+          7343.0320648102515
+        ],
+        [
+          "159326",
+          5708.476414297686,
+          11913.59027663927,
+          5.956795138319635,
+          11856.505512496293
+        ],
+        [
+          "159531",
+          7452.246632732893,
+          11513.721047572319,
+          5.75686052378616,
+          11409.389594714059
+        ],
+        [
+          "513120",
+          9274.808570231991,
+          11074.121432856997,
+          5.537060716428498,
+          10897.90007002259
+        ]
+      ]
+    },
+    "naive": {
+      "cash": 1.83102700710333,
+      "fee": 49.974097437777566,
+      "end": 99231.65714241324,
+      "orders": [
+        [
+          "513910",
+          7137.620292242792,
+          11905.550647460976,
+          5.952775323730488,
+          11991.20209096789
+        ],
+        [
+          "162411",
+          25797.903127678506,
+          22934.33588050619,
+          11.467167940253095,
+          22702.154752357084
+        ],
+        [
+          "159949",
+          7316.062552247615,
+          11522.798519789992,
+          5.761399259894996,
+          11405.741518954032
+        ],
+        [
+          "551030",
+          73.09481544520901,
+          7340.912315162341,
+          3.6704561575811705,
+          7343.0320648102515
+        ],
+        [
+          "159326",
+          5708.476414297686,
+          11913.59027663927,
+          5.956795138319635,
+          11856.505512496293
+        ],
+        [
+          "159531",
+          7452.246632732893,
+          11513.721047572319,
+          5.75686052378616,
+          11409.389594714059
+        ],
+        [
+          "513120",
+          9274.808570231991,
+          11074.121432856997,
+          5.537060716428498,
+          10897.90007002259
+        ],
+        [
+          "513310",
+          2908.884011782767,
+          11743.164755567032,
+          5.871582377783516,
+          11623.900511083937
+        ]
+      ]
+    },
+    "lots": {
+      "cash": 19458.449350000003,
+      "fee": 40.25065000000001,
+      "end": 99361.44935000001,
+      "orders": [
+        [
+          "513910",
+          7100,
+          11842.8,
+          5.921399999999999,
+          11928
+        ],
+        [
+          "162411",
+          25700,
+          22847.3,
+          11.42365,
+          22616
+        ],
+        [
+          "159949",
+          7300,
+          11497.5,
+          5.74875,
+          11380.699999999999
+        ],
+        [
+          "159326",
+          5700,
+          11895.900000000001,
+          5.9479500000000005,
+          11838.9
+        ],
+        [
+          "159531",
+          7400,
+          11433,
+          5.7165,
+          11329.4
+        ],
+        [
+          "513120",
+          9200,
+          10984.8,
+          5.4924,
+          10810
+        ]
+      ]
+    },
+    "lotsNaive": {
+      "cash": 7745.295700000004,
+      "fee": 46.10430000000001,
+      "end": 99236.6957,
+      "orders": [
+        [
+          "513910",
+          7100,
+          11842.8,
+          5.921399999999999,
+          11928
+        ],
+        [
+          "162411",
+          25700,
+          22847.3,
+          11.42365,
+          22616
+        ],
+        [
+          "159949",
+          7300,
+          11497.5,
+          5.74875,
+          11380.699999999999
+        ],
+        [
+          "159326",
+          5700,
+          11895.900000000001,
+          5.9479500000000005,
+          11838.9
+        ],
+        [
+          "159531",
+          7400,
+          11433,
+          5.7165,
+          11329.4
+        ],
+        [
+          "513120",
+          9200,
+          10984.8,
+          5.4924,
+          10810
+        ],
+        [
+          "513310",
+          2900,
+          11707.3,
+          5.85365,
+          11588.4
+        ]
+      ]
+    },
+    "benchmark": {
+      "bo": 4.711,
+      "bc": 4.694,
+      "end": 99589.34775872517
+    },
+    "trade_date": "2026-03-12",
+    "comparison": "separate new reader with zero starting holdings; period 309 edited time only; end is marked at close without exit fee; no other currently verified opening halts included in scenario",
+    "friction": {
+      "variable_buy": 0.0005,
+      "whole_lot_units": 100,
+      "whole_lot_min_fee_cny": 5
+    },
+    "halt": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-12/513310_20260312_7XA6.pdf",
+    "orders_cols": [
+      "candidate_code",
+      "units",
+      "gross",
+      "fee",
+      "closing_mark"
+    ],
+    "chip_note": "naive branches are knowingly infeasible at 09:30; quote open is numerical comparison only; no catch-up trade"
   }
 }
