@@ -16694,5 +16694,173 @@
     "theoretical_mark": -955.8,
     "residual": -623.7,
     "notes": "Currency CNY. All codes are candidates; 516970 quarter report confirms displayed name, not independent close or broker holding. The 623.70 difference compares image day P&L with static mark-to-market of prior positions, not transaction fees or realized slippage. New rows contribute -283.20 and zeroed 513310/159531 contribute the remaining -340.50."
+  },
+  "period_311_2026_12_29": {
+    "period": 311,
+    "session_date": "2026-03-13",
+    "source": "https://zhuanlan.zhihu.com/p/2015810317263852649",
+    "page_local_time": "2026-03-13T16:24:00+08:00",
+    "page_time_kind": "published_displayed_minutes",
+    "images": [
+      "https://pic2.zhimg.com/v2-93a4ff37d93466cab656df706d120aa9_1440w.jpg",
+      "https://pic2.zhimg.com/v2-6f64c76fbb82e73b18bb414793204921_1440w.jpg",
+      "https://pica.zhimg.com/v2-caa028c2458beb5c1aa668b4619fd3ba_1440w.jpg"
+    ],
+    "total_asset": 1367257.05,
+    "stock_value": 1358909.8,
+    "cash": 8347.25,
+    "image_day_pnl": 1354,
+    "rows": [
+      {
+        "label": "豆粕ETF",
+        "value": 159916.9,
+        "price": 2.321,
+        "day_pnl": 6132.1,
+        "candidate_code": "159985",
+        "security_code": null,
+        "implied_units": 68900
+      },
+      {
+        "label": "基建50",
+        "value": 156344.8,
+        "price": 1.334,
+        "day_pnl": 1758,
+        "candidate_code": "516970",
+        "security_code": null,
+        "implied_units": 117200
+      },
+      {
+        "label": "华宝油气",
+        "value": 323290.5,
+        "price": 0.885,
+        "day_pnl": 1826.5,
+        "candidate_code": "162411",
+        "security_code": null,
+        "implied_units": 365300
+      },
+      {
+        "label": "科创债券",
+        "value": 0,
+        "price": 100.461,
+        "day_pnl": 13,
+        "candidate_code": "551030",
+        "security_code": null,
+        "implied_units": 0
+      },
+      {
+        "label": "政金债",
+        "value": 92714.4,
+        "price": 115.893,
+        "day_pnl": -9.3,
+        "candidate_code": "511520",
+        "security_code": null,
+        "implied_units": 800
+      },
+      {
+        "label": "创业板50",
+        "value": 155755.6,
+        "price": 1.556,
+        "day_pnl": -300.3,
+        "candidate_code": "159949",
+        "security_code": null,
+        "implied_units": 100100
+      },
+      {
+        "label": "红利央企",
+        "value": 162308.8,
+        "price": 1.663,
+        "day_pnl": -1659.2,
+        "candidate_code": "513910",
+        "security_code": null,
+        "implied_units": 97600
+      },
+      {
+        "label": "黄金ETF",
+        "value": 152308.2,
+        "price": 10.802,
+        "day_pnl": -1917.6,
+        "candidate_code": "518880",
+        "security_code": null,
+        "implied_units": 14100
+      },
+      {
+        "label": "电网设备",
+        "value": 156270.6,
+        "price": 2.019,
+        "day_pnl": -4489.2,
+        "candidate_code": "159326",
+        "security_code": null,
+        "implied_units": 77400
+      }
+    ],
+    "bond_lot_diagnostic": {
+      "rule": "Buy from zero by target sleeve, lower bound uses minimum 100 units and fee max(5, 0.0005 notional); proceeds/cash/other trades not modelled",
+      "reference": "https://www.sse.com.cn/assortment/fund/etf/question/",
+      "steps": [
+        {
+          "period": 310,
+          "trade": "2026-03-13",
+          "candidate": "551030",
+          "target": 0.07354715953993869,
+          "open": 100.5,
+          "lot_fee": 5.025,
+          "min_total_capital": 136715.3410532431,
+          "samples": [
+            {
+              "capital": 50000,
+              "target_budget": 3677.3579769969347,
+              "lots": 0
+            },
+            {
+              "capital": 100000,
+              "target_budget": 7354.715953993869,
+              "lots": 0
+            },
+            {
+              "capital": 150000,
+              "target_budget": 11032.073930990804,
+              "lots": 1
+            },
+            {
+              "capital": 200000,
+              "target_budget": 14709.431907987739,
+              "lots": 1
+            }
+          ]
+        },
+        {
+          "period": 311,
+          "trade": "2026-03-16",
+          "candidate": "511520",
+          "target": 0.06781051156401058,
+          "open": 115.9,
+          "lot_fee": 5.795,
+          "min_total_capital": 171002.9128604052,
+          "samples": [
+            {
+              "capital": 50000,
+              "target_budget": 3390.525578200529,
+              "lots": 0
+            },
+            {
+              "capital": 100000,
+              "target_budget": 6781.051156401058,
+              "lots": 0
+            },
+            {
+              "capital": 150000,
+              "target_budget": 10171.576734601587,
+              "lots": 0
+            },
+            {
+              "capital": 200000,
+              "target_budget": 13562.102312802115,
+              "lots": 1
+            }
+          ]
+        }
+      ],
+      "halt_note": "513310 remained suspended at the formal open on both 3/13 and 3/16 for existing holders despite disappearance from the author target"
+    }
   }
 }
