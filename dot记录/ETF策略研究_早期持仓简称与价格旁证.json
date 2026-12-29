@@ -18465,5 +18465,135 @@
       "known_halt_159509_on_2026_03_20": "https://notice.10jqka.com.cn/api/pdf/92e18e66140ebd9e.pdf#page=1"
     },
     "limits": "No assumed missing money fund price. Skip known halted Nasdaq open. Read confirmed published minute does not prove immutable version history. No forced sale at end. Attributions are simulations, not actual broker orders or formal ranking. Only-switch uses proceeds less sale commission; other unchanged quantities are not mechanically reweighted."
+  },
+  "period_318_2026_12_29": {
+    "period": 318,
+    "session_date": "2026-03-20",
+    "source": "https://zhuanlan.zhihu.com/p/2018351813254988857",
+    "page_local_time": "2026-03-20T16:43:00+08:00",
+    "page_time_kind": "published_displayed_minutes",
+    "images": [
+      "https://picx.zhimg.com/v2-fb209cab04d36b5f4158ffb67d1def9b_1440w.jpg",
+      "https://picx.zhimg.com/v2-2623ab30825e63a8277a2aedb69e948f_1440w.jpg",
+      "https://pica.zhimg.com/v2-5908b93d9076661c1f758da32df246dc_1440w.jpg"
+    ],
+    "total_asset": 1347636.57,
+    "stock_value": 1347595.5,
+    "cash": 41.07,
+    "day_pnl": -1779.1,
+    "holding_pnl": 49226.36,
+    "day_asset_change": -1802.98,
+    "asset_pnl_residual": -23.88,
+    "reader_first_tradable_session": "2026-03-23",
+    "candidate_159509_open_halt": "https://notice.10jqka.com.cn/api/pdf/7c47f26bae724166.pdf#page=1",
+    "range": {
+      "start": "2025-05-01",
+      "end": "2026-03-20",
+      "profit": 345453.47,
+      "return_percent": 34.56,
+      "sse_percent": 20.68
+    },
+    "rows": [
+      {
+        "label": "创业板50",
+        "value": 159159,
+        "price": 1.59,
+        "day_pnl": 2602.6,
+        "candidate_code": "159949",
+        "security_code": null,
+        "implied_units": 100100
+      },
+      {
+        "label": "华宝油气",
+        "value": 337171.9,
+        "price": 0.923,
+        "day_pnl": 2191.8,
+        "candidate_code": "162411",
+        "security_code": null,
+        "implied_units": 365300
+      },
+      {
+        "label": "易货币",
+        "value": 70002.8,
+        "price": 100.004,
+        "day_pnl": 2.1,
+        "candidate_code": "511800",
+        "security_code": null,
+        "implied_units": 700
+      },
+      {
+        "label": "通信ETF",
+        "value": 119442.4,
+        "price": 1.078,
+        "day_pnl": 0,
+        "candidate_code": "515880",
+        "security_code": null,
+        "implied_units": 110800
+      },
+      {
+        "label": "政金债",
+        "value": 92846.4,
+        "price": 116.058,
+        "day_pnl": -84,
+        "candidate_code": "511520",
+        "security_code": null,
+        "implied_units": 800
+      },
+      {
+        "label": "H股金融",
+        "value": 119229.2,
+        "price": 1.718,
+        "day_pnl": -138.8,
+        "candidate_code": "513190",
+        "security_code": null,
+        "implied_units": 69400
+      },
+      {
+        "label": "创业板AI",
+        "value": 0,
+        "price": 1.089,
+        "day_pnl": -216.6,
+        "candidate_code": "159363",
+        "security_code": null,
+        "implied_units": 0
+      },
+      {
+        "label": "红利央企",
+        "value": 0,
+        "price": 1.639,
+        "day_pnl": -878.4,
+        "candidate_code": "513910",
+        "security_code": null,
+        "implied_units": 0
+      },
+      {
+        "label": "消费ETF",
+        "value": 148063.2,
+        "price": 0.764,
+        "day_pnl": -1162.8,
+        "candidate_code": "159928",
+        "security_code": null,
+        "implied_units": 193800
+      },
+      {
+        "label": "纳指科技",
+        "value": 149756.1,
+        "price": 2.021,
+        "day_pnl": -1407.9,
+        "candidate_code": "159509",
+        "security_code": null,
+        "implied_units": 74100
+      },
+      {
+        "label": "豆粕ETF",
+        "value": 151924.5,
+        "price": 2.205,
+        "day_pnl": -2687.1,
+        "candidate_code": "159985",
+        "security_code": null,
+        "implied_units": 68900
+      }
+    ],
+    "notes": "豆粕价格原图底行受水印，2.205由已知旧份额68900、图上市值和独立行情相互核对；通信ETF、H股金融新仓，央企红利与创业板AI归零，其余七仓份数不变。金额是截图显示，不等于披露时市场价格、成交回报或正式跟单。"
   }
 }
