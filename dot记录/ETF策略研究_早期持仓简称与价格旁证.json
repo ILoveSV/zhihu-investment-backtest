@@ -18595,5 +18595,241 @@
       }
     ],
     "notes": "豆粕价格原图底行受水印，2.205由已知旧份额68900、图上市值和独立行情相互核对；通信ETF、H股金融新仓，央企红利与创业板AI归零，其余七仓份数不变。金额是截图显示，不等于披露时市场价格、成交回报或正式跟单。"
+  },
+  "period_318_next_open_inventory_diagnostic_2026_12_29": {
+    "session": "2026-03-23",
+    "order_fee_rule": "5bp both sides, min5/order; no forced final liquidation; units floored to 100",
+    "input": "periods_316_317_switch_vs_hold_2026_12_29.cases.only_switch",
+    "start_of_period_capital": 100000,
+    "open_quotes_and_ohlc": {
+      "159363": [
+        1.056,
+        1.079,
+        1.035,
+        1.041
+      ],
+      "159509": [
+        1.975,
+        1.98,
+        1.925,
+        1.944
+      ],
+      "159928": [
+        0.76,
+        0.761,
+        0.733,
+        0.736
+      ],
+      "159949": [
+        1.566,
+        1.582,
+        1.525,
+        1.533
+      ],
+      "159985": [
+        2.19,
+        2.309,
+        2.174,
+        2.23
+      ],
+      "162411": [
+        0.94,
+        1.002,
+        0.938,
+        0.983
+      ],
+      "510300": [
+        4.528,
+        4.537,
+        4.406,
+        4.43
+      ],
+      "511520": [
+        116.08,
+        116.098,
+        115.983,
+        115.996
+      ],
+      "513190": [
+        1.698,
+        1.698,
+        1.64,
+        1.641
+      ],
+      "513910": [
+        1.63,
+        1.635,
+        1.592,
+        1.596
+      ],
+      "515880": [
+        1.046,
+        1.066,
+        1.021,
+        1.033
+      ]
+    },
+    "quote_sources": {
+      "159363": "../baseline/quotes/sz159363.csv",
+      "159509": "../baseline/quotes/sz159509.csv",
+      "159928": "../baseline/quotes/sz159928.csv",
+      "159949": "../baseline/quotes/sz159949.csv",
+      "159985": "../baseline/quotes/sz159985.csv",
+      "162411": "../baseline/quotes/sz162411.csv",
+      "510300": "../baseline/quotes/sh510300.csv",
+      "511520": "../baseline/quotes/sh511520.csv",
+      "513190": "../baseline/quotes/sh513190.csv",
+      "513910": "../baseline/quotes/sh513910.csv",
+      "515880": "../baseline/quotes/sh515880.csv"
+    },
+    "exclusions": {
+      "159509": "https://notice.10jqka.com.cn/api/pdf/7c47f26bae724166.pdf#page=1",
+      "511800": "no separately verified open price"
+    },
+    "switch_only_funding": "sell the two now zero positions, allocate their net proceeds by the two new assets' displayed market values; no use of initial spare cash for replacements",
+    "results": {
+      "hold": {
+        "cash": 23754.326549999998,
+        "h": {
+          "159363": 5200,
+          "159928": 14300,
+          "159949": 7500,
+          "159985": 5000,
+          "162411": 26000,
+          "513120": 0,
+          "513910": 7200
+        },
+        "trades": [],
+        "opening_equity": 98984.52655,
+        "close": 99389.02655,
+        "return_from100k": -0.006109734500000075,
+        "allocations": {}
+      },
+      "switch": {
+        "cash": 23893.45855,
+        "h": {
+          "159363": 0,
+          "159928": 14300,
+          "159949": 7500,
+          "159985": 5000,
+          "162411": 26000,
+          "513120": 0,
+          "513190": 5000,
+          "513910": 0,
+          "515880": 8200
+        },
+        "trades": [
+          {
+            "k": "159363",
+            "du": -5200,
+            "price": 1.056,
+            "fee": 5
+          },
+          {
+            "k": "513910",
+            "du": -7200,
+            "price": 1.63,
+            "fee": 5.868
+          },
+          {
+            "k": "515880",
+            "du": 8200,
+            "price": 1.046,
+            "fee": 5
+          },
+          {
+            "k": "513190",
+            "du": 5000,
+            "price": 1.698,
+            "fee": 5
+          }
+        ],
+        "opening_equity": 98984.52655,
+        "close": 99299.35855,
+        "return_from100k": -0.007006414499999947,
+        "allocations": {
+          "513190": 8600.476517920022,
+          "515880": 8615.85548207998
+        }
+      },
+      "all": {
+        "cash": 23483.65855,
+        "h": {
+          "159363": 0,
+          "159928": 14300,
+          "159949": 7400,
+          "159985": 5000,
+          "162411": 26300,
+          "513120": 0,
+          "513190": 5100,
+          "513910": 0,
+          "515880": 8300
+        },
+        "trades": [
+          {
+            "k": "159363",
+            "du": -5200,
+            "price": 1.056,
+            "fee": 5
+          },
+          {
+            "k": "159949",
+            "du": -100,
+            "price": 1.566,
+            "fee": 5
+          },
+          {
+            "k": "513910",
+            "du": -7200,
+            "price": 1.63,
+            "fee": 5.868
+          },
+          {
+            "k": "162411",
+            "du": 300,
+            "price": 0.94,
+            "fee": 5
+          },
+          {
+            "k": "513190",
+            "du": 5100,
+            "price": 1.698,
+            "fee": 5
+          },
+          {
+            "k": "515880",
+            "du": 8300,
+            "price": 1.046,
+            "fee": 5
+          }
+        ],
+        "opening_equity": 98984.52655,
+        "close": 99298.55854999999,
+        "return_from100k": -0.007014414500000177,
+        "allocations": {
+          "159363": 0,
+          "159928": 10875.310211771679,
+          "159949": 11690.301830538368,
+          "159985": 11158.924474604806,
+          "162411": 24765.43129685472,
+          "511520": 6819.610828661261,
+          "513190": 8757.43963592147,
+          "513910": 0,
+          "515880": 8773.099274083752
+        }
+      },
+      "benchmark": {
+        "buy": 4.621,
+        "units": 21600,
+        "close": 95824.4932
+      }
+    },
+    "comparison_cny": {
+      "old_two_open_to_close": -322.8,
+      "new_two_open_to_close": -391.6,
+      "fees": 20.868,
+      "net_switch_minus_hold": -89.668
+    },
+    "scope": "3-session experiment, fractional costs in math rounded only in reported results; last sale taxes and not individual brokerage return. Benchmark held from March 19."
   }
 }
