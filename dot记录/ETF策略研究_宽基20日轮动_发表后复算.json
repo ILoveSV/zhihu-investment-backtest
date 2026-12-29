@@ -4427,5 +4427,97 @@
         ]
       }
     ]
+  },
+  "index_signal_spotcheck_20260930": {
+    "lookback": "2026-09-01",
+    "signal": "2026-09-30",
+    "execution": "2026-10-08",
+    "cash_to_next_signal": "2026-11-02",
+    "sources": {
+      "sept01": "https://k.sina.com.cn/article_5953190046_162d6789e06703qyb4.html",
+      "sept30_csi300_1000": "https://caifuhao.eastmoney.com/news/20260930172739499016430",
+      "sept30_chinext": "https://stock.cngold.org/c/2026-09-30/c10791123.html",
+      "oct8_report_for_bound": "https://k.sina.com.cn/article_5953190046_162d6789e06703twv2.html"
+    },
+    "points": {
+      "csi300": {
+        "start": 4611.44,
+        "end": 4357.62,
+        "oct8": null,
+        "oct8_change_pct": null,
+        "month_end_range": [
+          4357.62,
+          4357.62
+        ],
+        "returns_pct": [
+          -5.504137536214282,
+          -5.504137536214282
+        ]
+      },
+      "csi500": {
+        "start": 7858.52,
+        "end": null,
+        "oct8": 7248.43,
+        "oct8_change_pct": -2.51,
+        "month_end_range": [
+          7434.663316067491,
+          7435.436220957071
+        ],
+        "returns_pct": [
+          -5.393594263710078,
+          -5.383759016238798
+        ]
+      },
+      "csi1000": {
+        "start": 7691.37,
+        "end": 7298.82,
+        "oct8": null,
+        "oct8_change_pct": null,
+        "month_end_range": [
+          7298.82,
+          7298.82
+        ],
+        "returns_pct": [
+          -5.10377214982507,
+          -5.10377214982507
+        ]
+      },
+      "chinext": {
+        "start": 3393.43,
+        "end": 3135.28,
+        "oct8": null,
+        "oct8_change_pct": null,
+        "month_end_range": [
+          3135.28,
+          3135.28
+        ],
+        "returns_pct": [
+          -7.607347138441034,
+          -7.607347138441034
+        ]
+      },
+      "star50": {
+        "start": 1647.53,
+        "end": null,
+        "oct8": 1456.32,
+        "oct8_change_pct": -4.82,
+        "month_end_range": [
+          1529.983715921626,
+          1530.1549776727081
+        ],
+        "returns_pct": [
+          -7.134697643039822,
+          -7.1243025818826915
+        ]
+      }
+    },
+    "etf_execution_source": "../baseline/quotes/sh512100.csv",
+    "etf_quotes": [
+      "2026-10-08,2.97,2.997,2.878,2.904,884535147,2596402752,271700,789017",
+      "2026-11-02,2.518,2.598,2.497,2.574,3776075568,9596148229,709300,1825738"
+    ],
+    "conditional_ending_account_value": 77984.78353993026,
+    "old_ending_account_value": 66116.39224025063,
+    "note": "Correct only October decision with partially bounded index data; other six months remain ETF signal proxies. Cash returns assumed 0, same one sell with percentage fee. Not full index based backtest or ranking."
   }
 }
