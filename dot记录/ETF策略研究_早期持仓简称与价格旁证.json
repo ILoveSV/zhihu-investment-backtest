@@ -18262,5 +18262,208 @@
       "reader_simulated_units": 26000,
       "reader_open_close_change_before_fee": -260
     }
+  },
+  "periods_316_317_switch_vs_hold_2026_12_29": {
+    "start": 100000,
+    "prevCash": 23667.92655,
+    "priorDayClose": 99240.92655,
+    "equityOpen": 99310.22655,
+    "quote": {
+      "159363": [
+        1.118,
+        1.129,
+        1.086,
+        1.089
+      ],
+      "159928": [
+        0.77,
+        0.777,
+        0.764,
+        0.764
+      ],
+      "159949": [
+        1.587,
+        1.624,
+        1.583,
+        1.59
+      ],
+      "159985": [
+        2.226,
+        2.264,
+        2.199,
+        2.205
+      ],
+      "162411": [
+        0.916,
+        0.925,
+        0.91,
+        0.923
+      ],
+      "510300": [
+        4.598,
+        4.635,
+        4.573,
+        4.576
+      ],
+      "511520": [
+        116.155,
+        116.17,
+        116.054,
+        116.058
+      ],
+      "513120": [
+        1.182,
+        1.202,
+        1.154,
+        1.155
+      ],
+      "513910": [
+        1.649,
+        1.653,
+        1.637,
+        1.639
+      ]
+    },
+    "old": {
+      "159928": 14300,
+      "159949": 7500,
+      "159985": 5000,
+      "162411": 26000,
+      "513120": 5000,
+      "513910": 7200
+    },
+    "w": {
+      "159363": 0.05847953693072061,
+      "159509": 0.11201983816170201,
+      "159928": 0.11058368639039814,
+      "159949": 0.11601586747624226,
+      "159985": 0.11457467657591627,
+      "162411": 0.24823646231504032,
+      "511520": 0.06886592289369316,
+      "511800": 0.05187390572626984,
+      "513120": 0,
+      "513910": 0.11933843201794404
+    },
+    "cases": [
+      {
+        "mode": "hold",
+        "cash": 23667.92655,
+        "hold": {
+          "159928": 14300,
+          "159949": 7500,
+          "159985": 5000,
+          "162411": 26000,
+          "513120": 5000,
+          "513910": 7200
+        },
+        "trades": [],
+        "close": 99116.92655,
+        "ret": -0.008830734499999937
+      },
+      {
+        "mode": "only_switch",
+        "cash": 23754.326549999998,
+        "hold": {
+          "159363": 5200,
+          "159928": 14300,
+          "159949": 7500,
+          "159985": 5000,
+          "162411": 26000,
+          "513120": 0,
+          "513910": 7200
+        },
+        "trades": [
+          {
+            "code": "513120",
+            "delta": -5000,
+            "price": 1.182,
+            "fee": 5
+          },
+          {
+            "code": "159363",
+            "delta": 5200,
+            "price": 1.118,
+            "fee": 5
+          }
+        ],
+        "close": 99091.12655,
+        "ret": -0.009088734500000029
+      },
+      {
+        "mode": "all",
+        "cash": 23512.12655,
+        "hold": {
+          "159363": 5100,
+          "159928": 14200,
+          "159949": 7200,
+          "159985": 5100,
+          "162411": 26900,
+          "513120": 0,
+          "513910": 7100
+        },
+        "trades": [
+          {
+            "code": "513120",
+            "delta": -5000,
+            "price": 1.182,
+            "fee": 5
+          },
+          {
+            "code": "159949",
+            "delta": -300,
+            "price": 1.587,
+            "fee": 5
+          },
+          {
+            "code": "159928",
+            "delta": -100,
+            "price": 0.77,
+            "fee": 5
+          },
+          {
+            "code": "513910",
+            "delta": -100,
+            "price": 1.649,
+            "fee": 5
+          },
+          {
+            "code": "159985",
+            "delta": 100,
+            "price": 2.226,
+            "fee": 5
+          },
+          {
+            "code": "162411",
+            "delta": 900,
+            "price": 0.916,
+            "fee": 5
+          },
+          {
+            "code": "159363",
+            "delta": 5100,
+            "price": 1.118,
+            "fee": 5
+          }
+        ],
+        "close": 99073.92654999999,
+        "ret": -0.00926073450000009
+      }
+    ],
+    "benchmark": {
+      "u": 21600,
+      "price": 4.621,
+      "close": 98978.09319999999
+    },
+    "time_window": [
+      "2026-03-19",
+      "2026-03-20"
+    ],
+    "fee_rule": "5bp each side, minimum CNY5 per order; 100-unit increments and no spending beyond sleeve or dedicated sale proceeds.",
+    "sources": {
+      "period_316": "https://zhuanlan.zhihu.com/p/2017621776545380081",
+      "period_317": "https://zhuanlan.zhihu.com/p/2017996973970600170",
+      "known_halt_159509_on_2026_03_20": "https://notice.10jqka.com.cn/api/pdf/92e18e66140ebd9e.pdf#page=1"
+    },
+    "limits": "No assumed missing money fund price. Skip known halted Nasdaq open. Read confirmed published minute does not prove immutable version history. No forced sale at end. Attributions are simulations, not actual broker orders or formal ranking. Only-switch uses proceeds less sale commission; other unchanged quantities are not mechanically reweighted."
   }
 }
