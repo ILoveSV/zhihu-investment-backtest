@@ -17148,5 +17148,144 @@
       "ret": -0.8045729060101223
     },
     "exact_unfilled_reallocation": false
+  },
+  "period_315_2026_12_29": {
+    "period": 315,
+    "session_date": "2026-03-17",
+    "source": "https://zhuanlan.zhihu.com/p/2017265550225597745",
+    "images": [
+      "https://pic1.zhimg.com/v2-f43cb6d27069ee2850fa435043695ebc_1440w.jpg",
+      "https://pic4.zhimg.com/v2-63c7d396665ed04b4337aeccded02a03_1440w.jpg",
+      "https://pic1.zhimg.com/v2-acd9bb7ed0d68c5c39ad3939028fd050_1440w.jpg"
+    ],
+    "page_local_time": "2026-03-17T16:47:00+08:00",
+    "page_time_kind": "edit_only",
+    "total_asset": 1348031.69,
+    "stock_value": 1342331.6,
+    "cash": 5700.09,
+    "day_pnl": -11186.6,
+    "holding_pnl": 48334.78,
+    "rows": [
+      {
+        "label": "华宝油气",
+        "value": 328404.7,
+        "price": 0.899,
+        "day_pnl": 1461.2,
+        "implied_units": 365300,
+        "candidate_code": "162411",
+        "security_code": null,
+        "prev_implied_units": 365300
+      },
+      {
+        "label": "公司债",
+        "value": 0,
+        "price": 107.242,
+        "day_pnl": 20.7,
+        "implied_units": 0,
+        "candidate_code": "511030",
+        "security_code": null,
+        "prev_implied_units": 900
+      },
+      {
+        "label": "政金债",
+        "value": 92719.2,
+        "price": 115.899,
+        "day_pnl": -0.8,
+        "implied_units": 800,
+        "candidate_code": "511520",
+        "security_code": null,
+        "prev_implied_units": 0
+      },
+      {
+        "label": "易货币",
+        "value": 70000,
+        "price": 100,
+        "day_pnl": 0,
+        "implied_units": 700,
+        "candidate_code": "511800",
+        "security_code": null,
+        "prev_implied_units": null
+      },
+      {
+        "label": "消费ETF",
+        "value": 152714.4,
+        "price": 0.788,
+        "day_pnl": -387.6,
+        "implied_units": 193800,
+        "candidate_code": "159928",
+        "security_code": null,
+        "prev_implied_units": 193800
+      },
+      {
+        "label": "银行ETF",
+        "value": 75495.6,
+        "price": 0.804,
+        "day_pnl": -187.8,
+        "implied_units": 93900,
+        "candidate_code": "512800",
+        "security_code": null,
+        "prev_implied_units": null
+      },
+      {
+        "label": "红利央企",
+        "value": 162406.4,
+        "price": 1.664,
+        "day_pnl": -488,
+        "implied_units": 97600,
+        "candidate_code": "513910",
+        "security_code": null,
+        "prev_implied_units": 97600
+      },
+      {
+        "label": "豆粕ETF",
+        "value": 155025,
+        "price": 2.25,
+        "day_pnl": -826.8,
+        "implied_units": 68900,
+        "candidate_code": "159985",
+        "security_code": null,
+        "prev_implied_units": 68900
+      },
+      {
+        "label": "纳指科技",
+        "value": 151312.2,
+        "price": 2.042,
+        "day_pnl": -2074.8,
+        "implied_units": 74100,
+        "candidate_code": "159509",
+        "security_code": null,
+        "prev_implied_units": 74100
+      },
+      {
+        "label": "创业板50",
+        "value": 154254.1,
+        "price": 1.541,
+        "day_pnl": -3903.9,
+        "implied_units": 100100,
+        "candidate_code": "159949",
+        "security_code": null,
+        "prev_implied_units": 100100
+      },
+      {
+        "label": "电网设备",
+        "value": 0,
+        "price": 1.908,
+        "day_pnl": -4798.8,
+        "implied_units": 0,
+        "candidate_code": "159326",
+        "security_code": null,
+        "prev_implied_units": 77400
+      }
+    ],
+    "range": {
+      "start": "2025-05-01",
+      "end": "2026-03-17",
+      "profit": 345825.79,
+      "ret": 34.61,
+      "sse": 23.51
+    },
+    "asset_pnl_residual": -20.62,
+    "liquidity_cash_and_money_fund": 75700.09,
+    "notes": "Nine nonzero lines reconcile to the cent; all eleven daily contributions reconcile. Candidate ChinaAMC/other bank funds not exhausted; 512800 matches the end-of-day mark, not proof of actual transaction. 511800 previously identified by name/market examples; money fund is a security balance, not broker cash."
   }
 }
