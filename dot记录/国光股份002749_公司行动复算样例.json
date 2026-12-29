@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "security": {
+    "exchange": "SZSE",
+    "ticker": "002749",
+    "name": "国光股份"
+  },
+  "scope": "真实公司行动测试数据，不是作者持仓或跟单成绩；不复投、不计费税、无碎股问题。登记日收盘已持股方享权益。金额用整数分，报价均标原始未复权口径（5/22两端为第三方，尚无同源确认）。",
+  "events": [
+    {
+      "record_date": "2025-11-24",
+      "ex_date": "2025-11-25",
+      "cash_fen_per_record_share": 30,
+      "capitalization_shares_per_10_record_shares": 0,
+      "announcement_url": "https://static.cninfo.com.cn/finalpage/2025-11-18/1224808916.PDF"
+    },
+    {
+      "record_date": "2026-05-21",
+      "ex_date": "2026-05-22",
+      "cash_fen_per_record_share": 20,
+      "capitalization_shares_per_10_record_shares": 2,
+      "announcement_url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-05-16/8d6ac7f8-339d-4863-90f1-872c8af4ad8f.PDF"
+    },
+    {
+      "record_date": "2026-08-26",
+      "ex_date": "2026-08-27",
+      "cash_fen_per_record_share": 25,
+      "capitalization_shares_per_10_record_shares": 0,
+      "announcement_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-21/dd4b89b8-8465-4815-bb81-b468500ae8ca.PDF"
+    },
+    {
+      "record_date": "2026-11-25",
+      "ex_date": "2026-11-26",
+      "cash_fen_per_record_share": 15,
+      "capitalization_shares_per_10_record_shares": 0,
+      "announcement_url": "https://static.cninfo.com.cn/finalpage/2026-11-18/1225675378.PDF"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "overnight_at_may_ex_date",
+      "initial_holdings_date": "2026-05-21",
+      "ending_date": "2026-05-22",
+      "initial_shares": 100,
+      "reference_entry_price_fen": 1186,
+      "ending_price_fen": 990,
+      "expected": {
+        "steps": [
+          {
+            "date": "2026-05-22",
+            "shares": 120,
+            "dividends_accumulated_fen": 2000
+          }
+        ],
+        "final_shares": 120,
+        "dividends_fen": 2000,
+        "stock_value_fen": 118800,
+        "total_value_fen": 120800
+      },
+      "quotation_sources": [
+        "https://caifuhao.eastmoney.com/news/20260522132952564369950",
+        "https://www.dapanbao.com/stock/002749/"
+      ]
+    },
+    {
+      "id": "hold_across_all_four_events",
+      "initial_holdings_date": "2025-11-24",
+      "ending_date": "2026-12-25",
+      "initial_shares": 100,
+      "reference_entry_price_fen": null,
+      "ending_price_fen": 849,
+      "expected": {
+        "steps": [
+          {
+            "date": "2025-11-25",
+            "shares": 100,
+            "dividends_accumulated_fen": 3000
+          },
+          {
+            "date": "2026-05-22",
+            "shares": 120,
+            "dividends_accumulated_fen": 5000
+          },
+          {
+            "date": "2026-08-27",
+            "shares": 120,
+            "dividends_accumulated_fen": 8000
+          },
+          {
+            "date": "2026-11-26",
+            "shares": 120,
+            "dividends_accumulated_fen": 9800
+          }
+        ],
+        "final_shares": 120,
+        "dividends_fen": 9800,
+        "stock_value_fen": 101880,
+        "total_value_fen": 111680
+      },
+      "quotation_sources": [
+        "https://cn.investing.com/equities/sichuan-guoguang-agrochemical-historical-data"
+      ]
+    },
+    {
+      "id": "new_buy_on_may_ex_date",
+      "initial_holdings_date": "2026-05-22",
+      "ending_date": "2026-12-25",
+      "initial_shares": 100,
+      "reference_entry_price_fen": null,
+      "ending_price_fen": 849,
+      "expected": {
+        "steps": [
+          {
+            "date": "2026-08-27",
+            "shares": 100,
+            "dividends_accumulated_fen": 2500
+          },
+          {
+            "date": "2026-11-26",
+            "shares": 100,
+            "dividends_accumulated_fen": 4000
+          }
+        ],
+        "final_shares": 100,
+        "dividends_fen": 4000,
+        "stock_value_fen": 84900,
+        "total_value_fen": 88900
+      },
+      "quotation_sources": [
+        "https://cn.investing.com/equities/sichuan-guoguang-agrochemical-historical-data"
+      ]
+    }
+  ]
+}
