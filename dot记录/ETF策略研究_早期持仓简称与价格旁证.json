@@ -15892,5 +15892,59 @@
         }
       ]
     }
+  },
+  "periods_308_313_513310_opening_halt_sources": {
+    "scope": "第308天盘后截图的次日执行约束；其后只确认该基金停牌，未对其余标的、午后状态或持仓图作判断。",
+    "ticker": "sh513310",
+    "announced_halts": [
+      {
+        "date": "2026-03-11",
+        "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-11/513310_20260311_D5X6.pdf",
+        "blocked_at_regular_open": true,
+        "scheduled_until_local": "10:30"
+      },
+      {
+        "date": "2026-03-12",
+        "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-12/513310_20260312_7XA6.pdf",
+        "blocked_at_regular_open": true,
+        "scheduled_until_local": "10:30"
+      },
+      {
+        "date": "2026-03-13",
+        "source": "https://epaper.stcn.com/att/202603/13/ZQ13B055-HJ_eBook.pdf",
+        "blocked_at_regular_open": true,
+        "scheduled_until_local": "10:30"
+      },
+      {
+        "date": "2026-03-16",
+        "source": "https://epaper.stcn.com/att/202603/16/ZQ16B008-MM_eBook.pdf",
+        "blocked_at_regular_open": true,
+        "scheduled_until_local": "10:30"
+      },
+      {
+        "date": "2026-03-17",
+        "source": "https://epaper.stcn.com/att/202603/17/ZQ17B009-XH_eBook.pdf",
+        "blocked_at_regular_open": true,
+        "scheduled_until_local": "10:30"
+      }
+    ],
+    "continuous_confirmed_trading_dates": {
+      "start": "2026-03-03",
+      "end": "2026-03-17",
+      "count": 11,
+      "prior_sources_key": "periods_300_307_known_513310_halts_diagnostic"
+    },
+    "period_308": {
+      "source": "https://zhuanlan.zhihu.com/p/2014729187601171226",
+      "timestamp": "2026-03-10T15:48:48+08:00",
+      "next_regular_open": "2026-03-11",
+      "portfolio_assets_cny": 1375277.69,
+      "chip_quantity": 39800,
+      "chip_close": 4.129,
+      "chip_value_cny": 164334.2,
+      "chip_snapshot_weight": 0.11949164971911963,
+      "replicable_regular_open": false
+    },
+    "backtest_updated": false
   }
 }
