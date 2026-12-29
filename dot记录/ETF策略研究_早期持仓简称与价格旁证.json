@@ -17293,7 +17293,7 @@
     "execution_date": "2026-03-18",
     "base_amount": 100000,
     "fee_assumption": "5 bp each buy with CNY5 floor, zero-fee sensitivity included, not broker tariff.",
-    "rules": "Fresh purchase; do not exceed sleeve budget; round down to 100 units. If the reader holds the fund already, results differ. 511800 illustrative price 100 in post; not verified next open. 511520 next open 115.850 from saved quotes; 159509 halted 09:30–10:30 per manager.",
+    "rules": "Fresh purchase; do not exceed sleeve budget; round down to 100 units. If the reader holds the fund already, results differ. 511800 illustrative price 100 in post; not verified next open. 511520 next open 115.924 from saved quotes; 159509 halted 09:30–10:30 per manager. Correction at 18:10: preliminary used 115.850, which was 3/17's open. Decision at 100k/150k/180k/200k unchanged.",
     "sources": {
       "SSE_ETF_FAQ": "https://www.sse.com.cn/assortment/fund/etf/question/",
       "money_fund_annual": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-31/511800_20260331_V6FN.pdf#page=5",
@@ -17338,10 +17338,10 @@
         "value": 92719.2,
         "w": 0.06878117234766194,
         "tenk": 6878.117234766194,
-        "open": 115.85,
-        "lot": 11590.7925,
-        "min": 168516.93718468587,
-        "lo0": 168432.72082427374,
+        "open": 115.924,
+        "lot": 11598.1962,
+        "min": 168624.5785601858,
+        "lo0": 168540.3084059828,
         "examples": [
           [
             100000,
@@ -17400,5 +17400,157 @@
     ],
     "three_sleeve_target_amount": 23295.550270038533,
     "total_including_pro_rata_cash": 23718.395670653706
+  },
+  "period_316_2026_12_29": {
+    "period": 316,
+    "session_date": "2026-03-18",
+    "source": "https://zhuanlan.zhihu.com/p/2017621776545380081",
+    "page_local_time": "2026-03-18T16:22:00+08:00",
+    "page_time_kind": "published_displayed_minutes",
+    "images": [
+      "https://pic4.zhimg.com/v2-1d10a12c6280c8733a361071a27d1f0d_1440w.jpg",
+      "https://picx.zhimg.com/v2-7bc7edcc55cbcb68a61ab11fdf2cf60b_1440w.jpg",
+      "https://pic4.zhimg.com/v2-6392632e3433c27fd808e58623dc41af_1440w.jpg"
+    ],
+    "total_asset": 1351057.19,
+    "stock_value": 1350991.4,
+    "cash": 65.79,
+    "day_pnl": 3033.3,
+    "holding_pnl": 49760.78,
+    "rows": [
+      {
+        "label": "创业板50",
+        "value": 157957.8,
+        "price": 1.578,
+        "day_pnl": 3703.7,
+        "implied_units": 100100,
+        "candidate_code": "159949",
+        "security_code": null,
+        "prior_units": 100100,
+        "quote_close": 1.578,
+        "quote_source": "../baseline/quotes/sz159949.csv"
+      },
+      {
+        "label": "纳指科技",
+        "value": 153387,
+        "price": 2.07,
+        "day_pnl": 2074.8,
+        "implied_units": 74100,
+        "candidate_code": "159509",
+        "security_code": null,
+        "prior_units": 74100,
+        "quote_close": 2.07,
+        "quote_source": "../baseline/quotes/sz159509.csv"
+      },
+      {
+        "label": "红利央企",
+        "value": 162894.4,
+        "price": 1.669,
+        "day_pnl": 488,
+        "implied_units": 97600,
+        "candidate_code": "513910",
+        "security_code": null,
+        "prior_units": 97600,
+        "quote_close": 1.669,
+        "quote_source": "../baseline/quotes/sh513910.csv"
+      },
+      {
+        "label": "政金债",
+        "value": 92820.8,
+        "price": 116.026,
+        "day_pnl": 101.6,
+        "implied_units": 800,
+        "candidate_code": "511520",
+        "security_code": null,
+        "prior_units": 800,
+        "quote_close": 116.026,
+        "quote_source": "../baseline/quotes/sh511520.csv"
+      },
+      {
+        "label": "豆粕ETF",
+        "value": 155093.9,
+        "price": 2.251,
+        "day_pnl": 68.9,
+        "implied_units": 68900,
+        "candidate_code": "159985",
+        "security_code": null,
+        "prior_units": 68900,
+        "quote_close": 2.251,
+        "quote_source": "../baseline/quotes/sz159985.csv"
+      },
+      {
+        "label": "易货币",
+        "value": 70000.7,
+        "price": 100.001,
+        "day_pnl": 0.7,
+        "implied_units": 700,
+        "candidate_code": "511800",
+        "security_code": null,
+        "prior_units": 700,
+        "quote_close": null,
+        "quote_source": null
+      },
+      {
+        "label": "HK创新药",
+        "value": 80707,
+        "price": 1.21,
+        "day_pnl": -133.4,
+        "implied_units": 66700,
+        "candidate_code": "513120",
+        "security_code": null,
+        "prior_units": null,
+        "quote_close": 1.21,
+        "quote_source": "../baseline/quotes/sh513120.csv"
+      },
+      {
+        "label": "银行ETF",
+        "value": 0,
+        "price": 0.802,
+        "day_pnl": -281.7,
+        "implied_units": 0,
+        "candidate_code": "512800",
+        "security_code": null,
+        "prior_units": 93900,
+        "quote_close": 0.802,
+        "quote_source": "../baseline/quotes/sh512800.csv"
+      },
+      {
+        "label": "华宝油气",
+        "value": 326578.2,
+        "price": 0.894,
+        "day_pnl": -1826.5,
+        "implied_units": 365300,
+        "candidate_code": "162411",
+        "security_code": null,
+        "prior_units": 365300,
+        "quote_close": 0.894,
+        "quote_source": "../baseline/quotes/sz162411.csv"
+      },
+      {
+        "label": "消费ETF",
+        "value": 151551.6,
+        "price": 0.782,
+        "day_pnl": -1162.8,
+        "implied_units": 193800,
+        "candidate_code": "159928",
+        "security_code": null,
+        "prior_units": 193800,
+        "quote_close": 0.782,
+        "quote_source": "../baseline/quotes/sz159928.csv"
+      }
+    ],
+    "reported_range": {
+      "start": "2025-05-01",
+      "end": "2026-03-18",
+      "net_earnings": 349007.32,
+      "ret": 34.93,
+      "sse": 23.91
+    },
+    "top_two_pnl": 5778.5,
+    "other_pnl": -2745.2,
+    "prev_shares_static_pnl": 3260.6,
+    "static_vs_reported_residual": -227.3,
+    "asset_pnl_residual": -7.8,
+    "range_earnings_difference_vs_day_pnl": 148.23
   }
 }
