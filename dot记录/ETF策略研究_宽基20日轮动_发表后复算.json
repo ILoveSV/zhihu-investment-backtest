@@ -4519,5 +4519,132 @@
     "conditional_ending_account_value": 77984.78353993026,
     "old_ending_account_value": 66116.39224025063,
     "note": "Correct only October decision with partially bounded index data; other six months remain ETF signal proxies. Cash returns assumed 0, same one sell with percentage fee. Not full index based backtest or ranking."
+  },
+  "index_spotchecks_2000": {
+    "august": {
+      "dates": {
+        "from": "2026-07-03",
+        "through": "2026-07-31"
+      },
+      "v": {
+        "csi300": [
+          4842.17,
+          4588.2,
+          -5.244962485827642
+        ],
+        "csi500": [
+          8745.26,
+          7493.99,
+          -14.307979408273741
+        ],
+        "csi1000": [
+          8620.79,
+          7075.51,
+          -17.925039352541937
+        ],
+        "chinext": [
+          4019.93,
+          3343.96,
+          -16.81546693599142
+        ],
+        "star50": [
+          1975.6,
+          1635.96,
+          -17.191739218465273
+        ]
+      },
+      "factor": 1.0107360200353281,
+      "amount": 77156.4305556306,
+      "ret": -0.22843569444369394,
+      "delta": -828.3529842996504,
+      "sources": [
+        "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/836643116795/index.phtml",
+        "https://m.sohu.com/a/1045304107_130887",
+        "https://finance.sina.cn/2026-08-03/detail-inikytnz2998304.d.html?vt=4"
+      ],
+      "etf_csi300_original_trades": {
+        "open_buy_20260803": 4.624,
+        "open_sell_20260901": 4.683
+      },
+      "index_pick": "cash"
+    },
+    "september": {
+      "lookback_start": "2026-08-03",
+      "signal_date": "2026-08-31",
+      "sources": [
+        "https://finance.sina.com.cn/roll/2026-08-04/doc-inimcatp4166389.shtml",
+        "https://k.sina.com.cn/article_5953190046_162d6789e06703qyb4.html"
+      ],
+      "derivation": "8月31点位由9月1收盘和舍入后日收益率推出上下界，作为现在核对8月31决策，不引入未来已实现收益",
+      "returns": {
+        "csi300": {
+          "start": 4543.18,
+          "next_session_close": 4611.44,
+          "next_session_pct": -0.3,
+          "final_range": [
+            4625.078982999849,
+            4625.552936456191
+          ],
+          "return_pct": [
+            1.802679686912012,
+            1.8131118832225512
+          ]
+        },
+        "csi500": {
+          "start": 7414.52,
+          "next_session_close": 7858.52,
+          "next_session_pct": -1.18,
+          "final_range": [
+            7951.950417404503,
+            7952.765268430907
+          ],
+          "return_pct": [
+            7.248350768552814,
+            7.259340704872419
+          ]
+        },
+        "csi1000": {
+          "start": 7079.78,
+          "next_session_close": 7691.37,
+          "next_session_pct": -1.02,
+          "final_range": [
+            7770.232863565187,
+            7771.028037383177
+          ],
+          "return_pct": [
+            9.752462132512395,
+            9.763693750133173
+          ]
+        },
+        "chinext": {
+          "start": 3302.55,
+          "next_session_close": 3393.43,
+          "next_session_pct": -1.32,
+          "final_range": [
+            3438.643157521406,
+            3439.0017734988596
+          ],
+          "return_pct": [
+            4.120850782619678,
+            4.131709542591611
+          ]
+        },
+        "star50": {
+          "start": 1552.89,
+          "next_session_close": 1647.53,
+          "next_session_pct": -2.19,
+          "final_range": [
+            1684.3275571231407,
+            1684.5099943765658
+          ],
+          "return_pct": [
+            8.464061016758473,
+            8.475809257356648
+          ]
+        }
+      },
+      "index_pick": "csi1000"
+    },
+    "conditions": "核指数信号8月、9月、10月；其余四个信号仍为ETF代理。继续使用原同样的ETF开盘、费率、持仓规则。8、10两处更正恰与ETF-4%场景同窗路径一致，是这两个日期的偶合，不是调参。"
   }
 }
