@@ -17287,5 +17287,118 @@
     "asset_pnl_residual": -20.62,
     "liquidity_cash_and_money_fund": 75700.09,
     "notes": "Nine nonzero lines reconcile to the cent; all eleven daily contributions reconcile. Candidate ChinaAMC/other bank funds not exhausted; 512800 matches the end-of-day mark, not proof of actual transaction. 511800 previously identified by name/market examples; money fund is a security balance, not broker cash."
+  },
+  "period_315_lot_and_halts_2026_12_29": {
+    "input_period": 315,
+    "execution_date": "2026-03-18",
+    "base_amount": 100000,
+    "fee_assumption": "5 bp each buy with CNY5 floor, zero-fee sensitivity included, not broker tariff.",
+    "rules": "Fresh purchase; do not exceed sleeve budget; round down to 100 units. If the reader holds the fund already, results differ. 511800 illustrative price 100 in post; not verified next open. 511520 next open 115.850 from saved quotes; 159509 halted 09:30–10:30 per manager.",
+    "sources": {
+      "SSE_ETF_FAQ": "https://www.sse.com.cn/assortment/fund/etf/question/",
+      "money_fund_annual": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-31/511800_20260331_V6FN.pdf#page=5",
+      "halt_announcement": "https://pdf.dfcfw.com/pdf/H2_AN202603171820600217_1.pdf#page=1",
+      "policy_bond_history": "../baseline/quotes/sh511520.csv"
+    },
+    "rows": [
+      {
+        "code": "511800",
+        "value": 70000,
+        "w": 0.05192756262280451,
+        "tenk": 5192.756262280452,
+        "open": 100,
+        "lot": 10005,
+        "min": 192672.24369214286,
+        "lo0": 192575.95571428572,
+        "examples": [
+          [
+            100000,
+            5192.756262280452,
+            0
+          ],
+          [
+            150000,
+            7789.134393420677,
+            0
+          ],
+          [
+            180000,
+            9346.961272104812,
+            0
+          ],
+          [
+            200000,
+            10385.512524560903,
+            1
+          ]
+        ]
+      },
+      {
+        "code": "511520",
+        "value": 92719.2,
+        "w": 0.06878117234766194,
+        "tenk": 6878.117234766194,
+        "open": 115.85,
+        "lot": 11590.7925,
+        "min": 168516.93718468587,
+        "lo0": 168432.72082427374,
+        "examples": [
+          [
+            100000,
+            6878.117234766194,
+            0
+          ],
+          [
+            150000,
+            10317.175852149292,
+            0
+          ],
+          [
+            180000,
+            12380.611022579149,
+            1
+          ],
+          [
+            200000,
+            13756.234469532388,
+            1
+          ]
+        ]
+      },
+      {
+        "code": "159509",
+        "value": 151312.2,
+        "w": 0.11224676772991889,
+        "tenk": 11224.676772991888,
+        "open": null,
+        "lot": null,
+        "min": null,
+        "lo0": null,
+        "examples": [
+          [
+            100000,
+            11224.676772991888,
+            0
+          ],
+          [
+            150000,
+            16837.015159487833,
+            0
+          ],
+          [
+            180000,
+            20204.4181913854,
+            0
+          ],
+          [
+            200000,
+            22449.353545983777,
+            0
+          ]
+        ]
+      }
+    ],
+    "three_sleeve_target_amount": 23295.550270038533,
+    "total_including_pro_rata_cash": 23718.395670653706
   }
 }
