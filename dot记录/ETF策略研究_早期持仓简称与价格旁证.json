@@ -16862,5 +16862,170 @@
       ],
       "halt_note": "513310 remained suspended at the formal open on both 3/13 and 3/16 for existing holders despite disappearance from the author target"
     }
+  },
+  "period_314_2026_12_29": {
+    "period": 314,
+    "session_date": "2026-03-16",
+    "source": "https://zhuanlan.zhihu.com/p/2016901593493164083",
+    "page_local_time": "2026-03-16T17:12:00+08:00",
+    "page_time_kind": "edit_only",
+    "images": [
+      "https://pic1.zhimg.com/v2-17f9ed47abf121e0646f328db35f8778_1440w.jpg",
+      "https://pic2.zhimg.com/v2-74079eeaa76081a583e00f60f2203733_1440w.jpg",
+      "https://pic4.zhimg.com/v2-8114416923930ac2cc0c45f2bea11115_1440w.jpg"
+    ],
+    "total_asset": 1359238.91,
+    "stock_value": 1359216.4,
+    "cash": 22.51,
+    "image_day_pnl": -7978.3,
+    "image_open_hold_pnl": 52134.1,
+    "rows": [
+      {
+        "label": "创业板50",
+        "value": 158158,
+        "price": 1.58,
+        "day_pnl": 2402.4,
+        "security_code": null,
+        "candidate_code": "159949",
+        "implied_units": 100100,
+        "prior_image_units": 100100,
+        "quote_source": "../baseline/quotes/sz159949.csv",
+        "confirmed_candidate_close": 1.58
+      },
+      {
+        "label": "华宝油气",
+        "value": 326943.5,
+        "price": 0.895,
+        "day_pnl": 3653,
+        "security_code": null,
+        "candidate_code": "162411",
+        "implied_units": 365300,
+        "prior_image_units": 365300,
+        "quote_source": "../baseline/quotes/sz162411.csv",
+        "confirmed_candidate_close": 0.895
+      },
+      {
+        "label": "红利央企",
+        "value": 162894.4,
+        "price": 1.669,
+        "day_pnl": 585.6,
+        "security_code": null,
+        "candidate_code": "513910",
+        "implied_units": 97600,
+        "prior_image_units": 97600,
+        "quote_source": "../baseline/quotes/sh513910.csv",
+        "confirmed_candidate_close": 1.669
+      },
+      {
+        "label": "纳指科技",
+        "value": 153387,
+        "price": 2.07,
+        "day_pnl": 370.5,
+        "security_code": null,
+        "candidate_code": "159509",
+        "implied_units": 74100,
+        "prior_image_units": null,
+        "quote_source": "../baseline/quotes/sz159509.csv",
+        "confirmed_candidate_close": 2.07
+      },
+      {
+        "label": "消费ETF",
+        "value": 153102,
+        "price": 0.79,
+        "day_pnl": 0,
+        "security_code": null,
+        "candidate_code": "159928",
+        "implied_units": 193800,
+        "prior_image_units": null,
+        "quote_source": "../baseline/quotes/sz159928.csv",
+        "confirmed_candidate_close": 0.79
+      },
+      {
+        "label": "公司债",
+        "value": 96479.1,
+        "price": 107.199,
+        "day_pnl": -0.9,
+        "security_code": null,
+        "candidate_code": "511030",
+        "implied_units": 900,
+        "prior_image_units": null,
+        "quote_source": null,
+        "confirmed_candidate_close": null
+      },
+      {
+        "label": "政金债",
+        "value": 0,
+        "price": 115.798,
+        "day_pnl": -72.8,
+        "security_code": null,
+        "candidate_code": "511520",
+        "implied_units": 0,
+        "prior_image_units": 800,
+        "quote_source": "../baseline/quotes/sh511520.csv",
+        "confirmed_candidate_close": 115.798
+      },
+      {
+        "label": "黄金ETF",
+        "value": 0,
+        "price": 10.664,
+        "day_pnl": -2058.6,
+        "security_code": null,
+        "candidate_code": "518880",
+        "implied_units": 0,
+        "prior_image_units": 14100,
+        "quote_source": "../baseline/quotes/sh518880.csv",
+        "confirmed_candidate_close": 10.664
+      },
+      {
+        "label": "电网设备",
+        "value": 152400.6,
+        "price": 1.969,
+        "day_pnl": -3870,
+        "security_code": null,
+        "candidate_code": "159326",
+        "implied_units": 77400,
+        "prior_image_units": 77400,
+        "quote_source": "../baseline/quotes/sz159326.csv",
+        "confirmed_candidate_close": 1.969
+      },
+      {
+        "label": "豆粕ETF",
+        "value": 155851.8,
+        "price": 2.262,
+        "day_pnl": -4065.1,
+        "security_code": null,
+        "candidate_code": "159985",
+        "implied_units": 68900,
+        "prior_image_units": 68900,
+        "quote_source": "../baseline/quotes/sz159985.csv",
+        "confirmed_candidate_close": 2.262
+      },
+      {
+        "label": "基建50",
+        "value": 0,
+        "price": 1.294,
+        "day_pnl": -4922.4,
+        "security_code": null,
+        "candidate_code": "516970",
+        "implied_units": 0,
+        "prior_image_units": 117200,
+        "quote_source": null,
+        "confirmed_candidate_close": null
+      }
+    ],
+    "reported_range": {
+      "start": "2025-05-01",
+      "end": "2026-03-16",
+      "profit": 356924.23,
+      "return_pct": 35.72,
+      "sse_pct": 24.57
+    },
+    "old_units_unchanged_pnl": -1294.1,
+    "newly_shown_rows_pnl": 369.6,
+    "zeroed_rows_pnl": -7053.8,
+    "total_asset_delta": -8018.14,
+    "asset_pnl_residual": -39.84,
+    "corporate_bond_short_name_source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-11-17/511030_20251117_L00U.pdf#page=1",
+    "notes": "Eight positive balances and all 11 P&L lines reconcile. Company bond code a fund manager short-name candidate without independent market close; 516970 own close also unverified. Edit-only timestamp not first public version."
   }
 }
