@@ -390,3 +390,11 @@
 513800 起点见[2025年三季报PDF](https://stockmc.xueqiu.com/202510/513800_20251028_N0XT.pdf#page=7)，并核同版基金公司PDF第7页；2026一季报期末同值可见[基金经理披露转录](https://www.9fzt.com/detail/fund_513800_2_10728460.html)，2026三季见[基金经理报告转录](https://www.lixinger.com/equity/fund/detail/sh/513800/513800/strategy-and-operation)并核同版南方基金第8页。勿将[2025年年度报告](https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-31/513800_20260331_1PVU.pdf#page=21)的1.6441错作三季末。按[东证份额事件](https://fund.eastmoney.com/513800.html)与[日经份额事件](https://fund.eastmoney.com/513520.html)，两只在该窗口均未见分红或拆分；日经一年点之前只核到经转录的期末披露，来源边界不变。
 
 仅换合理产品代理，满一年就差约 **14.75 个百分点**。这个差距不能作为未知作者收益的上下界，他实际买入日、费率、比例均未知，也可能持有其他产品。继续追查2023年7月之前文中提及的旧日股帖，本轮未识别唯一链接，不作无发帖判断。
+
+## 12月29日20:30｜王家CFA英伟达旧文：公司业绩判断与估值警告分开
+
+[#112《英伟达财报点评：业绩很好，股价太高》](https://zhuanlan.zhihu.com/p/632137423)原生页实际读到署名、正文与3条2023-05-25至27日读者评论。公开网页标注首发2023-05-25 07:24:43 UTC（北京15:24）；当前页面落款显示2026-05-19 22:01编辑，页面公开元数据同日13:01:38 UTC，和落款换算差1小时，保留两字段且不靠该分钟进行交易回放。旧评论讨论英伟达财报反应、有人问该不该走、有人谈估值；足以佐证当时讨论主题，不能证明**今天读到的全部具体内容**在2023年原样公开，评论里面的买卖亦不归王家。
+
+- 现版判断：当时业绩超预期，库存压力有所缓解，AI拉动的数据中心比游戏业务更像增长驱动，并称未来1–2季度的基本面仍好。另一层是估值过高和美股挤空持续性警告，偏好在美联储和市场不一致时少配；没有实际卖出、放空、轻仓比例、价格估值阈值或离场规则。
+- [英伟达FY2024一季官方公告](https://investor.nvidia.com/news/press-release-details/2023/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2024/default.aspx)确认营收71.92亿美元、同比−13%、GAAP毛利率64.6%、库存由51.59亿降至46.11亿美元，近似少5.48亿。数据中心42.8亿、游戏22.4亿，当季合占约90.7%；文中列的另外两个年度的四组数字未核同期间、单位，不从当前文章原数字换算历史业务。
+- [次季公司公告](https://investor.nvidia.com/news/press-release-details/2023/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2024/default.aspx)营收135.1亿美元、数据中心103.2亿，次季总营收超过此前公司自身110亿美元指引中值约22.8%；[第三季公司公告](https://investor.nvidia.com/news/press-release-details/2023/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2024/default.aspx)分别181.2亿、145.1亿。这两季实际业务印证现版的基本面叙述，不证明他曾买入、盈利或指标对股价有可复现的预测。当前正文有跨年修改，暂不以2023价格替现版回看半年/一年收益；目录仍180/361，正式榜不变。
