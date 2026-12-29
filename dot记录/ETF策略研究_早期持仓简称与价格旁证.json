@@ -18005,5 +18005,58 @@
         ]
       }
     }
+  },
+  "money_market_etf_accounting_regression_2026_12_29": {
+    "annual_cash_distribution_511880": {
+      "announcement": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-12-26/511880_20251226_IIQW.pdf#page=2",
+      "price_source": "../baseline/quotes/sh511880.csv",
+      "record_date": "2025-12-30",
+      "ex_date": "2025-12-31",
+      "payout_date": "2026-01-07",
+      "prior_raw_close": 101.192,
+      "ex_raw_close": 100.075,
+      "dividend_per_unit": 1.1553,
+      "fixture_eligible_units": 100,
+      "price_only_delta": -111.7,
+      "receivable_on_ex_date": 115.53,
+      "cash_release_on_ex_date": 0,
+      "economic_delta_ex_date": 3.83,
+      "payout_transfer": {
+        "cash_in": 115.53,
+        "receivable_out": 115.53,
+        "new_nav_income": 0
+      },
+      "no_entitlement_control": {
+        "units_bought_on_ex_date": 100,
+        "receivable": 0
+      },
+      "author_eligible_units": null,
+      "author_2025_12_30_positive_holding_not_observed": true,
+      "author_credit_booked": 0
+    },
+    "accumulating_511800": {
+      "prospectus": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-08-01/511800_20250801_4R4K.pdf#page=65",
+      "price_delta_units": 700,
+      "first_price": 100,
+      "second_price": 100.001,
+      "observed_price_pnl": 0.7,
+      "daily_distribution_per_100_units": null,
+      "source_periods": [
+        315,
+        316
+      ],
+      "conditional_formula": "Eligible units/100 times published E class daily amount, with account-level rounding per prospectus and actual eligibility from trades.",
+      "publish_and_rounding": "disclosed per 100 E units at 4 decimals; holder daily income rounded down at the cent with remaining balances allocated again as prescribed",
+      "secondary_same_day": {
+        "buy_eligible": true,
+        "sold_units_eligible": false,
+        "partial_sale_pays_accrued": false,
+        "final_sale_closes_cash_account": true,
+        "sale_proceeds_available_for_same_day_market_purchase_after_fill": true,
+        "exchange_education": "https://edu.sse.com.cn/etfgame/gametopic/c/4940402.shtml"
+      },
+      "cash_from_unsold_units": 0,
+      "conversion_threshold_cny": 100
+    }
   }
 }
