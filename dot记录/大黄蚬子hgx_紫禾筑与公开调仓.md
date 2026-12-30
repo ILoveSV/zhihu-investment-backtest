@@ -177,3 +177,22 @@
 来源：[紫金2022年实施公告](https://static.cninfo.com.cn/finalpage/2022-06-06/1213612693.PDF#page=1)、[2024年6月](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=10256803&stockid=601899)、[2024年8月](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=10358127&stockid=601899)、[紫金完整日期索引](https://quotewh.cfi.cn/fhpx/8894/601899.html)；[中建2020](https://www.cscec.com.cn/tzzgxnew/tzgg_new/gsgg2020/202007/P020200707630566075729.pdf#page=1)、[2021](https://www.cscec.com.cn/tzzgxnew/tzgg_new/gsgg2021/202106/P020210627807129343258.pdf#page=1)、[2022](https://notice.10jqka.com.cn/api/pdf/ead1e7d1ec5c64da.pdf#page=1)、[2023](https://static.cninfo.com.cn/finalpage/2023-06-21/1217107355.PDF#page=1)、[2024](https://www.cscec.com.cn/tzzgxnew/tzgg_new/2024_1/202406/P020240621428052375060.pdf#page=1)实施公告；[金禾分派日期索引](https://www.lixinger.com/equity/company/detail/sz/002597/2597/dividend-financing/dividend)及[2023实施公告](https://paper.cnstock.com/html/2023-05/25/content_1771687.htm)。金禾2023实际参与分派每股0.80，不用用于除权参考的摊薄0.7858865；2020-04-15已登记的0.54不算，跟单起点在04-21。三只索引时窗内未见送转，未外推到换入的其他证券。
 
 用首次开盘价和单边5bp，初始份额为资金×各权重÷(1.0005×开盘价)。合计税前现金¥21,305.50；静态期末¥287,195.64，即 **+187.20%**，比静态纯价格高21.31个百分点。紫金贡献约66.27%派息。主动策略参与分红的证券和股数不同，本轮未重跑；不能将静态含息+187.20%与主动纯价格+146.13%的差写成新结论。下一步需核验圣农、京东方、中国电建、浙江龙盛、龙佰、洛钼和转债本身付息，再统一口径。
+
+
+## 13:55｜主动仓新增8笔候选现金流，另排除一笔卖出后的股息
+
+按公开卡次日开盘的持有区间检查，表中“应有”表示日期落入持有区间，不代表已根据回放股数算好入账金额。股票为每股税前元，转债为每张税前元，除息与发放同日（本表无错位）。
+
+| 证券 | 登记→发放/除息 | 金额 | 持有与原证 |
+|---|---|---:|---|
+| 圣农发展002299 | 2021-01-19→01-20 | 1.00 | 应有；2020年买入，2021-08-25才清完。[发行人年报](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=7072493&stockid=002299)、[实施日期](https://money.finance.sina.com.cn/corp/go.php/vISSUE_ShareBonus/stockid/002299.phtml)。 |
+| 京东方A000725 | 2021-06-03→06-04 | 0.10 | 应有；5/26开盘建立，8/25才清。用普通持有人实收0.10，不用除息参考0.099916。[深交所原公告](https://disc.static.szse.cn/disc/disk02/finalpage/2021-05-28/393ffd98-0669-41c9-bda7-c0c9f3366292.PDF#page=1)。 |
+| 中金转债127020 | 2022-07-19→07-20 | 0.40 | 应有；2021-08-25才买，因此不能补领该年7月第一笔0.20；第二次债权登记时仍持余仓，2022-12-26清掉，所以也不拿2023年的0.60。[发行人付息公告](https://static.cninfo.com.cn/finalpage/2022-07-13/1214013553.PDF#page=1)。雪球送配卡列表没单列它，按债权登记审，不按组合卡补猜。 |
+| 中国电建601669 | 2022-07-22→07-25 | 0.09957 | 应有。[公司分配方案](https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/BOND/2022/2022-4/2022-04-28/17136907.PDF#page=1)，[实施日期](https://money.finance.sina.com.cn/corp/go.php/vISSUE_ShareBonus/stockid/601669.phtml)。 |
+| 龙佰集团002601 | 2022-11-17→11-18 | 0.20 | 应有；9月减到1%目标而非清零，12月才清。2022-05-16另一笔每股1.00在7月买入前，不拿。[实施记录](https://money.finance.sina.com.cn/corp/view/vISSUE_ShareBonusDetail.php?end_date=2022-11-11&stockid=002601&type=1)。 |
+| 中国电建601669 | 2023-07-10→07-11 | 0.12007 | 应有。[实施日期及金额](https://emweb.securities.eastmoney.com/BonusFinancing/Index?code=SH601669&color=w&type=web)。 |
+| 洛阳钼业603993 | 2024-07-05→07-08 | 0.15425 | 应有；2023-12-06开盘第一次买。2023-07-07的0.08508在建仓前，不纳入。[发行人公告](https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=10307437&stockid=603993)。 |
+| 中国电建601669 | 2024-07-18→07-19 | 0.13649 | 应有；2023-12-06减为1%目标而非清零。[巨潮原公告](https://static.cninfo.com.cn/finalpage/2024-07-12/1220614973.PDF#page=1)。 |
+| 浙江龙盛600352 | 2022-07-06→07-07 | 0.25 | **无权**；07-04 12:24:47公开目标归零，次日07-05开盘已卖，07-06登记时无仓。[发行人年报](https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=8989583&stockid=600352)、[实施日期](https://money.finance.sina.com.cn/corp/go.php/vISSUE_ShareBonus/stockid/600352.phtml)。2021-07-07的前一次股息也早于9月建仓。 |
+
+本轮现金流表可用于联跑：把上一轮初始三只的全部分红和本表8条一并输入，逐日以登记日实际股数/张数记应收；到账才可用于后续目标调仓，不能拿雪球组合送配卡的参考股价当派额或简单按年末权重估算。尚未统一重算净值、扣税及可能的其他公司行为，正式榜不变。
