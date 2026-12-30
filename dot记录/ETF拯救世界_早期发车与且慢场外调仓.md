@@ -520,3 +520,9 @@ S全年买15份、卖11份，净买4份；对照24份年度预算，差出20个�
 |2024-10-31|[10月（四）](https://content.qieman.com/items/13945?access_token=&darkMode=false&enableImageClick=true&hideDownload=1&refferer=albus)|买富国全球债C 019518一份|买富国全球债A 100050一份|同名底层方向不代表同一份额类别；独立保存代码，费率、净值和每份金额未核。35%是作者下行压力情景，不是跌幅实测。|
 
 两期均由平台原页直接读到，自述场外，不映射交易所ETF。旧2024-12-10原页仍只返回客户端框架，维持此前搜索索引状态。此外[且慢2023-05-10条目](https://content.qieman.com/items/3377)只读到站点搜索索引，正文直开未读：作者回顾红利首买2016年底、2020年3月最后一次买入，并称收益接近50%。此处“最后”是否指某基金、某阶段或全部150尚不清楚；和已经归档的2020-04-30第三方“红利加1份”发生表面冲突，不能合为一条或擅自取消任何一条。需找两条对应通知、基金份额类别及账户边界。另搜索2026年11–12月的原站公开索引未出现匹配，只记未找到，不记没有发车。
+
+### 12月31日 06:45｜富国全球债复核：2024发车后两交易日，申购额度缩百倍
+
+[2024-10-31长赢原帖](https://content.qieman.com/items/13945?access_token=&darkMode=false&enableImageClick=true&hideDownload=1&refferer=albus)对应两条人民币场外份额。按富国管理人[10月15日公告](https://www.fullgoal.com.cn/upload/fck/userfiles/file/1729153583813-gyfgqqzqzqtzjj%28QDII%29ztrmbfedesg%2Cdtywdgg.pdf#page=1)，自10月16日起，个人客户对100050、019518日累计金额超过1万元的申请可能被拒，1万元及以下通常办理。[11月1日公告](https://wap.fullgoal.com.cn/upload/fck/userfiles/file/1730428533847-gyfgqqzqzqtzjj%28QDII%29ztrmbfedesgjdqdetzywdgg.pdf#page=1)明确从11月4日起两类变为单个基金账户日累计上限100元，赎回照常；新E类022503上限50万元但不是发车指定份额，不能替换。10月31日是周四，次一工作日11月1日仍应按原限额分支、推迟到下周一11月4日应按100元；具体该产品开放与个人占用额度还要核。对于1,000元的假设读者，这等于现金余额足够但11/4的一次性申请可能全部被拒，不能擅自视为成交100元或替他拆单。没有作者公开时刻、实际金额与申请回单，不判主理人成交与否。
+
+富国[2024年报](https://www.fullgoal.com.cn/wbs-file/fund_report/20250331/CN_50100000_100050_FB010010_20250002.pdf#page=51)历史期确认C类销售服务费0.25%/年，已由基金资产扣除，回测用真实净值不要又扣一遍。年报全年A +2.40%、C +2.12%，不当作10月发车后业绩。管理人当前[A类费率页](https://www.fullgoal.com.cn/fundDetail/100050/index.html)列小额普通前端0.80%、特定0.08%、7–89天赎回0.30%；[C类费率页](https://wap.fullgoal.com.cn/fundDetail/019518/index.html)列无申购费、满7天赎回0。当前费率/折扣并不自动证明2024年且慢渠道执行费，本轮未做该笔净值收益。
