@@ -125,3 +125,25 @@
 | 2026-04-01 | 119.09% | 66.68% |
 
 9/30接近半年时已经比静态高约54.67个百分点，满一年约52.41个百分点，差距不是最后一日突然形成。下一步核股息、提取早期全时间价格，并从最初2020年仓位给出长窗口和静态基准；当前不当作作者券商实盘或知乎榜。
+
+
+## 13:40｜补12项公开现金分派：剔转债调仓+123.03%，静态+67.72%
+
+沿用2025-04-01开盘至2026-04-01收盘、¥100,000、单边万五、忽略转债的同一模型。决定谁收股息用模拟账户登记日收盘股数，发放日开盘前才变可用现金。当前入表12项（含两个模型均无权的日期），不代表所有送转、股息税或其他执行限制已审计完。表中均为A股税前元/股。
+
+| 证券 | 登记日→派息日 | 元/股 | 原证 |
+|---|---|---:|---|
+| 锡业股份 | 2025-05-09→05-12 | 0.19 | [实施公告](https://static.cninfo.com.cn/finalpage/2025-04-29/1223365524.PDF#page=1) |
+| 探路者 | 2025-06-04→06-05 | 0.012 | [发行人年报](https://static.cninfo.com.cn/finalpage/2026-04-29/1225233491.PDF#page=67)、[历史分派表](https://money.finance.sina.com.cn/corp/go.php/vISSUE_ShareBonus/stockid/300005.phtml) |
+| 紫金矿业 | 2025-06-12→06-13 | 0.28 | [实施公告](https://static.cninfo.com.cn/finalpage/2025-06-05/1223766854.PDF#page=1) |
+| 铜陵有色 | 2025-06-20→06-23 | 0.10 | [发行人年报](https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-20/9ce9a44c-195c-4f7c-a489-22ae9fd25950.PDF#page=51)、[历史分派表](https://money.finance.sina.com.cn/corp/go.php/vISSUE_ShareBonus/stockid/000630.phtml) |
+| 赤峰黄金 | 2025-06-26→06-27 | 0.16 | [实施公告](https://static.cninfo.com.cn/finalpage/2025-06-21/1223952175.PDF#page=1) |
+| 洛阳钼业 | 2025-06-26→06-27 | 0.255 | [实施公告](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=11194620&stockid=603993) |
+| 山东黄金 | 2025-07-23→07-24 | 0.148 | [实施公告](https://static.cninfo.com.cn/finalpage/2025-07-16/1224190232.PDF#page=2) |
+| 金钼股份 | 2025-08-07→08-08 | 0.40 | [历史分派表](https://money.finance.sina.com.cn/corp/go.php/vISSUE_ShareBonus/stockid/601958.phtml)，本次买入前，未产生现金 |
+| 紫金矿业 | 2025-09-29→09-30 | 0.22 | [实施公告](https://paper.cnstock.com/html/2025-09/24/content_2125234.htm) |
+| 山东黄金 | 2025-10-22→10-23 | 0.17467 | [实施公告](https://static.cninfo.com.cn/finalpage/2025-10-16/1224714451.PDF#page=1) |
+| 铜陵有色 | 2025-11-21→11-24 | 0.05 | [发行人年报](https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-20/9ce9a44c-195c-4f7c-a489-22ae9fd25950.PDF#page=51)、[历史分派表](https://money.finance.sina.com.cn/corp/go.php/vISSUE_ShareBonus/stockid/000630.phtml) |
+| 锡业股份 | 2026-01-26→01-27 | 0.11 | [历史分派表](https://money.finance.sina.com.cn/corp/go.php/vISSUE_ShareBonus/stockid/000960.phtml) |
+
+计算结果：跟卡现金股息¥3,184.40，期末¥223,029.20（+123.03%），收盘回撤33.23%；静态股息¥1,036.59，期末¥167,719.59（+67.72%），收盘回撤30.50%。收益差55.31个百分点；此前纯价格差52.41个百分点。跟卡的净值增加约¥3,936，超过直接股息，因为到账现金会改变后续交易的仓位本金；静态股息不再投，净值差就是入账现金约¥1,037。静态收到山东黄金两次、锡业两次和赤峰一次，不能仅复制雪球组合送配卡去掉它们。未对个税、盘口和所有未显示企业行为作完审计，仍不入知乎正式榜。
