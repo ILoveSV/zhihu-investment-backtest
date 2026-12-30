@@ -27,7 +27,7 @@
 
 ## 19:45｜奈飞首篇分别按次日开／收复算：43.7%接近首篇收盘情景
 
-按[7/1季报首见](https://jingshu.substack.com/p/q2-investor-letter-two-worlds-of)和[7/18专题](https://www.guineavalue.com/post/the-dubious-case-of-netflix-s-valuation)各取下一交易日，比较同一笔方向的四个入场情景，统一在2026-11-06收盘按63.41美元计。Yahoo公开日线[历史入口](https://finance.yahoo.com/quote/NFLX/history/)，原始日期行来自其 chart JSON，7月开收价和[历史行情交叉检查](https://www.statmuse.com/money/ask/netflix-stock-price-in-july-2023)到美分一致。价格都已转到10拆1前后同股数基准（即一股旧股成十股新股的后者计价），未再做拆股调整。
+按[7/1季报首见](https://jingshu.substack.com/p/q2-investor-letter-two-worlds-of)和[7/18专题](https://www.guineavalue.com/post/the-dubious-case-of-netflix-s-valuation)各取下一交易日，比较同一笔方向的四个入场情景，统一在2026-11-06收盘按63.41美元计。Yahoo公开日线[历史入口](https://finance.yahoo.com/quote/NFLX/history/)，原始日期行来自其 chart JSON，7月开收价和[历史行情交叉检查](https://www.statmuse.com/money/ask/netflix-stock-price-in-july-2023)到美分一致。价格都已转到1拆10前后同股数基准（即一股旧股成十股新股的后者计价），未再做拆股调整。
 
 | 下一交易日 | NFLX开盘／收盘 | 做空净借券费前按初始空头名义本金，开／收 | SPY复权开／收对应同期总回报代理 |
 | --- | ---: | ---: | ---: |
@@ -35,3 +35,9 @@
 | 2023-07-19，专题 | 47.686／47.759 | -32.97%／-32.77% | +68.15%／+68.08% |
 
 做空回报为 `1-终点价/开仓价`，不计佣金、融券费用、可融券性、保证金、期间强平与利息。第一篇次日收盘结果距作者自报−43.7%仅约0.06个百分点，比专题情景更吻合，仍不能反推原统计唯一使用该交易价；原表图未取得。基准仅为[SPY](https://www.ssga.com/us/en/individual/etfs/state-street-spdr-sp-500-etf-trust-spy)复权代理（终点复权价732.90051；入场复权开盘以当日复权收盘/不复权收盘比例缩放），不是官方标普500总收益指数，首篇开盘/收盘代理与作者+77.1%并不一致。仍不确认80%胜率或基金持仓。全窗远超半年，但只代表一只股票、不是可入榜的跟单组合。
+
+## 19:50｜奈飞空头途中已亏超两倍名义本金，不能把终点当成可执行
+
+[UBS向SEC提交的同期定价文件](https://www.sec.gov/Archives/edgar/data/1114446/000183988225036093/ubs_424b2-19578.htm)明确列出2025-06-30奈飞收盘1,339.13美元（引用彭博日线）；按[奈飞公司披露的1拆10](https://ir.netflix.net/investor-news-and-events/financial-releases/press-release-details/2025/Netflix-Announces-Ten-For-One-Stock-Split/default.aspx)转换后是133.913美元。按7/3季报次日收盘44.144美元建立裸空，该日未实现盈亏为 **-203.35%**；按7/19专题次日收盘47.759美元开仓，该日为 **-180.39%**。按初始空头名义本金而非实际抵押权益计，不含借券成本。季报起点情景每初始做空1万美元，到这一收盘浮亏约20,335美元，较后来统一截止日的约4,364美元亏损大得多。
+
+这是一处已核的持有期浮亏证据，不需要假定全区间最高价。如果单独为这笔交易准备的初始权益等于1倍空头名义本金、账户没有其他资产或追加资金，那么在这点理论权益早已为负；实际会否或何时被平仓取决于借券续借、券商要求、其他账户资金和原有多头对冲，[SEC](https://www.sec.gov/investor/pubs/regsho.htm)也明确做空会有无上限的潜在损失。不能据此断言作者实际被迫平仓；可确认的是把终点损益直接拿来当普通读者可持有的账户结果，缺少保证金和逐日约束。未将这一短仓纳入正式跟单榜。
